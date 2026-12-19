@@ -49,26 +49,6 @@ const ANTHROPIC: SkillResource[] = [
 ];
 
 /* ------------------------------------------------------------------ */
-/* Third-party skills we link to.                                        */
-/* ------------------------------------------------------------------ */
-
-const THIRD_PARTY: SkillResource[] = [
-  {
-    kind: "skills",
-    source: "affectui",
-    author: "affectUI",
-    slug: "affectui",
-    title: "affectUI",
-    summary: "Knows every affectUI component: which one fits each region of an agent or AI-chat UI, how to install it and how to wire it to real state.",
-    category: "frontend-design",
-    tags: ["components", "agent-ui", "shadcn"],
-    added: "2026-06-01",
-    url: "https://github.com/flohoeller/affectui/tree/main/skills/affectui",
-    install: "Copy skills/affectui from github.com/flohoeller/affectui into .claude/skills/affectui",
-  },
-];
-
-/* ------------------------------------------------------------------ */
 /* Our own sample skills: full SKILL.md shown and downloadable.          */
 /* ------------------------------------------------------------------ */
 
@@ -84,14 +64,14 @@ const OWN: SkillResource[] = [
   own({
     slug: "registry-component-installer",
     title: "Registry Component Installer",
-    summary: "Installs components from shadcn-compatible registries (AiStack, React Bits, affectUI) and wires them into the app without guessing props.",
+    summary: "Installs components from shadcn-compatible registries (AiStack, shadcn/ui) and wires them into the app without guessing props.",
     category: "frontend-design",
     tags: ["shadcn", "registry", "components"],
     added: "2026-12-19",
     featured: true,
     skillMd: `---
 name: registry-component-installer
-description: Install UI components from shadcn-compatible registries (AiStack, React Bits, affectUI, shadcn/ui) and wire them into the app. Use when the user asks to add a component by name or registry URL, or says "add a loader / approval card / animated background from AiStack".
+description: Install UI components from shadcn-compatible registries (AiStack, shadcn/ui) and wire them into the app. Use when the user asks to add a component by name or registry URL, or says "add a loader / approval card / animated background from AiStack".
 ---
 
 # Registry Component Installer
@@ -105,7 +85,7 @@ description: Install UI components from shadcn-compatible registries (AiStack, R
 6. **Verify**: run the type checker and lint; fix what you broke.
 
 ## Rules
-- Respect licenses: React Bits components may be used in apps but not redistributed. Do not copy them into a published component library.
+- Respect licenses: check an item's license before copying it into a component library you publish.
 - Keep the component's file as installed; adapt it through props and tokens first.
 - If an install adds dependencies, tell the user which ones.
 `,
@@ -216,4 +196,4 @@ List findings as \`file:line — issue — fix\`, highest impact first. Fix the 
   }),
 ];
 
-export const SKILLS: SkillResource[] = [...OWN, ...ANTHROPIC, ...THIRD_PARTY];
+export const SKILLS: SkillResource[] = [...OWN, ...ANTHROPIC];

@@ -23,7 +23,7 @@ export default function CategoriesPage() {
                 </h2>
               </div>
               <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-                {k.categories.map((c) => (
+                {k.categories.filter((c) => counts[c.id]).map((c) => (
                   <Link
                     key={c.id}
                     href={`/${k.id}/category/${c.id}`}

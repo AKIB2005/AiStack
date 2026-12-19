@@ -1,0 +1,527 @@
+[
+  {
+    "name": "Avatar",
+    "slug": "avatar",
+    "description": "A person's picture or initials on a soft color of their own",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Badge",
+    "slug": "badge",
+    "description": "A small status label that carries the color",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Breadcrumb",
+    "slug": "breadcrumb",
+    "description": "Where a page sits and the way back up",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Button",
+    "slug": "button",
+    "description": "Primary, secondary, ghost and destructive buttons with icons, sizes and a shimmering loading state",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Card",
+    "slug": "card",
+    "description": "The card every screen is built from",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Change Summary",
+    "slug": "change-summary",
+    "description": "What moved since last time",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Checkbox",
+    "slug": "checkbox",
+    "description": "A real checkbox with a label and a second line, a some-of-them state for Select all, an error and a card row",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Code Block",
+    "slug": "code-block",
+    "description": "Code to read and copy",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Color Picker",
+    "slug": "color-picker",
+    "description": "A swatch button that opens a color card",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Comment Thread",
+    "slug": "comment-thread",
+    "description": "One comment with replies",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Context Menu",
+    "slug": "context-menu",
+    "description": "The menu a right-click opens, right at the pointer",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Date Picker",
+    "slug": "date-picker",
+    "description": "Pick one day in the Text Field's look",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Decision Inbox",
+    "slug": "decision-inbox",
+    "description": "Open decisions with two quick answers each",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Dialog",
+    "slug": "dialog",
+    "description": "A modal window on a dimmed backdrop",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Dropdown Menu",
+    "slug": "dropdown-menu",
+    "description": "Actions and choices behind any trigger",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Email Draft",
+    "slug": "email-draft",
+    "description": "Agent-written email for review",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Empty State",
+    "slug": "empty-state",
+    "description": "What a list, table or panel shows while it has nothing yet",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Filter Menu",
+    "slug": "filter-menu",
+    "description": "Grouped filters with removable chips, collapsible checkbox groups, Clear all and full keyboard control",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Form Field",
+    "slug": "form-field",
+    "description": "The frame around any control",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Hover Card",
+    "slug": "hover-card",
+    "description": "A preview of what a link or name points to",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Icon Button",
+    "slug": "icon-button",
+    "description": "A square button that is only an icon",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Kbd",
+    "slug": "kbd",
+    "description": "A key chip for shortcuts",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Message Actions",
+    "slug": "message-actions",
+    "description": "The quiet bar under an AI message",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Notification Stack",
+    "slug": "notification-stack",
+    "description": "Notice cards stacked behind each other",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Number Input",
+    "slug": "number-input",
+    "description": "A field for one number",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "OTP Input",
+    "slug": "otp-input",
+    "description": "The verification code field done right",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Pagination",
+    "slug": "pagination",
+    "description": "Pages of a long list",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Popover",
+    "slug": "popover",
+    "description": "A small floating card attached to its trigger",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Profile Menu",
+    "slug": "profile-menu",
+    "description": "Account card with the signed-in user, menu actions and profile setup progress",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Progress Tracker",
+    "slug": "progress-tracker",
+    "description": "Onboarding checklist with an animated progress bar, ticks that draw themselves and auto play",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Rating",
+    "slug": "rating",
+    "description": "Stars or thumbs up and down for an AI answer",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Reaction Bar",
+    "slug": "reaction-bar",
+    "description": "Like, comment, repost and share in one pill",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Resizable",
+    "slug": "resizable",
+    "description": "Panes side by side or stacked with a line between them you can drag",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Scroll Area",
+    "slug": "scroll-area",
+    "description": "A box that scrolls the browser's own way with a slim scrollbar of its own",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Segmented Control",
+    "slug": "segmented-control",
+    "description": "Switch between two to six options",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Select",
+    "slug": "select",
+    "description": "Pick one option in the Text Field's look",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Separator",
+    "slug": "separator",
+    "description": "A thin line between groups",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Skeleton",
+    "slug": "skeleton",
+    "description": "Gray shapes in the exact size of the content they stand in for",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Smart Recommendation",
+    "slug": "smart-recommendation",
+    "description": "Suggestion card with a confidence signal, alternatives to switch to and accept with undo",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Spinner",
+    "slug": "spinner",
+    "description": "A small turning arc for work that runs right now",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Switch",
+    "slug": "switch",
+    "description": "On or off for things that apply right away",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Tag Input",
+    "slug": "tag-input",
+    "description": "Several values in one field as chips",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Text Area",
+    "slug": "text-area",
+    "description": "The multi-line twin of the Text Field",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Text Field",
+    "slug": "text-field",
+    "description": "One input for every form",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Thinking Loader",
+    "slug": "thinking-loader",
+    "description": "A small working pill for AI replies",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Time Picker",
+    "slug": "time-picker",
+    "description": "A time of day you type or pick",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Tips Panel",
+    "slug": "tips-panel",
+    "description": "Grid of short tips with one action each",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Toggle Group",
+    "slug": "toggle-group",
+    "description": "A row of toggle buttons",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Tool Call Card",
+    "slug": "tool-call-card",
+    "description": "An agent's tool call in one line",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Tooltip",
+    "slug": "tooltip",
+    "description": "A small dark label for one control",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Tree View",
+    "slug": "tree-view",
+    "description": "A nested list of folders and files or any hierarchy",
+    "section": "Components",
+    "classic": true
+  },
+  {
+    "name": "Logo Marquee",
+    "slug": "logo-marquee",
+    "description": "The endless \u201cTrusted by\u201d strip",
+    "section": "Blocks",
+    "classic": true
+  },
+  {
+    "name": "Testimonial Wall",
+    "slug": "testimonial-wall",
+    "description": "The landing-page wall of quotes",
+    "section": "Blocks",
+    "classic": true
+  },
+  {
+    "name": "Agent Team",
+    "slug": "agent-team",
+    "description": "A prompt types itself and branches out into three agents, each with a role and overlapping tool logos",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Cover Flow",
+    "slug": "cover-flow",
+    "description": "Browse covers in 3D",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "DACH Region",
+    "slug": "region-dach",
+    "description": "DACH map with fading neighbours and a pastel band along the border, switchable to the US, China, India, Brazil or Japan",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Empty Calendar",
+    "slug": "empty-calendar",
+    "description": "Stack of calendar cards marked empty, fanning out on hover",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Enrichment Orbit",
+    "slug": "enrichment-orbit",
+    "description": "Grok tile inside two rings with comets and data nodes orbiting around it",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Frost Cloud",
+    "slug": "frost-cloud",
+    "description": "A frosted white cloud with eyes cut out of it, on a blue or red-orange sky",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Ghosted Chat",
+    "slug": "ghosted-chat",
+    "description": "Unanswered chat messages marked as read, with a thumbs-down reply on hover",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Glow Cloud",
+    "slug": "glow-cloud",
+    "description": "A glowing cloud with eyes in red-orange or blue",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Integration Beam",
+    "slug": "integration-beam",
+    "description": "Your product between the tools it connects",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Integration Grid",
+    "slug": "integration-grid",
+    "description": "Honeycomb-like wall of integration logos around a bright centre tile with your product mark, fading out toward the edges",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Layer Stack",
+    "slug": "layer-stack",
+    "description": "Isometric stack of five layers with a list beside it",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Lead Sourcing",
+    "slug": "lead-sourcing",
+    "description": "ChatGPT tile linked to Gmail and Grok, with a shine running along the connection",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Logo Cluster",
+    "slug": "logo-cluster",
+    "description": "Your mark on a white disc in the middle",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Model Orbit",
+    "slug": "model-orbit",
+    "description": "AI model makers evenly around a slanted track",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Model Wheel",
+    "slug": "model-wheel",
+    "description": "AI model names on a turning drum",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Side Folder",
+    "slug": "side-folder",
+    "description": "Glassy blue folder on its side, documents sliding out to the right as the pocket swings open on hover",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Tab Overload",
+    "slug": "tab-overload",
+    "description": "Overlapping browser windows where the highlight follows the hovered tab",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Team Invite",
+    "slug": "team-invite",
+    "description": "Connected teammates",
+    "section": "Illustrations",
+    "classic": false
+  },
+  {
+    "name": "Grid Background",
+    "slug": "grid-background",
+    "description": "A fine line grid that drifts slowly behind your content and fades out towards the edges",
+    "section": "Motion",
+    "classic": false
+  },
+  {
+    "name": "Number Ticker",
+    "slug": "number-ticker",
+    "description": "Odometer-style numbers",
+    "section": "Motion",
+    "classic": false
+  },
+  {
+    "name": "Shimmer Loader",
+    "slug": "shimmer-loader",
+    "description": "Skeleton blocks that share one soft light sweep, plus shimmering text for \u201cThinking\u2026\u201d states",
+    "section": "Motion",
+    "classic": false
+  },
+  {
+    "name": "Text Reveal",
+    "slug": "text-reveal",
+    "description": "Text that arrives word by word or letter by letter",
+    "section": "Motion",
+    "classic": false
+  }
+]

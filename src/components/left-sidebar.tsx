@@ -31,7 +31,7 @@ export function LeftSidebar({ className }: { className?: string }) {
       <div>
         <h2 className="px-3 pb-2 text-sm font-bold">Component categories</h2>
         <ul className="space-y-0.5">
-          {components.categories.map((c) => (
+          {components.categories.filter((c) => counts[c.id]).map((c) => (
             <li key={c.id}>
               <Link
                 href={`/components/category/${c.id}`}

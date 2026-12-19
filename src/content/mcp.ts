@@ -33,7 +33,7 @@ export const MCP_SERVERS: McpResource[] = [
   m({
     slug: "shadcn",
     title: "shadcn/ui MCP",
-    summary: "Browse, search and install items from any shadcn-compatible registry, including React Bits and AiStack, by asking your agent.",
+    summary: "Browse, search and install items from any shadcn-compatible registry, including AiStack, by asking your agent.",
     category: "ui-registries",
     tags: ["shadcn", "registry", "install"],
     source: "shadcn",
@@ -42,18 +42,6 @@ export const MCP_SERVERS: McpResource[] = [
     url: "https://ui.shadcn.com/docs/mcp",
     tools: ["search_items_in_registries", "view_items_in_registries", "get_add_command_for_items", "get_item_examples_from_registries"],
     ...stdio("shadcn", ["shadcn@latest", "mcp"]),
-  }),
-  m({
-    slug: "affectui",
-    title: "affectUI MCP",
-    summary: "Lets Claude Code, Cursor and Codex find and add affectUI components for agent and AI-chat interfaces.",
-    category: "ui-registries",
-    tags: ["agent-ui", "registry"],
-    source: "affectui",
-    added: "2026-06-01",
-    url: "https://www.affectui.com/docs/ai",
-    tools: ["search components", "get install command"],
-    ...http("affectui", "https://www.affectui.com/api/mcp"),
   }),
   m({
     slug: "playwright",

@@ -2,8 +2,6 @@ export type Kind = "components" | "prompts" | "skills" | "mcp";
 
 export type SourceId =
   | "aistack"
-  | "react-bits"
-  | "affectui"
   | "anthropic"
   | "shadcn"
   | "community";

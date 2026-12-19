@@ -94,7 +94,11 @@ export function ResourceBrowser({ items, sources }: { items: CardData[]; sources
         {shown.length} {shown.length === 1 ? "result" : "results"}
       </p>
 
-      {shown.length === 0 ? (
+      {items.length === 0 ? (
+        <div className="rounded-xl border border-dashed border-border p-10 text-center text-sm text-muted">
+          Nothing here yet. New items for this category are on the way.
+        </div>
+      ) : shown.length === 0 ? (
         <div className="rounded-xl border border-dashed border-border p-10 text-center text-sm text-muted">
           Nothing matches “{q}”. Try a shorter word, or clear the source filter.
         </div>

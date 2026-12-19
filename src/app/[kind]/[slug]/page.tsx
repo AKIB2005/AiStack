@@ -18,8 +18,9 @@ import {
   type SkillResource,
 } from "@/content";
 import { toCard } from "@/content/card";
-import { REGISTRY_SOURCES } from "@/registry/generated";
-import { Preview } from "@/registry/previews";
+import { COMPONENT_DOCS, REGISTRY_SOURCES } from "@/registry/generated";
+import { Markdown } from "@/components/markdown";
+import { LivePreview } from "@/components/live-preview";
 import { PageShell } from "@/components/page-shell";
 import { CodeBlock } from "@/components/code-block";
 import { CopyButton } from "@/components/copy-button";
@@ -186,7 +187,7 @@ function ComponentBody({ r, categoryIcon }: { r: ComponentResource; categoryIcon
             className="flex min-h-[260px] items-center justify-center rounded-lg border border-border p-6"
             style={{ backgroundImage: "radial-gradient(var(--border) 1px, transparent 1px)", backgroundSize: "16px 16px" }}
           >
-            <Preview id={r.localId} />
+            <LivePreview id={r.localId} />
           </div>
         ) : (
           <div className="overflow-hidden rounded-lg border border-border">
@@ -219,6 +220,13 @@ function ComponentBody({ r, categoryIcon }: { r: ComponentResource; categoryIcon
           <p className="mt-3 text-sm text-muted">Dependencies: {local.dependencies.join(", ")}</p>
         )}
       </Section>
+
+      {r.localId && COMPONENT_DOCS[r.localId] && (
+        <Section title="Docs">
+          {/* The first paragraph repeats the summary shown in the header. */}
+          <Markdown source={COMPONENT_DOCS[r.localId].replace(/^[^#]*?(?=###)/, "")} />
+        </Section>
+      )}
 
       {local && (
         <Section title="Code">

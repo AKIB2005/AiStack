@@ -11,6 +11,9 @@ import { StreamingText } from "./aistack/streaming-text";
 import { ThinkingDots } from "./aistack/thinking-dots";
 import { TokenMeter } from "./aistack/token-meter";
 import { ToolCallRow } from "./aistack/tool-call-row";
+import { DEMOS_1 } from "./demos-1";
+import { DEMOS_2 } from "./demos-2";
+import { DEMOS_3 } from "./demos-3";
 
 const ANSWER =
   "Sure. I'll add the Approval Card to the deploy screen, wire Allow and Deny to the existing mutation, and keep the current spacing tokens.";
@@ -50,7 +53,7 @@ function StatusDemo() {
   );
 }
 
-export const PREVIEWS: Record<string, () => React.ReactNode> = {
+const OWN_DEMOS: Record<string, () => React.ReactNode> = {
   "thinking-dots": () => (
     <div className="flex flex-col items-center gap-4">
       <ThinkingDots />
@@ -100,6 +103,8 @@ export const PREVIEWS: Record<string, () => React.ReactNode> = {
   ),
   "gradient-border-button": () => <GradientBorderButton>Get started</GradientBorderButton>,
 };
+
+export const PREVIEWS: Record<string, () => React.ReactNode> = { ...DEMOS_1, ...DEMOS_2, ...DEMOS_3, ...OWN_DEMOS };
 
 export function Preview({ id }: { id: string }) {
   const render = PREVIEWS[id];

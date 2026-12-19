@@ -6,7 +6,7 @@ import { Icon } from "@/lib/icons";
 import { CopyButton } from "./copy-button";
 import { SourceAvatar, Tag } from "./badges";
 import { Thumb } from "./thumb";
-import { Preview } from "@/registry/previews";
+import { LivePreview } from "@/components/live-preview";
 
 const KIND_LABEL = { components: "Component", prompts: "Prompt", skills: "Skill", mcp: "MCP" } as const;
 
@@ -29,7 +29,7 @@ export function ResourceCard({ item, cover, className }: { item: CardData; cover
             className="relative z-10 flex aspect-[3.2/1] items-center justify-center border-b border-border p-6"
             style={{ backgroundImage: "radial-gradient(var(--border) 1px, transparent 1px)", backgroundSize: "16px 16px" }}
           >
-            <Preview id={item.slug} />
+            <LivePreview id={item.slug} />
           </div>
         ) : (
           <Thumb seed={item.slug} icon={item.categoryIcon} className="aspect-[3.2/1] border-b border-border" label={item.categoryName} />

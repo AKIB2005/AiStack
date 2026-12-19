@@ -39,7 +39,7 @@ export function KindListing({ kind, category }: { kind: KindInfo; category?: str
         </div>
         <div className="scrollbar-thin -mx-1 mt-4 flex gap-1.5 overflow-x-auto px-1 pb-1">
           <Chip href={`/${kind.id}`} active={!category} label="All" count={listResources(kind.id).length} />
-          {kind.categories.map((c) => (
+          {kind.categories.filter((c) => counts[c.id] || c.id === category).map((c) => (
             <Chip key={c.id} href={`/${kind.id}/category/${c.id}`} active={c.id === category} label={c.name} count={counts[c.id] ?? 0} icon={c.icon} />
           ))}
         </div>

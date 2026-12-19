@@ -1,7 +1,5 @@
-import { slugify, humanize } from "@/lib/utils";
 import type { ComponentResource } from "./types";
-import reactBits from "./data/reactbits.json";
-import affectUi from "./data/affectui.json";
+import uiKit from "./data/ui-kit.json";
 
 /* ------------------------------------------------------------------ */
 /* Our own components (src/registry/aistack). Code shown + served.     */
@@ -29,73 +27,11 @@ const ORIGINALS: ComponentResource[] = [
 ];
 
 /* ------------------------------------------------------------------ */
-/* React Bits: listed and linked, installed from reactbits.dev.         */
+/* AiStack UI kit: self-contained components, blocks, illustrations    */
+/* and motion, each one file with its styles inside.                   */
 /* ------------------------------------------------------------------ */
 
-const RB_CATEGORY: Record<string, string> = {
-  TextAnimations: "text-animations",
-  Animations: "animations",
-  Backgrounds: "backgrounds",
-  Components: "interactive",
-  Micro: "micro-interactions",
-};
-
-/** React Bits "Micro" items that are really agent or chat UI. */
-const RB_OVERRIDE: Record<string, string> = {
-  AgentRelay: "agent-ui",
-  AgentGate: "agent-ui",
-  ContextMeter: "agent-ui",
-  LatticeLoader: "agent-ui",
-  StatusMark: "agent-ui",
-  CallChip: "agent-ui",
-  ThoughtLine: "agent-ui",
-  SignalOrb: "ai-chat",
-  RewriteDiff: "ai-chat",
-  SourceStack: "ai-chat",
-  GhostComplete: "ai-chat",
-  MentionDeck: "ai-chat",
-  PromptBar: "ai-chat",
-  VoicePill: "ai-chat",
-  RefineFrame: "ai-chat",
-};
-
-const RB_TAG: Record<string, string> = {
-  TextAnimations: "text-effect",
-  Animations: "animation",
-  Backgrounds: "background",
-  Components: "interactive",
-  Micro: "micro",
-};
-
-const RB_FEATURED = new Set(["SplitText", "Aurora", "Dock", "MagicBento", "PromptBar", "AgentGate", "ShinyText", "Silk"]);
-
-interface RbItem { name: string; description: string; category: string; docsUrl: string; tags: string[]; added: string }
-
-const REACT_BITS: ComponentResource[] = (reactBits as RbItem[]).map((c) => ({
-  kind: "components",
-  source: "react-bits",
-  slug: slugify(c.name),
-  title: humanize(c.name),
-  summary: c.description,
-  category: RB_OVERRIDE[c.name] ?? RB_CATEGORY[c.category] ?? "interactive",
-  tags: c.tags.length ? c.tags : [RB_TAG[c.category] ?? "ui"],
-  url: c.docsUrl,
-  added: c.added,
-  featured: RB_FEATURED.has(c.name),
-  styling: "tailwind",
-  install: `npx shadcn@latest add https://reactbits.dev/r/${c.name}-TS-TW.json`,
-  altInstalls: [
-    { label: "TypeScript + CSS", command: `npx shadcn@latest add https://reactbits.dev/r/${c.name}-TS-CSS.json` },
-    { label: "JavaScript + Tailwind", command: `npx shadcn@latest add https://reactbits.dev/r/${c.name}-JS-TW.json` },
-    { label: "jsrepo", command: `npx jsrepo@latest add https://reactbits.dev/r/${c.name}-TS-TW` },
-  ],
-}));
-
-/* ------------------------------------------------------------------ */
-/* affectUI free (MIT) items, installed from affectui.com.              */
-/* ------------------------------------------------------------------ */
-
-const AF_CATEGORY: Record<string, string> = {
+const KIT_CATEGORY: Record<string, string> = {
   Avatar: "primitives", Badge: "primitives", Button: "primitives", Card: "primitives", "Icon Button": "primitives",
   Kbd: "primitives", Separator: "primitives", Skeleton: "feedback", Spinner: "feedback",
   Checkbox: "inputs-forms", "Color Picker": "inputs-forms", "Date Picker": "inputs-forms", "Form Field": "inputs-forms",
@@ -112,29 +48,26 @@ const AF_CATEGORY: Record<string, string> = {
   "Thinking Loader": "ai-chat", "Message Actions": "ai-chat", "Reaction Bar": "ai-chat",
 };
 
-const AF_SECTION: Record<string, string> = { Blocks: "blocks", Illustrations: "illustrations", Motion: "animations" };
-const AF_FEATURED = new Set(["Tool Call Card", "Decision Inbox", "Thinking Loader", "Agent Team", "Shimmer Loader"]);
+const KIT_SECTION: Record<string, string> = { Blocks: "blocks", Illustrations: "illustrations", Motion: "animations" };
+const KIT_FEATURED = new Set(["Tool Call Card", "Decision Inbox", "Thinking Loader", "Agent Team", "Shimmer Loader", "Email Draft"]);
 
-interface AfItem { name: string; docsUrl: string; description: string; install: string; section: string }
+interface KitItem { name: string; slug: string; description: string; section: string; classic: boolean }
 
-const AFFECT_UI: ComponentResource[] = (affectUi as AfItem[]).map((c) => {
-  const classic = c.install.endsWith("-clean.json") ? c.install.replace("-clean.json", ".json") : null;
-  return {
-    kind: "components",
-    source: "affectui",
-    slug: slugify(c.name),
-    title: c.name,
-    summary: c.description.replace(/\s*–\s*/g, ": "),
-    category: AF_SECTION[c.section] ?? AF_CATEGORY[c.name] ?? "primitives",
-    tags: c.section === "Components" ? ["zero-deps", "dark-mode"] : [c.section.toLowerCase(), "zero-deps"],
-    url: c.docsUrl,
-    added: "2026-06-01",
-    featured: AF_FEATURED.has(c.name),
-    styling: "inline",
-    install: c.install,
-    altInstalls: classic ? [{ label: "Classic style", command: classic }] : undefined,
-  } satisfies ComponentResource;
-});
+const UI_KIT: ComponentResource[] = (uiKit as KitItem[]).map((c) => ({
+  kind: "components",
+  source: "aistack",
+  slug: c.slug,
+  localId: c.slug,
+  title: c.name,
+  summary: c.description.replace(/\s*–\s*/g, ": "),
+  category: KIT_SECTION[c.section] ?? KIT_CATEGORY[c.name] ?? "primitives",
+  tags: c.section === "Components" ? ["zero-deps", "dark-mode"] : [c.section.toLowerCase(), "zero-deps"],
+  added: "2026-12-19",
+  featured: KIT_FEATURED.has(c.name),
+  styling: "inline",
+  install: `npx shadcn@latest add {{SITE}}/r/${c.slug}.json`,
+  altInstalls: c.classic ? [{ label: "Classic style", command: `npx shadcn@latest add {{SITE}}/r/${c.slug}-classic.json` }] : undefined,
+}));
 
 /* ------------------------------------------------------------------ */
 
@@ -149,4 +82,4 @@ function dedupe(items: ComponentResource[]): ComponentResource[] {
   });
 }
 
-export const COMPONENTS: ComponentResource[] = dedupe([...ORIGINALS, ...AFFECT_UI, ...REACT_BITS]);
+export const COMPONENTS: ComponentResource[] = dedupe([...ORIGINALS, ...UI_KIT]);

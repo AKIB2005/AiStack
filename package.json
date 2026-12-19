@@ -13,8 +13,10 @@
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
+    "@hugeicons/core-free-icons": "^4.5.0",
     "clsx": "^2.1.1",
     "lucide-react": "^1.94.0",
+    "marked": "^18.4.2",
     "motion": "^15.0.3",
     "next": "16.5.3",
     "react": "19.3.1",
