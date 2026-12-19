@@ -9,7 +9,7 @@ const eslintConfig = defineConfig([
     // UI kit files come from an upstream library and are kept close to it so
     // future updates stay easy to merge. They run correctly but use patterns
     // the React Compiler rules flag (refs read during render and similar).
-    files: ["src/registry/aistack/**/*.tsx"],
+    files: ["src/registry/aistack/**/*.{ts,tsx}", "src/components/ui/**/*.tsx", "src/hooks/**/*.ts"],
     rules: {
       "react-hooks/refs": "off",
       "react-hooks/set-state-in-effect": "off",

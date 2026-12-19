@@ -1,0 +1,554 @@
+[
+  {
+    "slug": "animated-badge",
+    "title": "Animated Badge",
+    "summary": "A pill badge with a moving gradient border, for announcing what's new.",
+    "category": "primitives",
+    "tags": [
+      "badge",
+      "announcement",
+      "gradient"
+    ]
+  },
+  {
+    "slug": "animated-frameworks",
+    "title": "Animated Frameworks",
+    "summary": "Logo cards that tilt in 3D around a beam diagram, for integrations sections.",
+    "category": "illustrations",
+    "tags": [
+      "logos",
+      "3d",
+      "integrations"
+    ]
+  },
+  {
+    "slug": "animated-list-stack",
+    "title": "Animated List",
+    "summary": "Items drop in one at a time at the top of a list, like a live notification feed.",
+    "category": "animations",
+    "tags": [
+      "list",
+      "notifications",
+      "feed"
+    ]
+  },
+  {
+    "slug": "animated-shiny-button",
+    "title": "Shiny Button",
+    "summary": "A dark button with a rotating light sweep around its border.",
+    "category": "buttons",
+    "tags": [
+      "button",
+      "shine",
+      "border"
+    ]
+  },
+  {
+    "slug": "shiny-text-sweep",
+    "title": "Shiny Text",
+    "summary": "Muted text with a bright shimmer sweeping across it.",
+    "category": "text-animations",
+    "tags": [
+      "shimmer",
+      "text",
+      "shine"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-shiny-text": "shiny-text 8s infinite"
+      }
+    },
+    "css": {
+      "@keyframes shiny-text": {
+        "0%, 90%, 100%": {
+          "background-position": "calc(-100% - var(--shiny-width)) 0"
+        },
+        "30%, 60%": {
+          "background-position": "calc(100% + var(--shiny-width)) 0"
+        }
+      }
+    }
+  },
+  {
+    "slug": "aurora-text-gradient",
+    "title": "Aurora Text",
+    "summary": "Text filled with a slowly drifting aurora gradient.",
+    "category": "text-animations",
+    "tags": [
+      "gradient",
+      "aurora",
+      "heading"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-aurora": "aurora 8s ease-in-out infinite alternate"
+      }
+    },
+    "css": {
+      "@keyframes aurora": {
+        "0%": {
+          "background-position": "0% 50%",
+          "transform": "rotate(-5deg) scale(0.9)"
+        },
+        "25%": {
+          "background-position": "50% 100%",
+          "transform": "rotate(5deg) scale(1.1)"
+        },
+        "50%": {
+          "background-position": "100% 50%",
+          "transform": "rotate(-3deg) scale(0.95)"
+        },
+        "75%": {
+          "background-position": "50% 0%",
+          "transform": "rotate(3deg) scale(1.05)"
+        },
+        "100%": {
+          "background-position": "0% 50%",
+          "transform": "rotate(-5deg) scale(0.9)"
+        }
+      }
+    }
+  },
+  {
+    "slug": "blur-fade-in",
+    "title": "Blur Fade",
+    "summary": "A wrapper that fades and un-blurs its children in when they scroll into view.",
+    "category": "animations",
+    "tags": [
+      "blur",
+      "fade",
+      "reveal"
+    ]
+  },
+  {
+    "slug": "blur-in-text",
+    "title": "Blur In Text",
+    "summary": "A heading that sharpens from a blur as it fades in.",
+    "category": "text-animations",
+    "tags": [
+      "blur",
+      "heading",
+      "reveal"
+    ]
+  },
+  {
+    "slug": "browser",
+    "title": "Interactive Browser",
+    "summary": "A working browser mockup with tabs, an address bar, back and forward, and loading states.",
+    "category": "interactive",
+    "tags": [
+      "browser",
+      "tabs",
+      "mockup"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "card-flip-hover",
+    "title": "Flip Card",
+    "summary": "A card that flips in 3D on hover to show its back.",
+    "category": "cards",
+    "tags": [
+      "flip",
+      "3d",
+      "hover"
+    ]
+  },
+  {
+    "slug": "otp-verify",
+    "title": "OTP Verification",
+    "summary": "A one-time code form with auto-advancing digit boxes and verify states.",
+    "category": "inputs-forms",
+    "tags": [
+      "otp",
+      "code",
+      "verification"
+    ]
+  },
+  {
+    "slug": "dock-text",
+    "title": "Dock Text",
+    "summary": "Letters that magnify like a dock as the cursor moves across them.",
+    "category": "text-animations",
+    "tags": [
+      "dock",
+      "magnify",
+      "letters"
+    ]
+  },
+  {
+    "slug": "fade-text",
+    "title": "Fade Text",
+    "summary": "Text that fades in from above, below or in place.",
+    "category": "text-animations",
+    "tags": [
+      "fade",
+      "text",
+      "direction"
+    ]
+  },
+  {
+    "slug": "font-weight-text",
+    "title": "Font Weight Text",
+    "summary": "Letters that grow bolder as the cursor approaches them.",
+    "category": "text-animations",
+    "tags": [
+      "variable-font",
+      "hover",
+      "weight"
+    ]
+  },
+  {
+    "slug": "inline-code-comments",
+    "title": "Inline Code Comments",
+    "summary": "A diff view with inline review comments, replies and reactions on code lines.",
+    "category": "data-display",
+    "tags": [
+      "code-review",
+      "diff",
+      "comments"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "gradual-spacing-text",
+    "title": "Gradual Spacing Text",
+    "summary": "Letters that spread into place one by one.",
+    "category": "text-animations",
+    "tags": [
+      "letters",
+      "spacing",
+      "reveal"
+    ]
+  },
+  {
+    "slug": "grid",
+    "title": "Grid Pattern",
+    "summary": "A configurable line grid background with optional highlighted cells and fades.",
+    "category": "backgrounds",
+    "tags": [
+      "grid",
+      "pattern",
+      "lines"
+    ]
+  },
+  {
+    "slug": "hacker-background",
+    "title": "Matrix Rain Background",
+    "summary": "Falling characters on a canvas, matrix style, in any color.",
+    "category": "backgrounds",
+    "tags": [
+      "matrix",
+      "canvas",
+      "code"
+    ]
+  },
+  {
+    "slug": "holographic-card",
+    "title": "Holographic Card",
+    "summary": "A card with a holographic sheen and tilt that follow the mouse.",
+    "category": "cards",
+    "tags": [
+      "holographic",
+      "tilt",
+      "shine"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "integrations",
+    "title": "Integrations Marquee",
+    "summary": "Rows of integration logos scrolling in opposite directions around a center badge.",
+    "category": "blocks",
+    "tags": [
+      "integrations",
+      "logos",
+      "marquee"
+    ],
+    "featured": true,
+    "cssVars": {
+      "theme": {
+        "animate-marquee": "marquee var(--duration) infinite linear",
+        "animate-marquee-vertical": "marquee-vertical var(--duration) linear infinite"
+      }
+    },
+    "css": {
+      "@keyframes marquee": {
+        "from": {
+          "transform": "translateX(0)"
+        },
+        "to": {
+          "transform": "translateX(calc(-100% - var(--gap)))"
+        }
+      },
+      "@keyframes marquee-vertical": {
+        "from": {
+          "transform": "translateY(0)"
+        },
+        "to": {
+          "transform": "translateY(calc(-100% - var(--gap)))"
+        }
+      }
+    }
+  },
+  {
+    "slug": "tablet-frame",
+    "title": "Tablet Frame",
+    "summary": "A tablet device frame in SVG that shows any image or content.",
+    "category": "illustrations",
+    "tags": [
+      "tablet",
+      "mockup",
+      "device"
+    ]
+  },
+  {
+    "slug": "phone-frame",
+    "title": "Phone Frame",
+    "summary": "A thin-bezel smartphone frame in SVG that shows any image or content.",
+    "category": "illustrations",
+    "tags": [
+      "phone",
+      "mockup",
+      "device"
+    ]
+  },
+  {
+    "slug": "letter-pull-up-text",
+    "title": "Letter Pull Up",
+    "summary": "Letters that rise into place one after another.",
+    "category": "text-animations",
+    "tags": [
+      "letters",
+      "pull-up",
+      "reveal"
+    ]
+  },
+  {
+    "slug": "line-shadow-heading",
+    "title": "Line Shadow Text",
+    "summary": "Text with a moving striped shadow offset behind it.",
+    "category": "text-animations",
+    "tags": [
+      "shadow",
+      "stripes",
+      "heading"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-line-shadow": "line-shadow 15s linear infinite"
+      }
+    },
+    "css": {
+      "@keyframes line-shadow": {
+        "0%": {
+          "background-position": "0 0"
+        },
+        "100%": {
+          "background-position": "100% -100%"
+        }
+      }
+    }
+  },
+  {
+    "slug": "live-button",
+    "title": "Live Button",
+    "summary": "A call-to-action button with a pulsing live dot.",
+    "category": "buttons",
+    "tags": [
+      "button",
+      "live",
+      "pulse"
+    ]
+  },
+  {
+    "slug": "logo-timeline",
+    "title": "Logo Timeline",
+    "summary": "Logos drifting along horizontal timeline rows, pausing on hover.",
+    "category": "animations",
+    "tags": [
+      "logos",
+      "timeline",
+      "scroll"
+    ]
+  },
+  {
+    "slug": "laptop-frame",
+    "title": "Laptop Frame",
+    "summary": "A laptop device frame in SVG that shows any image or content.",
+    "category": "illustrations",
+    "tags": [
+      "laptop",
+      "mockup",
+      "device"
+    ]
+  },
+  {
+    "slug": "marquee-scroller",
+    "title": "Marquee",
+    "summary": "An endlessly scrolling row or column of content that can pause on hover.",
+    "category": "animations",
+    "tags": [
+      "marquee",
+      "scroll",
+      "loop"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-marquee": "marquee var(--duration) infinite linear",
+        "animate-marquee-vertical": "marquee-vertical var(--duration) linear infinite"
+      }
+    },
+    "css": {
+      "@keyframes marquee": {
+        "from": {
+          "transform": "translateX(0)"
+        },
+        "to": {
+          "transform": "translateX(calc(-100% - var(--gap)))"
+        }
+      },
+      "@keyframes marquee-vertical": {
+        "from": {
+          "transform": "translateY(0)"
+        },
+        "to": {
+          "transform": "translateY(calc(-100% - var(--gap)))"
+        }
+      }
+    }
+  },
+  {
+    "slug": "multi-direction-slide-text",
+    "title": "Multi-Direction Slide Text",
+    "summary": "Two lines of text that slide in from opposite sides.",
+    "category": "text-animations",
+    "tags": [
+      "slide",
+      "text",
+      "direction"
+    ]
+  },
+  {
+    "slug": "orbit-rotation",
+    "title": "Orbit Rotation",
+    "summary": "Icons orbiting a center logo on concentric rings.",
+    "category": "animations",
+    "tags": [
+      "orbit",
+      "icons",
+      "rings"
+    ]
+  },
+  {
+    "slug": "browser-frame",
+    "title": "Browser Frame",
+    "summary": "A minimal desktop browser window frame with an address bar, for screenshots.",
+    "category": "illustrations",
+    "tags": [
+      "browser",
+      "mockup",
+      "screenshot"
+    ]
+  },
+  {
+    "slug": "scale-letter-text",
+    "title": "Scale Letter Text",
+    "summary": "Letters that scale up from nothing in sequence.",
+    "category": "text-animations",
+    "tags": [
+      "scale",
+      "letters",
+      "reveal"
+    ]
+  },
+  {
+    "slug": "separate-away-text",
+    "title": "Separate Away Text",
+    "summary": "Two halves of a phrase that slide apart and settle.",
+    "category": "text-animations",
+    "tags": [
+      "split",
+      "slide",
+      "heading"
+    ]
+  },
+  {
+    "slug": "svg-ripple-effect",
+    "title": "Ripple Effect",
+    "summary": "Concentric rings ripple out from an image or avatar.",
+    "category": "animations",
+    "tags": [
+      "ripple",
+      "rings",
+      "avatar"
+    ]
+  },
+  {
+    "slug": "terminal-typing",
+    "title": "Terminal",
+    "summary": "A terminal window that types a command and prints install steps line by line.",
+    "category": "animations",
+    "tags": [
+      "terminal",
+      "typing",
+      "cli"
+    ]
+  },
+  {
+    "slug": "testimonial-slider",
+    "title": "Testimonial Slider",
+    "summary": "Quotes that slide between people, with avatar tabs to jump around.",
+    "category": "blocks",
+    "tags": [
+      "testimonials",
+      "slider",
+      "quotes"
+    ]
+  },
+  {
+    "slug": "text-animate-presets",
+    "title": "Text Animate",
+    "summary": "Animate text by character, word or line with presets like blur, slide and scale.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "presets",
+      "stagger"
+    ]
+  },
+  {
+    "slug": "text-shimmer-sweep",
+    "title": "Text Shimmer",
+    "summary": "A shimmer that sweeps across text, ideal for thinking and loading labels.",
+    "category": "text-animations",
+    "tags": [
+      "shimmer",
+      "loading",
+      "text"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "wavy-text",
+    "title": "Wavy Text",
+    "summary": "Letters that bounce in a wave.",
+    "category": "text-animations",
+    "tags": [
+      "wave",
+      "letters",
+      "bounce"
+    ]
+  },
+  {
+    "slug": "word-pull-up-text",
+    "title": "Word Pull Up",
+    "summary": "Words that rise into place one after another.",
+    "category": "text-animations",
+    "tags": [
+      "words",
+      "pull-up",
+      "reveal"
+    ]
+  }
+]

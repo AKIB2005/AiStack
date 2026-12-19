@@ -11,7 +11,7 @@ export function Logo() {
           <path d="M3 17.5l9 5 9-5" opacity=".4" />
         </svg>
         <span className="text-[17px] font-black tracking-tight">
-          Ai<span className="text-accent">Stack</span>
+          Ai<span className="text-brand">Stack</span>
         </span>
       </span>
     </Link>

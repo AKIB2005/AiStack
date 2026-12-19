@@ -1,4 +1,5 @@
 import type { PromptResource } from "./types";
+import { PACKS } from "./packs.generated";
 
 const AGENTS = ["Claude Code", "Cursor", "Codex", "v0"];
 
@@ -10,7 +11,7 @@ const p = (x: Omit<PromptResource, "kind" | "source" | "variables" | "worksWith"
   ...x,
 });
 
-export const PROMPTS: PromptResource[] = [
+const OWN: PromptResource[] = [
   p({
     slug: "build-component-from-description",
     title: "Build a component that doesn't look templated",
@@ -274,4 +275,16 @@ Fix the issues in order of impact, then list anything that needs a design decisi
 - Roving tabindex or aria-activedescendant, whichever fits.
 Keep the visual design the same. Add a test that drives it with the keyboard only.`,
   }),
+];
+
+interface PackPrompt { slug: string; title: string; summary: string; category: string; tags: string[]; featured?: boolean; prompt: string }
+
+const OWN_SLUGS = new Set(OWN.map((x) => x.slug));
+
+/** Imported prompt packs (src/content/data/prompts/*.json). */
+export const PROMPTS: PromptResource[] = [
+  ...OWN,
+  ...(PACKS.prompts as PackPrompt[])
+    .filter((x) => !OWN_SLUGS.has(x.slug))
+    .map((x) => p({ slug: x.slug, title: x.title, summary: x.summary, category: x.category, tags: x.tags ?? [], featured: x.featured, added: "2026-12-19", prompt: x.prompt })),
 ];

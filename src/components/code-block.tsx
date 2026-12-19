@@ -15,8 +15,8 @@ export function CodeBlock({
   maxHeight?: number;
 }) {
   return (
-    <div className={cn("overflow-hidden rounded-xl border border-border bg-surface-2", className)}>
-      <div className="flex items-center justify-between border-b border-border px-3 py-1.5">
+    <div className={cn("overflow-hidden rounded-xl border border-line bg-surface-2", className)}>
+      <div className="flex items-center justify-between border-b border-line px-3 py-1.5">
         <span className="font-mono text-xs text-subtle">{title ?? "shell"}</span>
         <CopyButton value={code} label="Copy" />
       </div>

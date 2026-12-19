@@ -3,6 +3,8 @@ import { COMPONENTS } from "./components";
 import { PROMPTS } from "./prompts";
 import { SKILLS } from "./skills";
 import { MCP_SERVERS } from "./mcp";
+import { AGENTS, agentInstall } from "./agents";
+import { RULES, ruleInstall } from "./rules";
 import { KINDS, SOURCES, getKind } from "./taxonomy";
 import type { Kind, Resource } from "./types";
 
@@ -18,10 +20,12 @@ const BY_KIND: Record<Kind, Resource[]> = {
   components: COMPONENTS,
   prompts: PROMPTS,
   skills: SKILLS,
+  agents: AGENTS,
+  rules: RULES,
   mcp: MCP_SERVERS,
 };
 
-export const ALL: Resource[] = [...COMPONENTS, ...PROMPTS, ...SKILLS, ...MCP_SERVERS];
+export const ALL: Resource[] = [...COMPONENTS, ...PROMPTS, ...SKILLS, ...AGENTS, ...RULES, ...MCP_SERVERS];
 
 export function listResources(kind: Kind, category?: string): Resource[] {
   const items = BY_KIND[kind];
@@ -98,13 +102,21 @@ export function hrefFor(r: Pick<Resource, "kind" | "slug">) {
 export function primaryAction(r: Resource): { label: string; value: string } {
   switch (r.kind) {
     case "components":
-      return { label: "Install", value: withSite(r.install) };
+      return r.html != null
+        ? { label: "HTML + CSS", value: `${r.html}\n\n<style>\n${r.cssCode ?? ""}\n</style>` }
+        : { label: "Install", value: withSite(r.install) };
     case "prompts":
       return { label: "Prompt", value: r.prompt };
     case "skills":
       return { label: "Install", value: withSite(r.install) };
+    case "agents":
+      return { label: "Install", value: withSite(agentInstall(r.slug)) };
+    case "rules":
+      return { label: "Install", value: withSite(ruleInstall(r.slug, r.filename)) };
     case "mcp":
-      return { label: "Claude Code", value: withSite(r.claudeCommand) };
+      return r.claudeCommand
+        ? { label: "Claude Code", value: withSite(r.claudeCommand) }
+        : { label: "Setup", value: r.url ?? r.title };
   }
 }
 

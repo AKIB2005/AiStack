@@ -1,5 +1,6 @@
 import type { ComponentResource } from "./types";
 import uiKit from "./data/ui-kit.json";
+import { PACKS } from "./packs.generated";
 
 /* ------------------------------------------------------------------ */
 /* Our own components (src/registry/aistack). Code shown + served.     */
@@ -71,15 +72,52 @@ const UI_KIT: ComponentResource[] = (uiKit as KitItem[]).map((c) => ({
 
 /* ------------------------------------------------------------------ */
 
+/* Imported packs (src/content/data/components/*.json): React components with
+   sources in src/registry/aistack/<pack>/, or pure HTML/CSS elements. */
+
+interface PackComponent {
+  slug: string;
+  title: string;
+  summary: string;
+  category: string;
+  tags: string[];
+  featured?: boolean;
+  html?: string;
+  cssCode?: string;
+  cssVars?: Record<string, Record<string, string>>;
+  css?: Record<string, unknown>;
+}
+
+const PACK_COMPONENTS: ComponentResource[] = (PACKS.components as PackComponent[]).map((c) => ({
+  kind: "components",
+  source: "aistack",
+  slug: c.slug,
+  title: c.title,
+  summary: c.summary,
+  category: c.category,
+  tags: c.tags ?? [],
+  featured: c.featured,
+  added: "2026-12-19",
+  ...(c.html != null
+    ? { styling: "css" as const, html: c.html, cssCode: c.cssCode ?? "", install: "" }
+    : {
+        styling: "tailwind" as const,
+        localId: c.slug,
+        cssVars: c.cssVars,
+        css: c.css,
+        install: `npx shadcn@latest add {{SITE}}/r/${c.slug}.json`,
+      }),
+}));
+
 /** Slugs must be unique across sources; later duplicates get the source appended. */
 function dedupe(items: ComponentResource[]): ComponentResource[] {
   const seen = new Set<string>();
   return items.map((item) => {
     let slug = item.slug;
-    if (seen.has(slug)) slug = `${slug}-${item.source}`;
+    for (let n = 2; seen.has(slug); n++) slug = `${item.slug}-${n}`;
     seen.add(slug);
     return { ...item, slug };
   });
 }
 
-export const COMPONENTS: ComponentResource[] = dedupe([...ORIGINALS, ...UI_KIT]);
+export const COMPONENTS: ComponentResource[] = dedupe([...ORIGINALS, ...UI_KIT, ...PACK_COMPONENTS]);

@@ -1,0 +1,347 @@
+[
+  {
+    "slug": "agent-steps",
+    "title": "Agent Steps",
+    "summary": "A collapsible list of the steps an agent took, with a status line on top and a vertical rail beside the steps.",
+    "category": "agent-ui",
+    "tags": [
+      "steps",
+      "agent",
+      "progress"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "chain-of-thought",
+    "title": "Chain of Thought",
+    "summary": "Shows a model's reasoning as numbered, collapsible steps connected by a line.",
+    "category": "agent-ui",
+    "tags": [
+      "reasoning",
+      "steps",
+      "thinking"
+    ]
+  },
+  {
+    "slug": "chat-code-block",
+    "title": "Chat Code Block",
+    "summary": "Syntax-highlighted code for chat answers, with an optional header row for the file name and actions.",
+    "category": "ai-chat",
+    "tags": [
+      "code",
+      "syntax",
+      "chat"
+    ]
+  },
+  {
+    "slug": "chat-container",
+    "title": "Chat Container",
+    "summary": "A scroll area for chat messages that sticks to the bottom while answers stream in, unless the user scrolls up.",
+    "category": "ai-chat",
+    "tags": [
+      "chat",
+      "scroll",
+      "stream"
+    ]
+  },
+  {
+    "slug": "chat-loader",
+    "title": "Chat Loader",
+    "summary": "Twelve loading indicators for AI replies: circular, dots, typing, wave, bars, terminal, blinking and shimmering text.",
+    "category": "loaders",
+    "tags": [
+      "loader",
+      "typing",
+      "chat"
+    ],
+    "featured": true,
+    "css": {
+      "@keyframes chat-typing": {
+        "0%, 100%": {
+          "transform": "translateY(0)",
+          "opacity": "0.5"
+        },
+        "50%": {
+          "transform": "translateY(-2px)",
+          "opacity": "1"
+        }
+      },
+      "@keyframes chat-loading-dots": {
+        "0%, 100%": {
+          "opacity": "0"
+        },
+        "50%": {
+          "opacity": "1"
+        }
+      },
+      "@keyframes chat-wave": {
+        "0%, 100%": {
+          "transform": "scaleY(1)"
+        },
+        "50%": {
+          "transform": "scaleY(0.6)"
+        }
+      },
+      "@keyframes chat-blink": {
+        "0%, 100%": {
+          "opacity": "1"
+        },
+        "50%": {
+          "opacity": "0"
+        }
+      },
+      "@keyframes chat-text-blink": {
+        "0%, 100%": {
+          "color": "var(--primary)"
+        },
+        "50%": {
+          "color": "var(--muted-foreground)"
+        }
+      },
+      "@keyframes chat-bounce-dots": {
+        "0%, 100%": {
+          "transform": "scale(0.8)",
+          "opacity": "0.5"
+        },
+        "50%": {
+          "transform": "scale(1.2)",
+          "opacity": "1"
+        }
+      },
+      "@keyframes chat-thin-pulse": {
+        "0%, 100%": {
+          "transform": "scale(0.95)",
+          "opacity": "0.8"
+        },
+        "50%": {
+          "transform": "scale(1.05)",
+          "opacity": "0.4"
+        }
+      },
+      "@keyframes chat-pulse-dot": {
+        "0%, 100%": {
+          "transform": "scale(1)",
+          "opacity": "0.8"
+        },
+        "50%": {
+          "transform": "scale(1.5)",
+          "opacity": "1"
+        }
+      },
+      "@keyframes chat-wave-bars": {
+        "0%, 100%": {
+          "transform": "scaleY(1)",
+          "opacity": "0.5"
+        },
+        "50%": {
+          "transform": "scaleY(0.6)",
+          "opacity": "1"
+        }
+      },
+      "@keyframes chat-spinner-fade": {
+        "0%": {
+          "opacity": "0"
+        },
+        "100%": {
+          "opacity": "1"
+        }
+      },
+      "@keyframes chat-shimmer": {
+        "0%": {
+          "background-position": "200% 50%"
+        },
+        "100%": {
+          "background-position": "-200% 50%"
+        }
+      }
+    }
+  },
+  {
+    "slug": "chat-message",
+    "title": "Chat Message",
+    "summary": "A chat message with avatar, plain or markdown content and a row of hover actions with tooltips.",
+    "category": "ai-chat",
+    "tags": [
+      "message",
+      "chat",
+      "actions"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "feedback-bar",
+    "title": "Feedback Bar",
+    "summary": "A small 'Was this helpful?' bar with thumbs up, thumbs down and close buttons.",
+    "category": "ai-chat",
+    "tags": [
+      "feedback",
+      "rating",
+      "chat"
+    ]
+  },
+  {
+    "slug": "file-upload",
+    "title": "Chat File Upload",
+    "summary": "Adds file picking and full-window drag and drop to any area, like a chat composer.",
+    "category": "ai-chat",
+    "tags": [
+      "upload",
+      "files",
+      "dropzone"
+    ]
+  },
+  {
+    "slug": "generated-image",
+    "title": "Generated Image",
+    "summary": "Shows an image returned by a model as base64 or bytes, with a pulsing placeholder until it is ready.",
+    "category": "ai-chat",
+    "tags": [
+      "image",
+      "generation",
+      "base64"
+    ]
+  },
+  {
+    "slug": "markdown-renderer",
+    "title": "Markdown Renderer",
+    "summary": "Renders streamed markdown with GitHub tables and line breaks, memoized per block so long answers stay fast.",
+    "category": "ai-chat",
+    "tags": [
+      "markdown",
+      "render",
+      "stream"
+    ]
+  },
+  {
+    "slug": "prompt-input",
+    "title": "Prompt Input",
+    "summary": "A chat composer whose textarea grows with its text, submits on Enter and holds action buttons with tooltips.",
+    "category": "ai-chat",
+    "tags": [
+      "input",
+      "composer",
+      "chat"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "prompt-suggestion",
+    "title": "Prompt Suggestion",
+    "summary": "Clickable suggestion chips, or list rows that highlight the matching part of the text.",
+    "category": "ai-chat",
+    "tags": [
+      "suggestions",
+      "chips",
+      "search"
+    ]
+  },
+  {
+    "slug": "reasoning",
+    "title": "Reasoning",
+    "summary": "A collapsible block for a model's reasoning that opens while it streams and closes when it finishes.",
+    "category": "ai-chat",
+    "tags": [
+      "reasoning",
+      "thinking",
+      "collapse"
+    ]
+  },
+  {
+    "slug": "response-stream",
+    "title": "Response Stream",
+    "summary": "Plays text like a model streaming it, as a typewriter or word-by-word fade. Accepts a string or an async iterable.",
+    "category": "ai-chat",
+    "tags": [
+      "stream",
+      "typewriter",
+      "text"
+    ]
+  },
+  {
+    "slug": "scroll-button",
+    "title": "Scroll to Bottom Button",
+    "summary": "A button that appears when a chat is scrolled up and jumps back to the latest message.",
+    "category": "ai-chat",
+    "tags": [
+      "scroll",
+      "button",
+      "chat"
+    ]
+  },
+  {
+    "slug": "source-citation",
+    "title": "Source Citation",
+    "summary": "An inline citation chip that shows the source's title and summary in a hover card.",
+    "category": "ai-chat",
+    "tags": [
+      "citation",
+      "sources",
+      "hover"
+    ]
+  },
+  {
+    "slug": "system-message",
+    "title": "System Message",
+    "summary": "A notice inside a conversation for system events, warnings and errors, with an optional action button.",
+    "category": "ai-chat",
+    "tags": [
+      "notice",
+      "system",
+      "alert"
+    ]
+  },
+  {
+    "slug": "thinking-bar",
+    "title": "Thinking Bar",
+    "summary": "A 'Thinking' status row with a shimmer label, a click to expand and a button to skip straight to the answer.",
+    "category": "ai-chat",
+    "tags": [
+      "thinking",
+      "status",
+      "shimmer"
+    ],
+    "css": {
+      "@keyframes chat-shimmer": {
+        "0%": {
+          "background-position": "200% 50%"
+        },
+        "100%": {
+          "background-position": "-200% 50%"
+        }
+      }
+    }
+  },
+  {
+    "slug": "thinking-shimmer",
+    "title": "Thinking Shimmer",
+    "summary": "A CSS shimmer for status text like 'Thinking' or 'Searching', using theme colors.",
+    "category": "ai-chat",
+    "tags": [
+      "shimmer",
+      "loading",
+      "text"
+    ],
+    "css": {
+      "@keyframes chat-shimmer": {
+        "0%": {
+          "background-position": "200% 50%"
+        },
+        "100%": {
+          "background-position": "-200% 50%"
+        }
+      }
+    }
+  },
+  {
+    "slug": "tool-invocation",
+    "title": "Tool Invocation",
+    "summary": "A collapsible card for one tool call showing its state, input, output and errors.",
+    "category": "agent-ui",
+    "tags": [
+      "tools",
+      "agent",
+      "trace"
+    ],
+    "featured": true
+  }
+]

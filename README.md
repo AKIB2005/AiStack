@@ -1,15 +1,19 @@
 # AiStack
 
-**The UI stack your AI agent can actually use.** A catalog of React components, copy-ready prompts, Claude skills and MCP servers, sorted into clear categories. Every item installs with one command, and agents can search and install everything through AiStack's own MCP server.
+**The UI stack your AI agent can actually use.** A catalog of 5,800+ items: React components, copy-ready prompts, Claude skills, subagents, agent rules and MCP servers, sorted into clear categories. Every item installs with one command, and agents can search and install everything through AiStack's own MCP server.
 
 ## What's inside
 
-| Kind | Items | Categories |
+| Kind | Items | Notes |
 |---|---|---|
-| Components | 85, all with live previews, docs and installs from our own registry | Agent UI, AI Chat, Animations & Motion, Interactive UI, Micro-interactions, Primitives, Inputs & Forms, Navigation & Menus, Overlays, Feedback & Status, Data Display, Blocks, Illustrations |
-| Prompts | 16 | UI Generation, Landing Pages, Refactoring, Debugging, Code Review, Testing, Documentation, Accessibility |
-| Claude Skills | 19 (4 AiStack, 15 Anthropic) | Frontend & Design, Development, Testing & QA, Documents & Files, Creative & Media, Writing & Comms, Skill Building |
-| MCP Servers | 11 | UI Registries, Browser & Testing, Docs & Search, Dev Platforms, Databases, Design |
+| Components | 1,336 | 707 React components with live previews, docs and our own shadcn registry; 629 pure HTML/CSS elements |
+| Prompts | 1,681 | Coding prompts plus a large general library (writing, business, education, dev-tool simulators, ...) |
+| Claude Skills | 588 | Hosted in full (SKILL.md + scripts/references), installable with one command |
+| Subagents | 420 | Claude Code agent files for `.claude/agents/` |
+| Agent Rules | 447 | CLAUDE.md / AGENTS.md style rules, Cursor rules and Copilot instructions by stack |
+| MCP Servers | 1,399 | Curated servers with install commands, reference servers, and a directory of official and community servers |
+
+Categories for every kind live in `src/content/taxonomy.ts`.
 
 ## Run it
 
@@ -20,7 +24,7 @@ pnpm dev        # http://localhost:3000
 
 Other scripts: `pnpm build`, `pnpm lint`, `pnpm typecheck`. Set `NEXT_PUBLIC_SITE_URL` to the public URL in production; install commands and the MCP URL are built from it.
 
-Stack: Next.js 16 (App Router, Cache Components), React 19, TypeScript (strict), Tailwind CSS 4, lucide-react, Zod.
+Stack: Next.js 16 (App Router, Cache Components), React 19, TypeScript (strict), Tailwind CSS 4, shadcn/ui, motion, lucide-react, Zod. A full build prerenders about 11,600 pages in under 3 minutes.
 
 ## For agents
 
@@ -36,43 +40,43 @@ Stack: Next.js 16 (App Router, Cache Components), React 19, TypeScript (strict),
 
 ```
 src/
-  content/            all catalog data: one file per kind, plus the taxonomy
-    taxonomy.ts       kinds, categories and sources (edit this to add a category)
-    components.ts     AiStack components and UI kit
-    docs/*.md         usage, props and accessibility docs for UI kit items
-    prompts.ts        copy-ready prompts
-    skills.ts         Claude skills
-    mcp.ts            MCP servers
-    data/*.json       upstream component lists (extracted from their repos)
-  registry/aistack/   source of every AiStack component (served by /r/<name>.json)
-  registry/previews.tsx, demos-*.tsx  live demos for those components
-  app/                pages: /, /[kind], /[kind]/category/[category], /[kind]/[slug],
-                      /categories, /connect, /sources, /api/mcp, /r, /raw, /llms.txt
-  components/         site UI (header, sidebars, cards, browser, command palette)
-  lib/mcp.ts          the MCP server
-scripts/build-registry.mts  bundles registry sources into src/registry/generated.ts
+  content/
+    taxonomy.ts          kinds, categories and sources (edit this to add a category)
+    components.ts, prompts.ts, skills.ts, agents.ts, rules.ts, mcp.ts
+                         hand-written items + loaders for imported packs
+    data/<kind>/<pack>.json   imported packs (one file per pack)
+    docs/<slug>.md       component docs
+    packs.generated.ts   generated: imports every pack JSON
+  registry/
+    aistack/<pack>/<slug>.tsx  component sources (served by /r/<slug>.json)
+    demos/<pack>/<slug>.tsx    one live demo per component (lazy-loaded)
+    generated.ts, demo-loaders.generated.ts   generated
+  components/ui/         shadcn/ui base components used by the catalog
+  app/                   pages, /api/mcp, /r, /raw/*, /llms.txt, /search-index.json
+  lib/mcp.ts             the MCP server
+scripts/build-registry.mts   build step: sources, docs, demos, packs, CSS, THIRD_PARTY_NOTICES.md
+third-party/<pack>.LICENSE.txt  upstream license of each imported pack
+docs/IMPORT_SPEC.md      how to import a new pack
 ```
 
 ## Adding content
 
-- **Prompt**: add a `p({...})` entry to `src/content/prompts.ts`. `{{placeholders}}` are detected automatically.
-- **Skill**: add an `own({...})` entry with its full `skillMd` to `src/content/skills.ts`.
-- **MCP server**: add an `m({...})` entry to `src/content/mcp.ts` using `http(...)` or `stdio(...)`.
-- **Our own component**: add `src/registry/aistack/<name>.tsx`, a demo in `src/registry/previews.tsx`, and an `own({...})` entry in `src/content/components.ts`. `pnpm dev`/`build` regenerate the registry.
-- **New category**: add it to `KINDS` in `src/content/taxonomy.ts` first.
+- **A whole pack:** follow [docs/IMPORT_SPEC.md](docs/IMPORT_SPEC.md). Drop the JSON in `src/content/data/<kind>/`, sources and demos in `src/registry/`, the license in `third-party/`, then run `pnpm registry` (or `pnpm dev`).
+- **Single prompt or skill by hand:** add an entry in `src/content/prompts.ts` or `src/content/skills.ts`.
+- **New category:** add it to `KINDS` in `src/content/taxonomy.ts` first.
 
 ## Sources and licenses
 
-AiStack is a catalog; items from other libraries stay theirs.
+Everything hosted here comes from projects whose licenses allow copying and modifying (MIT, Apache-2.0, CC0, CC-BY). Their notices are kept, as those licenses require, in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (generated from `third-party/`) and in a short header in each copied source file. AiStack's own items are MIT. Visitors see everything under the AiStack name.
 
-- **Anthropic skills** ([repo](https://github.com/anthropics/skills)) are linked and installed from Anthropic's plugin marketplace.
-- MCP servers link to their vendors' official pages.
-
-AiStack's own components, prompts and skills are MIT. Part of the UI kit is modified from MIT-licensed work; its copyright notice is kept in each of those files and in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), as the MIT License requires.
+The MCP directory lists third-party servers; their setup lives on each vendor's page.
 
 ## Known gaps
 
-- Text Animations and Backgrounds are defined in the taxonomy but have no items yet, so they are hidden from navigation until they do.
+- Categories and summaries of imported prompts, rules and MCP entries were assigned by keyword rules; some will be in the wrong category.
+- Most MCP directory entries have no install command (setup is on the vendor's page).
+- A few component previews are taller than the preview box and scroll inside it.
+
 
 - Unknown URLs render the 404 page but return HTTP 200, because pages stream with Cache Components on.
 - MCP install commands and tool names for third-party servers were taken from their public docs and should be re-checked before launch.

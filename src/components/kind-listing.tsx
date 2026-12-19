@@ -14,8 +14,8 @@ export function KindListing({ kind, category }: { kind: KindInfo; category?: str
 
   return (
     <>
-      <header className="mb-4 rounded-xl border border-border bg-surface p-5 sm:p-6">
-        <nav aria-label="Breadcrumb" className="mb-2 text-sm text-muted">
+      <header className="mb-4 rounded-xl border border-line bg-surface p-5 sm:p-6">
+        <nav aria-label="Breadcrumb" className="mb-2 text-sm text-dim">
           <Link href="/" className="hover:text-fg">Home</Link>
           <span className="mx-1.5 text-subtle">/</span>
           {cat ? (
@@ -29,12 +29,12 @@ export function KindListing({ kind, category }: { kind: KindInfo; category?: str
           )}
         </nav>
         <div className="flex items-start gap-3">
-          <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-accent-soft text-accent">
+          <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-brand-soft text-brand">
             <Icon name={cat?.icon ?? kind.icon} className="size-5" />
           </span>
           <div>
             <h1 className="text-2xl font-black tracking-tight sm:text-3xl">{cat ? cat.name : kind.name}</h1>
-            <p className="mt-1 max-w-2xl text-muted">{cat ? cat.description : kind.description}</p>
+            <p className="mt-1 max-w-2xl text-dim">{cat ? cat.description : kind.description}</p>
           </div>
         </div>
         <div className="scrollbar-thin -mx-1 mt-4 flex gap-1.5 overflow-x-auto px-1 pb-1">
@@ -44,7 +44,7 @@ export function KindListing({ kind, category }: { kind: KindInfo; category?: str
           ))}
         </div>
       </header>
-      <ResourceBrowser items={items.map(toCard)} sources={sourceIds.map((id) => ({ id, name: SOURCES[id].name }))} />
+      <ResourceBrowser items={items.map((r) => toCard(r))} sources={sourceIds.map((id) => ({ id, name: SOURCES[id].name }))} />
     </>
   );
 }
@@ -56,7 +56,7 @@ function Chip({ href, active, label, count, icon }: { href: string; active: bool
       aria-current={active ? "page" : undefined}
       className={cn(
         "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm transition",
-        active ? "border-fg bg-fg text-bg" : "border-border bg-surface text-muted hover:border-subtle hover:text-fg",
+        active ? "border-fg bg-fg text-bg" : "border-line bg-surface text-dim hover:border-subtle hover:text-fg",
       )}
     >
       {icon && <Icon name={icon} className="size-3.5" />}

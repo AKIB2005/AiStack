@@ -10,16 +10,16 @@ export default function CategoriesPage() {
   return (
     <PageShell>
       <h1 className="mb-1 text-3xl font-black tracking-tight">All categories</h1>
-      <p className="mb-6 text-muted">Every item belongs to one kind and exactly one category. Tags cut across categories.</p>
+      <p className="mb-6 text-dim">Every item belongs to one kind and exactly one category. Tags cut across categories.</p>
       <div className="space-y-8">
         {KINDS.map((k) => {
           const counts = countByCategory(k.id);
           return (
             <section key={k.id}>
               <div className="mb-3 flex items-center gap-2">
-                <Icon name={k.icon} className="size-5 text-accent" />
+                <Icon name={k.icon} className="size-5 text-brand" />
                 <h2 className="text-xl font-bold">
-                  <Link href={`/${k.id}`} className="hover:text-accent">{k.name}</Link>
+                  <Link href={`/${k.id}`} className="hover:text-brand">{k.name}</Link>
                 </h2>
               </div>
               <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
@@ -27,16 +27,16 @@ export default function CategoriesPage() {
                   <Link
                     key={c.id}
                     href={`/${k.id}/category/${c.id}`}
-                    className="group flex gap-3 rounded-xl border border-border bg-surface p-4 transition hover:border-accent"
+                    className="group flex gap-3 rounded-xl border border-line bg-surface p-4 transition hover:border-brand"
                   >
-                    <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-accent">
+                    <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-brand-soft text-brand">
                       <Icon name={c.icon} className="size-4" />
                     </span>
                     <span>
-                      <span className="flex items-center gap-2 font-semibold group-hover:text-accent">
+                      <span className="flex items-center gap-2 font-semibold group-hover:text-brand">
                         {c.name} <span className="text-xs font-normal text-subtle">{counts[c.id] ?? 0}</span>
                       </span>
-                      <span className="mt-0.5 block text-sm text-muted">{c.description}</span>
+                      <span className="mt-0.5 block text-sm text-dim">{c.description}</span>
                     </span>
                   </Link>
                 ))}

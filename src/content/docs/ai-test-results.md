@@ -1,0 +1,40 @@
+### Usage
+
+With no `suites`, the component plays the demo above. Pass `suites` and it draws your agent's run: each suite has its `tests`, each test a `status` of `pending`, `running`, `pass`, `fail` or `skip`. Give a failed test an `error` with `expected` and `received` and it shows them side by side.
+
+Most test runners can report as JSON, so a tool that runs them can return suites in this shape:
+
+```tsx
+"use client";
+
+import { isToolUIPart, type UIMessage } from "ai";
+import AITestResults, {
+  type TestSuite,
+} from "@/components/ui/ai-test-results";
+
+export function TestRuns({
+  message,
+  live,
+}: {
+  message: UIMessage;
+  /** Suites your app has received while the run streams, by tool call id. */
+  live: Record<string, TestSuite[]>;
+}) {
+  return message.parts
+    .filter(isToolUIPart)
+    .filter((part) => part.type === "tool-run_tests")
+    .map((part) => (
+      <AITestResults
+        command={(part.input as { command?: string } | undefined)?.command}
+        key={part.toolCallId}
+        suites={
+          part.state === "output-available"
+            ? (part.output as { suites: TestSuite[] }).suites
+            : (live[part.toolCallId] ?? [])
+        }
+      />
+    ));
+}
+```
+
+A suite with failures opens by itself once it finishes; after that, the person's own toggle wins. The root carries `data-state` with `running`, `passed` or `failed`.

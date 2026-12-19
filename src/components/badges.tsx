@@ -5,7 +5,7 @@ import type { SourceId } from "@/content/types";
 
 export function Tag({ tag, className }: { tag: string; className?: string }) {
   return (
-    <span className={cn("rounded-md px-1.5 py-0.5 text-[13px] text-muted transition hover:bg-surface-2 hover:text-fg", className)}>
+    <span className={cn("rounded-md px-1.5 py-0.5 text-[13px] text-dim transition hover:bg-surface-2 hover:text-fg", className)}>
       <span className="text-subtle">#</span>
       {tag}
     </span>
@@ -36,9 +36,9 @@ export function SourceAvatar({ source, size = "md" }: { source: SourceId; size?:
 }
 
 export function KindPill({ href, children, className }: { href?: string; children: React.ReactNode; className?: string }) {
-  const cls = cn("inline-flex items-center gap-1 rounded-full border border-border bg-surface px-2 py-0.5 text-xs font-medium text-muted", className);
+  const cls = cn("inline-flex items-center gap-1 rounded-full border border-line bg-surface px-2 py-0.5 text-xs font-medium text-dim", className);
   return href ? (
-    <Link href={href} className={cn(cls, "hover:border-accent hover:text-accent")}>
+    <Link href={href} className={cn(cls, "hover:border-brand hover:text-brand")}>
       {children}
     </Link>
   ) : (

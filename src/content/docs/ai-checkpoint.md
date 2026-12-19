@@ -1,0 +1,46 @@
+### Usage
+
+With no `turns`, the component runs the demo above: point at a checkpoint, press Restore, then Redo or send an edited message. Pass `turns` and it draws your conversation with a checkpoint before each turn. Restoring calls `onRestore` with that turn's id, so your app can roll its own state back (a document, a cart, files) to before that turn.
+
+```tsx
+"use client";
+
+import { useState } from "react";
+import AICheckpoint, {
+  type CheckpointTurn,
+} from "@/components/ui/ai-checkpoint";
+
+export function Editor({
+  turns,
+  rollback,
+  send,
+}: {
+  turns: CheckpointTurn[];
+  /** Puts your app's state back to before this turn. */
+  rollback: (turnId: string | null) => void;
+  send: (text: string, replacing: string | null) => void;
+}) {
+  const [restoredTo, setRestoredTo] = useState<string | null>(null);
+
+  return (
+    <AICheckpoint
+      onRedo={() => {
+        rollback(null);
+        setRestoredTo(null);
+      }}
+      onRestore={(id) => {
+        rollback(id);
+        setRestoredTo(id);
+      }}
+      onSend={(text) => {
+        send(text, restoredTo);
+        setRestoredTo(null);
+      }}
+      restoredTo={restoredTo}
+      turns={turns}
+    />
+  );
+}
+```
+
+Leave `restoredTo` out and the component keeps track itself. Sending after a restore replaces the undone turns, so Redo goes away. The root carries `data-state="restored"` or `"live"`.

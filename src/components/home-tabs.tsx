@@ -19,7 +19,7 @@ export function HomeTabs({ tabs }: { tabs: { id: string; label: string; content:
             onClick={() => setActive(t.id)}
             className={cn(
               "rounded-lg px-3 py-2 text-base transition",
-              active === t.id ? "bg-surface font-bold text-fg shadow-sm" : "text-muted hover:bg-surface hover:text-accent",
+              active === t.id ? "bg-surface font-bold text-fg shadow-sm" : "text-dim hover:bg-surface hover:text-brand",
             )}
           >
             {t.label}

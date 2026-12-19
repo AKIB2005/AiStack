@@ -1,4 +1,5 @@
 import type { SkillResource } from "./types";
+import { PACKS } from "./packs.generated";
 
 /* ------------------------------------------------------------------ */
 /* Anthropic's example skills: linked, installed from their repo.      */
@@ -196,4 +197,44 @@ List findings as \`file:line — issue — fix\`, highest impact first. Fix the 
   }),
 ];
 
-export const SKILLS: SkillResource[] = [...OWN, ...ANTHROPIC];
+interface PackSkill {
+  slug: string;
+  title: string;
+  summary: string;
+  category: string;
+  tags: string[];
+  featured?: boolean;
+  skillMd: string;
+  files?: { path: string; content: string }[];
+}
+
+/** Shell commands that download a skill folder from this site into .claude/skills. */
+export function skillInstall(slug: string, files: { path: string }[] = []): string {
+  const dirs = [...new Set(files.map((f) => f.path.split("/").slice(0, -1).join("/")).filter(Boolean))];
+  return [
+    `mkdir -p ${[`.claude/skills/${slug}`, ...dirs.map((d) => `.claude/skills/${slug}/${d}`)].join(" ")}`,
+    `curl -fsSL {{SITE}}/raw/skills/${slug} -o .claude/skills/${slug}/SKILL.md`,
+    ...files.map((f) => `curl -fsSL {{SITE}}/raw/skills/${slug}/${f.path} -o .claude/skills/${slug}/${f.path}`),
+  ].join("\n");
+}
+
+const PACK_SKILLS: SkillResource[] = (PACKS.skills as PackSkill[]).map((x) => ({
+  kind: "skills",
+  source: "aistack",
+  author: "AiStack",
+  added: "2026-12-19",
+  slug: x.slug,
+  title: x.title,
+  summary: x.summary,
+  category: x.category,
+  tags: x.tags ?? [],
+  featured: x.featured,
+  skillMd: x.skillMd,
+  files: x.files,
+  install: skillInstall(x.slug, x.files),
+}));
+
+const HOSTED = new Set([...OWN, ...PACK_SKILLS].map((x) => x.slug));
+
+/** Link-only entries are dropped once we host a skill under the same slug. */
+export const SKILLS: SkillResource[] = [...OWN, ...PACK_SKILLS, ...ANTHROPIC.filter((x) => !HOSTED.has(x.slug))];

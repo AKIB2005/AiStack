@@ -23,7 +23,7 @@ function StreamingDemo() {
   return (
     <div className="w-full max-w-md space-y-3">
       <StreamingText key={run} text={ANSWER} className="text-sm" />
-      <button onClick={() => setRun((r) => r + 1)} className="rounded-md border border-border px-2 py-1 text-xs text-muted hover:text-fg">
+      <button onClick={() => setRun((r) => r + 1)} className="rounded-md border border-line px-2 py-1 text-xs text-dim hover:text-fg">
         Replay
       </button>
     </div>

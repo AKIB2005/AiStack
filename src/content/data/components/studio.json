@@ -1,0 +1,1310 @@
+[
+  {
+    "slug": "agent-suggest-card-stack",
+    "title": "Agent Suggestion Stack",
+    "summary": "A fanned stack of suggestion cards an agent can offer as next steps. Click to cycle through ideas or pick one.",
+    "category": "agent-ui",
+    "tags": [
+      "agent",
+      "suggestions",
+      "cards",
+      "stack"
+    ]
+  },
+  {
+    "slug": "ai-instructions",
+    "title": "AI Instructions Manager",
+    "summary": "A popover for toggling, searching and creating the custom instructions an assistant follows.",
+    "category": "ai-chat",
+    "tags": [
+      "instructions",
+      "popover",
+      "settings",
+      "ai"
+    ]
+  },
+  {
+    "slug": "analytics-chart",
+    "title": "Gradient Analytics Chart",
+    "summary": "A gradient line chart with a floating tooltip card that follows the cursor.",
+    "category": "data-display",
+    "tags": [
+      "chart",
+      "analytics",
+      "tooltip",
+      "gradient"
+    ]
+  },
+  {
+    "slug": "phone-mockup",
+    "title": "Phone Mockup",
+    "summary": "A modern smartphone frame with a pill-shaped notch, status bar and selectable frame colors. Drop any screen inside.",
+    "category": "illustrations",
+    "tags": [
+      "mockup",
+      "phone",
+      "device",
+      "frame"
+    ]
+  },
+  {
+    "slug": "keyboard-mockup",
+    "title": "Keyboard Mockup",
+    "summary": "A compact laptop-style keyboard drawn in code, with function row icons and pressable keys.",
+    "category": "illustrations",
+    "tags": [
+      "mockup",
+      "keyboard",
+      "device"
+    ]
+  },
+  {
+    "slug": "display-mockup",
+    "title": "Desktop Display Mockup",
+    "summary": "An aluminum desktop monitor frame with screen modes and an interactive app dock.",
+    "category": "illustrations",
+    "tags": [
+      "mockup",
+      "monitor",
+      "device",
+      "dock"
+    ]
+  },
+  {
+    "slug": "watch-mockup",
+    "title": "Smartwatch Mockup",
+    "summary": "A rugged smartwatch case with complications, crown and action button, all in code.",
+    "category": "illustrations",
+    "tags": [
+      "mockup",
+      "watch",
+      "device"
+    ]
+  },
+  {
+    "slug": "bg-animate-button",
+    "title": "Animated Background Button",
+    "summary": "A button with a spinning gradient behind it, in several speeds and color palettes.",
+    "category": "buttons",
+    "tags": [
+      "button",
+      "gradient",
+      "animated"
+    ]
+  },
+  {
+    "slug": "bg-animated-fractal-dot-grid",
+    "title": "Fractal Dot Grid Background",
+    "summary": "An animated canvas grid of dots that ripples in fractal waves, tuned for performance.",
+    "category": "backgrounds",
+    "tags": [
+      "canvas",
+      "dots",
+      "grid",
+      "waves"
+    ]
+  },
+  {
+    "slug": "bg-animated-gradient",
+    "title": "Animated Gradient Background",
+    "summary": "A slowly shifting mesh of color blobs for hero sections, with presets you can tweak.",
+    "category": "backgrounds",
+    "tags": [
+      "gradient",
+      "hero",
+      "blobs"
+    ]
+  },
+  {
+    "slug": "bg-media",
+    "title": "Background Media",
+    "summary": "A full-bleed image or video background with light or dark overlay and a play/pause control.",
+    "category": "backgrounds",
+    "tags": [
+      "video",
+      "image",
+      "hero",
+      "overlay"
+    ]
+  },
+  {
+    "slug": "canvas-fractal-grid",
+    "title": "Interactive Fractal Grid",
+    "summary": "A canvas dot grid that reacts to the mouse with waves and glow.",
+    "category": "backgrounds",
+    "tags": [
+      "canvas",
+      "interactive",
+      "dots",
+      "mouse"
+    ]
+  },
+  {
+    "slug": "choice-poll",
+    "title": "Choice Poll",
+    "summary": "A single or multiple choice poll with optional results bars and full keyboard support.",
+    "category": "inputs-forms",
+    "tags": [
+      "poll",
+      "vote",
+      "radio",
+      "results"
+    ]
+  },
+  {
+    "slug": "circuit-board",
+    "title": "Circuit Board Illustration",
+    "summary": "An animated circuit with glowing traces running into a central chip, for hero or product sections.",
+    "category": "illustrations",
+    "tags": [
+      "svg",
+      "circuit",
+      "glow",
+      "hero"
+    ]
+  },
+  {
+    "slug": "code-block-window",
+    "title": "Code Window",
+    "summary": "A code block in a window frame with file tabs, copy button and smooth tab transitions.",
+    "category": "data-display",
+    "tags": [
+      "code",
+      "tabs",
+      "copy",
+      "window"
+    ]
+  },
+  {
+    "slug": "collab-avatar",
+    "title": "Collaborator Avatar",
+    "summary": "A colored initials avatar for showing who is in a shared document.",
+    "category": "primitives",
+    "tags": [
+      "avatar",
+      "collaboration",
+      "presence"
+    ]
+  },
+  {
+    "slug": "collab-toolbar",
+    "title": "Collaboration Toolbar",
+    "summary": "A floating toolbar with stacked collaborator avatars and quick actions for multiplayer editors.",
+    "category": "navigation",
+    "tags": [
+      "toolbar",
+      "avatars",
+      "collaboration"
+    ]
+  },
+  {
+    "slug": "color-picker-swatch",
+    "title": "Swatch Color Picker",
+    "summary": "A compact swatch that opens an HSL color picker with hex input.",
+    "category": "inputs-forms",
+    "tags": [
+      "color",
+      "picker",
+      "hsl",
+      "swatch"
+    ]
+  },
+  {
+    "slug": "copy-button",
+    "title": "Copy Button",
+    "summary": "A button that copies text to the clipboard and morphs into a check mark.",
+    "category": "micro-interactions",
+    "tags": [
+      "copy",
+      "clipboard",
+      "button"
+    ]
+  },
+  {
+    "slug": "cosmic-button",
+    "title": "Cosmic Button",
+    "summary": "A button or link with a spinning neon conic border.",
+    "category": "buttons",
+    "tags": [
+      "button",
+      "border",
+      "glow",
+      "link"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-cosmic-spin": "cosmic-spin 3s linear infinite",
+        "animate-cosmic-spin-slow": "cosmic-spin-slow 5s linear infinite"
+      }
+    },
+    "css": {
+      "@keyframes cosmic-spin": {
+        "from": {
+          "transform": "rotate(0deg)"
+        },
+        "to": {
+          "transform": "rotate(360deg)"
+        }
+      },
+      "@keyframes cosmic-spin-slow": {
+        "from": {
+          "transform": "rotate(0deg)"
+        },
+        "to": {
+          "transform": "rotate(-360deg)"
+        }
+      }
+    }
+  },
+  {
+    "slug": "cutout-card",
+    "title": "Cutout Card",
+    "summary": "An image card with notched corners, inset labels, pins and reveal-on-hover actions.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "image",
+      "hover",
+      "cutout"
+    ]
+  },
+  {
+    "slug": "direction-aware-tabs",
+    "title": "Direction-Aware Tabs",
+    "summary": "Tabs whose content slides in from the side you moved toward, with a sliding pill indicator.",
+    "category": "navigation",
+    "tags": [
+      "tabs",
+      "motion",
+      "indicator"
+    ]
+  },
+  {
+    "slug": "distorted-glass",
+    "title": "Distorted Glass",
+    "summary": "A frosted glass band using SVG noise filters to blur and warp what sits behind it.",
+    "category": "backgrounds",
+    "tags": [
+      "glass",
+      "filter",
+      "blur",
+      "svg"
+    ]
+  },
+  {
+    "slug": "dither-image-canvas",
+    "title": "Dither Image",
+    "summary": "An image figure with an ordered dither effect and adjustable partial-reveal overlays.",
+    "category": "animations",
+    "tags": [
+      "image",
+      "dither",
+      "retro",
+      "overlay"
+    ]
+  },
+  {
+    "slug": "dock-magnify",
+    "title": "Magnifying Dock",
+    "summary": "An app dock whose icons grow as the cursor passes over them, with expandable panels.",
+    "category": "interactive",
+    "tags": [
+      "dock",
+      "magnify",
+      "hover",
+      "menu"
+    ]
+  },
+  {
+    "slug": "dynamic-island",
+    "title": "Dynamic Island",
+    "summary": "A pill that morphs between compact, medium, large and tall states to show live activity.",
+    "category": "interactive",
+    "tags": [
+      "island",
+      "morph",
+      "status",
+      "pill"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "edge-blur",
+    "title": "Edge Blur",
+    "summary": "Stacked backdrop-blur layers with a gradient mask that soften the top or bottom of a scroll area.",
+    "category": "animations",
+    "tags": [
+      "blur",
+      "mask",
+      "scroll",
+      "edge"
+    ]
+  },
+  {
+    "slug": "expandable-screen",
+    "title": "Expandable Screen",
+    "summary": "A button that morphs into a full-screen panel using shared layout animations.",
+    "category": "overlays",
+    "tags": [
+      "fullscreen",
+      "morph",
+      "layout",
+      "modal"
+    ]
+  },
+  {
+    "slug": "expandable",
+    "title": "Expandable Card",
+    "summary": "A compound expandable card that grows to reveal more content, with presets for timing and direction.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "expand",
+      "accordion",
+      "motion"
+    ]
+  },
+  {
+    "slug": "family-button",
+    "title": "Family Button",
+    "summary": "A round button that expands into a panel of actions, then folds back.",
+    "category": "micro-interactions",
+    "tags": [
+      "button",
+      "expand",
+      "menu"
+    ]
+  },
+  {
+    "slug": "family-drawer",
+    "title": "Multi-View Drawer",
+    "summary": "A bottom drawer that animates its height as it moves between views, for settings and flows.",
+    "category": "overlays",
+    "tags": [
+      "drawer",
+      "views",
+      "sheet",
+      "mobile"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "feature-carousel",
+    "title": "Feature Carousel",
+    "summary": "A stepped product tour that animates screenshots in and out for each feature.",
+    "category": "blocks",
+    "tags": [
+      "carousel",
+      "features",
+      "steps",
+      "landing"
+    ]
+  },
+  {
+    "slug": "feature-poll",
+    "title": "Feature Poll",
+    "summary": "Let users vote on which feature to build next, with single or multiple choice and live results.",
+    "category": "inputs-forms",
+    "tags": [
+      "poll",
+      "features",
+      "vote"
+    ]
+  },
+  {
+    "slug": "feature-sticky-section",
+    "title": "Sticky Feature Section",
+    "summary": "A section with a sticky sidebar list that swaps the panel beside it as you scroll or click.",
+    "category": "blocks",
+    "tags": [
+      "sticky",
+      "scroll",
+      "features",
+      "section"
+    ]
+  },
+  {
+    "slug": "feature-voting",
+    "title": "Feature Voting List",
+    "summary": "A list of feature requests with up-votes and optional sorting by votes.",
+    "category": "data-display",
+    "tags": [
+      "voting",
+      "list",
+      "feedback"
+    ]
+  },
+  {
+    "slug": "file-icons",
+    "title": "File Type Icons",
+    "summary": "A set of colored icons for common file types and languages.",
+    "category": "primitives",
+    "tags": [
+      "icons",
+      "files",
+      "languages"
+    ]
+  },
+  {
+    "slug": "floating-panel",
+    "title": "Floating Panel",
+    "summary": "A trigger that morphs into a floating panel with forms, color pickers or actions.",
+    "category": "overlays",
+    "tags": [
+      "panel",
+      "popover",
+      "morph"
+    ]
+  },
+  {
+    "slug": "fluid-ai-workloads",
+    "title": "Fluid Workloads Illustration",
+    "summary": "An animated illustration of AI workloads flowing between compute nodes.",
+    "category": "illustrations",
+    "tags": [
+      "ai",
+      "workloads",
+      "animated",
+      "svg"
+    ]
+  },
+  {
+    "slug": "folded-card",
+    "title": "Folded Card",
+    "summary": "A card with a folded corner cut using clip-path.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "fold",
+      "clip-path"
+    ]
+  },
+  {
+    "slug": "gateway-endpoint-illustration",
+    "title": "Gateway Endpoint Illustration",
+    "summary": "An animated diagram of requests reaching a single gateway endpoint.",
+    "category": "illustrations",
+    "tags": [
+      "gateway",
+      "api",
+      "diagram"
+    ]
+  },
+  {
+    "slug": "gateway-route-illustration",
+    "title": "Gateway Routing Illustration",
+    "summary": "An animated diagram of a gateway routing traffic between model providers.",
+    "category": "illustrations",
+    "tags": [
+      "gateway",
+      "routing",
+      "diagram"
+    ]
+  },
+  {
+    "slug": "gateway-svg-illustration",
+    "title": "Gateway Overhead Illustration",
+    "summary": "An SVG illustration showing the low latency overhead of a gateway layer.",
+    "category": "illustrations",
+    "tags": [
+      "gateway",
+      "latency",
+      "svg"
+    ]
+  },
+  {
+    "slug": "globe-interactive",
+    "title": "Interactive Globe",
+    "summary": "A draggable 3D dot globe with markers, arcs, photo pins and theme-aware colors.",
+    "category": "interactive",
+    "tags": [
+      "globe",
+      "3d",
+      "map",
+      "markers"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "glow-button",
+    "title": "Glow Button",
+    "summary": "A link button with a soft warm glow that follows the cursor across its surface.",
+    "category": "buttons",
+    "tags": [
+      "button",
+      "glow",
+      "hover"
+    ]
+  },
+  {
+    "slug": "gradient-button-group",
+    "title": "Gradient Button Group",
+    "summary": "A segmented button group with a gradient ring on the active item and a theme toggle underlay.",
+    "category": "buttons",
+    "tags": [
+      "button-group",
+      "segmented",
+      "gradient"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-gold-spin": "gold-spin 3s linear infinite"
+      }
+    },
+    "css": {
+      "@keyframes gold-spin": {
+        "from": {
+          "transform": "rotate(0deg)"
+        },
+        "to": {
+          "transform": "rotate(360deg)"
+        }
+      }
+    }
+  },
+  {
+    "slug": "gradient-heading",
+    "title": "Gradient Heading",
+    "summary": "Headings filled with a soft vertical gradient in several sizes, weights and color variants.",
+    "category": "text-animations",
+    "tags": [
+      "heading",
+      "gradient",
+      "typography"
+    ]
+  },
+  {
+    "slug": "grid-beam",
+    "title": "Grid Beam",
+    "summary": "A canvas grid with light beams travelling along its lines, with palette presets.",
+    "category": "backgrounds",
+    "tags": [
+      "grid",
+      "beam",
+      "canvas"
+    ]
+  },
+  {
+    "slug": "halo-badge",
+    "title": "Halo Badge",
+    "summary": "A badge with a gradient rim and optional live status dot.",
+    "category": "primitives",
+    "tags": [
+      "badge",
+      "status",
+      "gradient"
+    ]
+  },
+  {
+    "slug": "halo-button",
+    "title": "Halo Button",
+    "summary": "A primary button with an animated gradient rim, frosted fill, staggered label and loading spinner.",
+    "category": "buttons",
+    "tags": [
+      "button",
+      "gradient",
+      "loading"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "halo-card",
+    "title": "Halo Card",
+    "summary": "A card with an animated gradient rim that lights up on hover, with built-in action buttons.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "gradient",
+      "hover"
+    ]
+  },
+  {
+    "slug": "halo-dropzone",
+    "title": "Halo Dropzone",
+    "summary": "A file drop area with an animated border trail and file type glyphs.",
+    "category": "inputs-forms",
+    "tags": [
+      "upload",
+      "dropzone",
+      "files"
+    ]
+  },
+  {
+    "slug": "halo-field",
+    "title": "Halo Field",
+    "summary": "Label, description and error layout for halo inputs and textareas.",
+    "category": "inputs-forms",
+    "tags": [
+      "field",
+      "form",
+      "label"
+    ]
+  },
+  {
+    "slug": "halo-input",
+    "title": "Halo Input",
+    "summary": "Single-line and multi-line inputs with a frosted fill and gradient rim on focus.",
+    "category": "inputs-forms",
+    "tags": [
+      "input",
+      "textarea",
+      "focus"
+    ]
+  },
+  {
+    "slug": "halo-notification",
+    "title": "Halo Notification",
+    "summary": "A polished notification card with colored rim variants and staggered icon animation.",
+    "category": "feedback",
+    "tags": [
+      "notification",
+      "alert",
+      "toast"
+    ]
+  },
+  {
+    "slug": "halo-toast",
+    "title": "Halo Toast",
+    "summary": "Toast notifications with gradient rim variants, built on Sonner.",
+    "category": "feedback",
+    "tags": [
+      "toast",
+      "notification",
+      "sonner"
+    ]
+  },
+  {
+    "slug": "illustration-card-grid",
+    "title": "Illustration Card Grid",
+    "summary": "A grid of feature cards, each with its own animated gateway illustration.",
+    "category": "blocks",
+    "tags": [
+      "grid",
+      "features",
+      "illustration"
+    ]
+  },
+  {
+    "slug": "illustration-comment-bubble",
+    "title": "Comment Bubble Illustration",
+    "summary": "Animated comment bubbles with avatars, as used in code review or chat visuals.",
+    "category": "illustrations",
+    "tags": [
+      "comments",
+      "chat",
+      "avatars"
+    ]
+  },
+  {
+    "slug": "illustration-cursor",
+    "title": "Multiplayer Cursor Illustration",
+    "summary": "Named cursors moving across a canvas to show real-time collaboration.",
+    "category": "illustrations",
+    "tags": [
+      "cursor",
+      "multiplayer",
+      "collaboration"
+    ]
+  },
+  {
+    "slug": "illustration-fluid-rendering",
+    "title": "Fluid Rendering Illustration",
+    "summary": "An animated illustration of pages rendering in fluid compute.",
+    "category": "illustrations",
+    "tags": [
+      "rendering",
+      "compute",
+      "svg"
+    ]
+  },
+  {
+    "slug": "illustration-globe-edge",
+    "title": "Edge Globe Illustration",
+    "summary": "A wireframe globe with pulsing edge regions for deployment visuals.",
+    "category": "illustrations",
+    "tags": [
+      "globe",
+      "edge",
+      "deploy"
+    ]
+  },
+  {
+    "slug": "illustration-graph",
+    "title": "Graph Illustration",
+    "summary": "An animated bar and line graph illustration for metrics sections.",
+    "category": "illustrations",
+    "tags": [
+      "graph",
+      "metrics",
+      "chart"
+    ]
+  },
+  {
+    "slug": "intro-disclosure",
+    "title": "Intro Disclosure",
+    "summary": "A step-by-step feature intro in a dialog on desktop and a drawer on mobile, with swipe and 'don't show again'.",
+    "category": "overlays",
+    "tags": [
+      "onboarding",
+      "dialog",
+      "steps",
+      "drawer"
+    ]
+  },
+  {
+    "slug": "kanban-board",
+    "title": "Kanban Board",
+    "summary": "A drag-and-drop board with columns, cards, labels and assignees.",
+    "category": "data-display",
+    "tags": [
+      "kanban",
+      "drag",
+      "board",
+      "tasks"
+    ]
+  },
+  {
+    "slug": "lightboard",
+    "title": "Lightboard",
+    "summary": "An LED-style dot matrix that scrolls text or patterns, with a drawing mode.",
+    "category": "animations",
+    "tags": [
+      "led",
+      "matrix",
+      "text",
+      "pixels"
+    ]
+  },
+  {
+    "slug": "loading-carousel",
+    "title": "Loading Carousel",
+    "summary": "A carousel of tips with a progress bar, made to keep people company while something loads.",
+    "category": "loaders",
+    "tags": [
+      "carousel",
+      "tips",
+      "progress",
+      "loading"
+    ]
+  },
+  {
+    "slug": "logo-carousel",
+    "title": "Logo Carousel",
+    "summary": "Columns of logos that swap out one at a time with a staggered blur animation.",
+    "category": "animations",
+    "tags": [
+      "logos",
+      "carousel",
+      "social-proof"
+    ]
+  },
+  {
+    "slug": "marketing-feature-code",
+    "title": "Code Feature Section",
+    "summary": "A marketing section that pairs a code sample with an animated network policy diagram.",
+    "category": "blocks",
+    "tags": [
+      "marketing",
+      "code",
+      "feature"
+    ]
+  },
+  {
+    "slug": "marketing-hero-analytics",
+    "title": "Analytics Hero",
+    "summary": "A hero section with a live-looking analytics chart, crosshair and metric cards.",
+    "category": "blocks",
+    "tags": [
+      "hero",
+      "analytics",
+      "marketing"
+    ]
+  },
+  {
+    "slug": "merging-bubbles",
+    "title": "Merging Bubbles",
+    "summary": "Gooey bubbles that merge and split, made with an SVG filter.",
+    "category": "animations",
+    "tags": [
+      "gooey",
+      "bubbles",
+      "svg",
+      "filter"
+    ]
+  },
+  {
+    "slug": "minimal-card",
+    "title": "Minimal Card",
+    "summary": "A clean card with an inset image, title and description.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "minimal",
+      "image"
+    ]
+  },
+  {
+    "slug": "mock-browser-window",
+    "title": "Browser Window Mockup",
+    "summary": "A browser window frame in several styles with tabs, sidebar and an address bar.",
+    "category": "illustrations",
+    "tags": [
+      "browser",
+      "mockup",
+      "window"
+    ]
+  },
+  {
+    "slug": "morph-surface",
+    "title": "Morph Surface",
+    "summary": "A small surface that morphs from a button into a feedback form and back.",
+    "category": "micro-interactions",
+    "tags": [
+      "morph",
+      "feedback",
+      "form"
+    ]
+  },
+  {
+    "slug": "neumorph-button",
+    "title": "Neumorphic Button",
+    "summary": "Soft, embossed buttons with a tactile press, in several intents and sizes.",
+    "category": "buttons",
+    "tags": [
+      "neumorphism",
+      "button",
+      "soft"
+    ]
+  },
+  {
+    "slug": "neumorph-eyebrow",
+    "title": "Neumorphic Eyebrow",
+    "summary": "A soft embossed pill label to sit above a heading.",
+    "category": "primitives",
+    "tags": [
+      "eyebrow",
+      "label",
+      "neumorphism"
+    ]
+  },
+  {
+    "slug": "onboarding",
+    "title": "Onboarding Kit",
+    "summary": "Composable multi-step onboarding with step indicator, feature carousel, choice group and tips.",
+    "category": "blocks",
+    "tags": [
+      "onboarding",
+      "steps",
+      "wizard"
+    ]
+  },
+  {
+    "slug": "organic-button",
+    "title": "Organic Button",
+    "summary": "A call-to-action link with curved SVG end caps that feel hand-cut.",
+    "category": "buttons",
+    "tags": [
+      "button",
+      "link",
+      "svg",
+      "cta"
+    ]
+  },
+  {
+    "slug": "organic-card-small",
+    "title": "Organic Card Small",
+    "summary": "A compact card with an organic SVG silhouette that morphs on hover.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "svg",
+      "hover"
+    ]
+  },
+  {
+    "slug": "organic-card",
+    "title": "Organic Card",
+    "summary": "A marketing card with image slot, eyebrow, title, accent band and footer link.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "marketing",
+      "image"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-fade-in-up": "fade-in-up 0.5s ease-out both"
+      }
+    },
+    "css": {
+      "@keyframes fade-in-up": {
+        "from": {
+          "opacity": "0",
+          "transform": "translateY(10px)"
+        },
+        "to": {
+          "opacity": "1",
+          "transform": "translateY(0)"
+        }
+      }
+    }
+  },
+  {
+    "slug": "poll-widget",
+    "title": "Poll Widget",
+    "summary": "A poll you can show inline, in a popover or in a dialog, with animated results.",
+    "category": "inputs-forms",
+    "tags": [
+      "poll",
+      "popover",
+      "dialog"
+    ]
+  },
+  {
+    "slug": "popover-form",
+    "title": "Popover Form",
+    "summary": "A button that opens into a small form with an animated success state.",
+    "category": "overlays",
+    "tags": [
+      "popover",
+      "form",
+      "feedback"
+    ]
+  },
+  {
+    "slug": "popover-morph",
+    "title": "Morphing Popover",
+    "summary": "A trigger that morphs into a popover panel for notes, colors or forms.",
+    "category": "overlays",
+    "tags": [
+      "popover",
+      "morph",
+      "layout"
+    ]
+  },
+  {
+    "slug": "prompt-library",
+    "title": "Prompt Library",
+    "summary": "Browse, search and insert prompt templates by category, and save your own.",
+    "category": "ai-chat",
+    "tags": [
+      "prompts",
+      "library",
+      "templates",
+      "command"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "rolling-number",
+    "title": "Rolling Number",
+    "summary": "Digits that roll to each new value like an odometer, with formatting options.",
+    "category": "text-animations",
+    "tags": [
+      "number",
+      "counter",
+      "odometer"
+    ]
+  },
+  {
+    "slug": "security-checkpoint",
+    "title": "Security Checkpoint",
+    "summary": "An animated illustration of requests passing a security checkpoint.",
+    "category": "illustrations",
+    "tags": [
+      "security",
+      "firewall",
+      "svg"
+    ]
+  },
+  {
+    "slug": "shadow-card",
+    "title": "Shadow Card",
+    "summary": "A marketing card with an L-shaped extruded shadow and an optional pixel gradient mesh.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "shadow",
+      "marketing"
+    ]
+  },
+  {
+    "slug": "shift-card",
+    "title": "Shift Card",
+    "summary": "A card whose image and content shift apart on hover to reveal more.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "hover",
+      "reveal"
+    ]
+  },
+  {
+    "slug": "side-panel",
+    "title": "Side Panel",
+    "summary": "A panel that slides out from the side and grows to fit its content.",
+    "category": "overlays",
+    "tags": [
+      "panel",
+      "sidebar",
+      "resize"
+    ]
+  },
+  {
+    "slug": "sortable-list",
+    "title": "Sortable List",
+    "summary": "A drag-to-reorder list with check-off, delete and smooth layout animations.",
+    "category": "interactive",
+    "tags": [
+      "sortable",
+      "drag",
+      "list"
+    ]
+  },
+  {
+    "slug": "speech-bubble",
+    "title": "Speech Bubble",
+    "summary": "A comic-style speech bubble with a tail and avatar slot.",
+    "category": "primitives",
+    "tags": [
+      "bubble",
+      "chat",
+      "comic"
+    ]
+  },
+  {
+    "slug": "squiggle-arrow",
+    "title": "Squiggle Arrow",
+    "summary": "A hand-drawn squiggly arrow in several directions, sizes and styles.",
+    "category": "illustrations",
+    "tags": [
+      "arrow",
+      "doodle",
+      "svg"
+    ]
+  },
+  {
+    "slug": "stripe-bg-guides",
+    "title": "Background Guides",
+    "summary": "Vertical guide lines with light streaks running down them, for hero backgrounds.",
+    "category": "backgrounds",
+    "tags": [
+      "guides",
+      "lines",
+      "hero"
+    ]
+  },
+  {
+    "slug": "svg-bands",
+    "title": "SVG Bands",
+    "summary": "Wide SVG section bands, zigzag trims and ornamental frames to separate sections.",
+    "category": "backgrounds",
+    "tags": [
+      "svg",
+      "divider",
+      "section"
+    ]
+  },
+  {
+    "slug": "svg-shapes-animated",
+    "title": "Animated SVG Shapes",
+    "summary": "Wide SVG shapes and panels whose strokes draw in as they scroll into view.",
+    "category": "animations",
+    "tags": [
+      "svg",
+      "scroll",
+      "stroke"
+    ]
+  },
+  {
+    "slug": "svg-shapes",
+    "title": "SVG Shapes",
+    "summary": "Wide-aspect SVG shapes and panels for backgrounds and hero decoration.",
+    "category": "backgrounds",
+    "tags": [
+      "svg",
+      "shapes",
+      "hero"
+    ]
+  },
+  {
+    "slug": "tabs-illustration",
+    "title": "Illustrated Tabs",
+    "summary": "Tabs where each panel shows its own animated illustration.",
+    "category": "navigation",
+    "tags": [
+      "tabs",
+      "illustration",
+      "features"
+    ]
+  },
+  {
+    "slug": "terminal-animation",
+    "title": "Terminal Animation",
+    "summary": "A terminal that types commands and plays back their output, with tabbed scenarios.",
+    "category": "animations",
+    "tags": [
+      "terminal",
+      "typing",
+      "cli"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-caret-blink": "caret-blink 1s step-end infinite"
+      }
+    },
+    "css": {
+      "@keyframes caret-blink": {
+        "0%, 49%": {
+          "opacity": "1"
+        },
+        "50%, 100%": {
+          "opacity": "0"
+        }
+      }
+    }
+  },
+  {
+    "slug": "text-animate-staggered",
+    "title": "Staggered Text Animate",
+    "summary": "Headlines that animate in letter by letter with eight motion presets.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "stagger",
+      "letters"
+    ]
+  },
+  {
+    "slug": "text-gif",
+    "title": "Text GIF Fill",
+    "summary": "Large text filled with an image or animated GIF.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "image",
+      "fill"
+    ]
+  },
+  {
+    "slug": "texture-button",
+    "title": "Texture Button",
+    "summary": "Buttons with layered borders and a subtle texture, in several variants.",
+    "category": "buttons",
+    "tags": [
+      "button",
+      "texture",
+      "layered"
+    ]
+  },
+  {
+    "slug": "texture-card",
+    "title": "Texture Card",
+    "summary": "A card with layered borders and a soft textured surface.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "texture",
+      "layered"
+    ]
+  },
+  {
+    "slug": "texture-overlay",
+    "title": "Texture Overlay",
+    "summary": "CSS-only texture overlays like dots, grid, noise and lines for any background.",
+    "category": "backgrounds",
+    "tags": [
+      "texture",
+      "pattern",
+      "css"
+    ]
+  },
+  {
+    "slug": "three-d-carousel",
+    "title": "3D Carousel",
+    "summary": "A cylinder of cards you can spin by dragging, with a click-to-expand view.",
+    "category": "interactive",
+    "tags": [
+      "carousel",
+      "3d",
+      "drag"
+    ]
+  },
+  {
+    "slug": "timer",
+    "title": "Timer",
+    "summary": "An elapsed-time display with variants, sizes, formats and a useTimer hook.",
+    "category": "feedback",
+    "tags": [
+      "timer",
+      "clock",
+      "hook"
+    ]
+  },
+  {
+    "slug": "toolbar-expandable-panel",
+    "title": "Expandable Toolbar Panel",
+    "summary": "A toolbar that expands into a stepped panel with smooth height changes and scroll fades.",
+    "category": "navigation",
+    "tags": [
+      "toolbar",
+      "expand",
+      "steps"
+    ]
+  },
+  {
+    "slug": "tweet-grid",
+    "title": "Post Grid",
+    "summary": "A masonry grid of social post cards for testimonials.",
+    "category": "blocks",
+    "tags": [
+      "testimonials",
+      "grid",
+      "social"
+    ]
+  },
+  {
+    "slug": "type-animate",
+    "title": "Prompt Typing Animation",
+    "summary": "A prompt bar that cycles through example prompts with a typing effect.",
+    "category": "ai-chat",
+    "tags": [
+      "typing",
+      "prompt",
+      "placeholder"
+    ]
+  },
+  {
+    "slug": "typewriter",
+    "title": "Typewriter",
+    "summary": "Text that types, deletes and cycles through a list with a blinking cursor.",
+    "category": "text-animations",
+    "tags": [
+      "typewriter",
+      "typing",
+      "cursor"
+    ]
+  },
+  {
+    "slug": "vote-tally",
+    "title": "Vote Tally",
+    "summary": "A list of items with up-votes, live counts and optional sorting.",
+    "category": "data-display",
+    "tags": [
+      "voting",
+      "list",
+      "tally"
+    ]
+  },
+  {
+    "slug": "wizard-expandable",
+    "title": "Expandable Wizard",
+    "summary": "A multi-step wizard that expands from a button, with validation and a scrollable step rail.",
+    "category": "inputs-forms",
+    "tags": [
+      "wizard",
+      "steps",
+      "form"
+    ]
+  }
+]

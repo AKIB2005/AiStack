@@ -30,7 +30,7 @@ import { Tooltip } from "./aistack/tooltip";
 /* ---------- small helpers ---------- */
 
 const Caption = ({ children }: { children: ReactNode }) => (
-  <div className="text-[11px] font-medium uppercase tracking-wide text-muted">{children}</div>
+  <div className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">{children}</div>
 );
 
 const Icon = ({ d, size = 16 }: { d: string; size?: number }) => (
@@ -148,7 +148,7 @@ function PopoverDemo() {
           </form>
         </Popover>
       </span>
-      <div className="h-4 text-xs text-muted">{sent ? `Invite sent to ${sent}` : "Click the button to open the popover"}</div>
+      <div className="h-4 text-xs text-muted-foreground">{sent ? `Invite sent to ${sent}` : "Click the button to open the popover"}</div>
     </div>
   );
 }
@@ -196,14 +196,14 @@ function RatingDemo() {
         <Caption>Rate this answer</Caption>
         <div className="flex items-center gap-3">
           <Rating value={stars} onValueChange={setStars} size="lg" aria-label="Answer quality" />
-          <span className="text-sm text-muted">{stars ? `${stars} / 5` : "Not rated"}</span>
+          <span className="text-sm text-muted-foreground">{stars ? `${stars} / 5` : "Not rated"}</span>
         </div>
       </div>
       <div className="flex flex-col gap-2">
         <Caption>Was this response helpful?</Caption>
         <div className="flex items-center gap-3">
           <Rating variant="thumbs" value={thumb} onValueChange={setThumb} />
-          <span className="text-sm text-muted">{thumb === "up" ? "Thanks for the feedback" : thumb === "down" ? "We'll use this to improve" : ""}</span>
+          <span className="text-sm text-muted-foreground">{thumb === "up" ? "Thanks for the feedback" : thumb === "down" ? "We'll use this to improve" : ""}</span>
         </div>
       </div>
       <div className="flex flex-col gap-2">
@@ -211,7 +211,7 @@ function RatingDemo() {
         <div className="flex items-center gap-4">
           <Rating readOnly value={4.5} size="sm" />
           <Rating readOnly value={3.5} size="md" />
-          <span className="text-xs text-muted">4.5 avg · 312 reviews</span>
+          <span className="text-xs text-muted-foreground">4.5 avg · 312 reviews</span>
         </div>
       </div>
     </div>
@@ -225,7 +225,7 @@ const reactionDemo = () => (
     <div className="mb-1 flex items-center gap-2">
       <span className="grid size-7 place-items-center rounded-full bg-fg text-[11px] font-semibold text-bg">RK</span>
       <div className="text-sm font-medium">Riya Kapoor</div>
-      <div className="text-xs text-muted">· 2h</div>
+      <div className="text-xs text-muted-foreground">· 2h</div>
     </div>
     <p className="mb-3 text-sm">Shipped streaming tool calls in our agent runner today. Latency on the first token dropped from 1.8s to 420ms.</p>
     <ReactionBar
@@ -244,7 +244,7 @@ const reactionDemo = () => (
 const Pane = ({ title, children }: { title: string; children?: ReactNode }) => (
   <div className="flex h-full flex-col gap-1 overflow-hidden p-3 text-xs">
     <div className="font-medium text-fg">{title}</div>
-    <div className="text-muted">{children}</div>
+    <div className="text-muted-foreground">{children}</div>
   </div>
 );
 
@@ -420,9 +420,9 @@ const separatorDemo = () => (
     <div className="flex flex-col gap-2">
       <div>Deployed agent to production</div>
       <Separator label="Earlier" decorative={false} />
-      <div className="text-muted">Rotated API key</div>
+      <div className="text-muted-foreground">Rotated API key</div>
     </div>
-    <div className="flex items-center gap-3 text-xs text-muted">
+    <div className="flex items-center gap-3 text-xs text-muted-foreground">
       <span>v2.4.1</span>
       <Separator orientation="vertical" />
       <span>3 tools</span>
@@ -471,14 +471,14 @@ function SkeletonDemo() {
                 <span className="grid size-7 place-items-center rounded-full bg-fg text-[10px] font-semibold text-bg">#{r.id.slice(1)}</span>
                 <div className="flex flex-1 flex-col text-sm">
                   <span>{r.title}</span>
-                  <span className="text-xs text-muted">{r.meta}</span>
+                  <span className="text-xs text-muted-foreground">{r.meta}</span>
                 </div>
               </div>
             ))}
           </div>
         )}
       </div>
-      <button type="button" onClick={() => setLoading(true)} className="self-start rounded-md border border-border px-2 py-1 text-xs text-muted hover:text-fg">
+      <button type="button" onClick={() => setLoading(true)} className="self-start rounded-md border border-border px-2 py-1 text-xs text-muted-foreground hover:text-fg">
         Reload
       </button>
     </div>
@@ -509,7 +509,7 @@ const spinnerDemo = () => (
       <Spinner size={24} label="Loading" />
       <Spinner size={32} label="Loading" />
     </div>
-    <div className="flex items-center gap-2 text-sm text-muted">
+    <div className="flex items-center gap-2 text-sm text-muted-foreground">
       <Spinner size={14} />
       Indexing 1,204 documents…
     </div>
@@ -589,7 +589,7 @@ function TextAreaDemo() {
         expandable
         onSubmitShortcut={() => setSaved(true)}
       />
-      {saved && <div className="-mt-2 text-xs text-muted">Saved</div>}
+      {saved && <div className="-mt-2 text-xs text-muted-foreground">Saved</div>}
       <TextArea label="Notes" optional minRows={2} error="Notes can't contain secrets." defaultValue="sk-live-…" />
     </div>
   );
@@ -633,7 +633,7 @@ function ThinkingDemo() {
           setDone(false);
           setRun((r) => r + 1);
         }}
-        className="rounded-md border border-border px-2 py-1 text-xs text-muted hover:text-fg"
+        className="rounded-md border border-border px-2 py-1 text-xs text-muted-foreground hover:text-fg"
       >
         Replay
       </button>
@@ -804,7 +804,7 @@ const tooltipDemo = () => (
         </button>
       </Tooltip>
     </div>
-    <div className="text-xs text-muted">Hover or focus a button</div>
+    <div className="text-xs text-muted-foreground">Hover or focus a button</div>
   </div>
 );
 

@@ -40,7 +40,7 @@ export function MobileNav() {
             <ul className="space-y-1">
               {LINKS.map(([href, label]) => (
                 <li key={href}>
-                  <Link href={href} onClick={() => setOpen(false)} className="block rounded-lg px-3 py-2 hover:bg-accent-soft hover:text-accent">
+                  <Link href={href} onClick={() => setOpen(false)} className="block rounded-lg px-3 py-2 hover:bg-brand-soft hover:text-brand">
                     {label}
                   </Link>
                 </li>

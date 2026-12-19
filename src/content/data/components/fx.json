@@ -1,0 +1,1145 @@
+[
+  {
+    "slug": "cursor-glow-card",
+    "title": "Cursor Glow Card",
+    "summary": "A card whose border and surface light up under the cursor, with a soft gradient or orb glow that follows the pointer.",
+    "category": "cards",
+    "tags": [
+      "spotlight",
+      "hover",
+      "glow",
+      "card"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "android",
+    "title": "Android Mockup",
+    "summary": "An Android phone frame drawn in SVG that wraps a screenshot, video or any content.",
+    "category": "illustrations",
+    "tags": [
+      "mockup",
+      "device",
+      "phone"
+    ]
+  },
+  {
+    "slug": "warp-background",
+    "title": "Warp Background",
+    "summary": "A perspective grid tunnel with light beams streaking toward the viewer, wrapped around any content.",
+    "category": "backgrounds",
+    "tags": [
+      "perspective",
+      "beams",
+      "grid"
+    ]
+  },
+  {
+    "slug": "line-shadow-text",
+    "title": "Line Shadow Text",
+    "summary": "Heading text with a striped drop shadow that slowly drifts behind the letters.",
+    "category": "text-animations",
+    "tags": [
+      "shadow",
+      "heading",
+      "stripes"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-line-shadow": "line-shadow 15s linear infinite"
+      }
+    },
+    "css": {
+      "@keyframes line-shadow": {
+        "0%": {
+          "background-position": "0 0"
+        },
+        "100%": {
+          "background-position": "100% -100%"
+        }
+      }
+    }
+  },
+  {
+    "slug": "aurora-text",
+    "title": "Aurora Text",
+    "summary": "Text filled with a slowly shifting aurora gradient.",
+    "category": "text-animations",
+    "tags": [
+      "gradient",
+      "heading",
+      "aurora"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-aurora": "aurora 8s ease-in-out infinite alternate"
+      }
+    },
+    "css": {
+      "@keyframes aurora": {
+        "0%": {
+          "background-position": "0% 50%",
+          "transform": "rotate(-5deg) scale(0.9)"
+        },
+        "25%": {
+          "background-position": "50% 100%",
+          "transform": "rotate(5deg) scale(1.1)"
+        },
+        "50%": {
+          "background-position": "100% 50%",
+          "transform": "rotate(-3deg) scale(0.95)"
+        },
+        "75%": {
+          "background-position": "50% 0%",
+          "transform": "rotate(3deg) scale(1.05)"
+        },
+        "100%": {
+          "background-position": "0% 50%",
+          "transform": "rotate(-5deg) scale(0.9)"
+        }
+      }
+    }
+  },
+  {
+    "slug": "morphing-text",
+    "title": "Morphing Text",
+    "summary": "Cycles through a list of words by melting one into the next with a blur and threshold filter.",
+    "category": "text-animations",
+    "tags": [
+      "morph",
+      "blur",
+      "rotate"
+    ]
+  },
+  {
+    "slug": "page-scroll-progress",
+    "title": "Scroll Progress",
+    "summary": "A thin gradient bar fixed to the top of the page that fills as the reader scrolls.",
+    "category": "feedback",
+    "tags": [
+      "scroll",
+      "progress",
+      "reading"
+    ]
+  },
+  {
+    "slug": "lens",
+    "title": "Lens",
+    "summary": "A magnifying lens that follows the pointer and zooms into images, video or any content.",
+    "category": "interactive",
+    "tags": [
+      "zoom",
+      "magnifier",
+      "image"
+    ]
+  },
+  {
+    "slug": "custom-pointer",
+    "title": "Custom Pointer",
+    "summary": "Replaces the cursor with a custom animated pointer while hovering a container.",
+    "category": "animations",
+    "tags": [
+      "cursor",
+      "pointer",
+      "hover"
+    ]
+  },
+  {
+    "slug": "smooth-cursor",
+    "title": "Smooth Cursor",
+    "summary": "A spring-driven cursor that glides after the pointer and tilts in the direction of movement.",
+    "category": "animations",
+    "tags": [
+      "cursor",
+      "spring",
+      "physics"
+    ]
+  },
+  {
+    "slug": "progressive-blur-overlay",
+    "title": "Progressive Blur",
+    "summary": "A stacked backdrop blur that fades content out at the top or bottom edge of a scroll area.",
+    "category": "data-display",
+    "tags": [
+      "blur",
+      "scroll",
+      "fade"
+    ]
+  },
+  {
+    "slug": "neon-gradient-card",
+    "title": "Neon Gradient Card",
+    "summary": "A card with an animated neon gradient border and a matching blurred glow.",
+    "category": "cards",
+    "tags": [
+      "neon",
+      "gradient",
+      "glow"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-background-position-spin": "background-position-spin 3000ms infinite alternate"
+      }
+    },
+    "css": {
+      "@keyframes background-position-spin": {
+        "0%": {
+          "background-position": "top center"
+        },
+        "100%": {
+          "background-position": "bottom center"
+        }
+      }
+    }
+  },
+  {
+    "slug": "noise-texture",
+    "title": "Noise Texture",
+    "summary": "An SVG fractal-noise layer for subtle film grain over gradients and surfaces.",
+    "category": "backgrounds",
+    "tags": [
+      "noise",
+      "grain",
+      "texture"
+    ]
+  },
+  {
+    "slug": "meteors",
+    "title": "Meteors",
+    "summary": "A shower of meteors streaking diagonally across a container.",
+    "category": "backgrounds",
+    "tags": [
+      "meteor",
+      "stars",
+      "shower"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-meteor": "meteor 5s linear infinite"
+      }
+    },
+    "css": {
+      "@keyframes meteor": {
+        "0%": {
+          "transform": "rotate(var(--angle)) translateX(0)",
+          "opacity": "1"
+        },
+        "70%": {
+          "opacity": "1"
+        },
+        "100%": {
+          "transform": "rotate(var(--angle)) translateX(-500px)",
+          "opacity": "0"
+        }
+      }
+    }
+  },
+  {
+    "slug": "svg-grid-pattern",
+    "title": "Grid Pattern",
+    "summary": "A configurable SVG grid background with optional highlighted squares.",
+    "category": "backgrounds",
+    "tags": [
+      "grid",
+      "svg",
+      "pattern"
+    ]
+  },
+  {
+    "slug": "hexagon-pattern",
+    "title": "Hexagon Pattern",
+    "summary": "An SVG honeycomb background with configurable size, spacing and highlighted cells.",
+    "category": "backgrounds",
+    "tags": [
+      "hexagon",
+      "svg",
+      "pattern"
+    ]
+  },
+  {
+    "slug": "striped-pattern",
+    "title": "Striped Pattern",
+    "summary": "Diagonal SVG stripes that fill their container, styled with text color.",
+    "category": "backgrounds",
+    "tags": [
+      "stripes",
+      "svg",
+      "pattern"
+    ]
+  },
+  {
+    "slug": "interactive-grid-pattern",
+    "title": "Interactive Grid Pattern",
+    "summary": "An SVG grid whose squares light up as the pointer moves across them.",
+    "category": "backgrounds",
+    "tags": [
+      "grid",
+      "hover",
+      "svg"
+    ]
+  },
+  {
+    "slug": "dot-pattern",
+    "title": "Dot Pattern",
+    "summary": "A configurable SVG dot grid background, with an optional glowing variant.",
+    "category": "backgrounds",
+    "tags": [
+      "dots",
+      "svg",
+      "pattern"
+    ]
+  },
+  {
+    "slug": "flickering-grid",
+    "title": "Flickering Grid",
+    "summary": "A canvas grid of small squares that flicker at random, like a dim LED panel.",
+    "category": "backgrounds",
+    "tags": [
+      "canvas",
+      "grid",
+      "flicker"
+    ]
+  },
+  {
+    "slug": "hero-video-dialog",
+    "title": "Hero Video Dialog",
+    "summary": "A thumbnail with a play button that opens a video in an animated full-screen dialog.",
+    "category": "overlays",
+    "tags": [
+      "video",
+      "dialog",
+      "hero"
+    ]
+  },
+  {
+    "slug": "code-comparison",
+    "title": "Code Comparison",
+    "summary": "Two syntax-highlighted code panes side by side, with diff, highlight and focus notation.",
+    "category": "data-display",
+    "tags": [
+      "code",
+      "diff",
+      "shiki"
+    ]
+  },
+  {
+    "slug": "infinite-marquee",
+    "title": "Marquee",
+    "summary": "An infinite scrolling row or column of any content, with reverse, vertical and pause-on-hover options.",
+    "category": "animations",
+    "tags": [
+      "marquee",
+      "scroll",
+      "loop"
+    ],
+    "featured": true,
+    "cssVars": {
+      "theme": {
+        "animate-marquee": "marquee var(--duration) infinite linear",
+        "animate-marquee-vertical": "marquee-vertical var(--duration) linear infinite"
+      }
+    },
+    "css": {
+      "@keyframes marquee": {
+        "from": {
+          "transform": "translateX(0)"
+        },
+        "to": {
+          "transform": "translateX(calc(-100% - var(--gap)))"
+        }
+      },
+      "@keyframes marquee-vertical": {
+        "from": {
+          "transform": "translateY(0)"
+        },
+        "to": {
+          "transform": "translateY(calc(-100% - var(--gap)))"
+        }
+      }
+    }
+  },
+  {
+    "slug": "dotted-globe",
+    "title": "Globe",
+    "summary": "A WebGL dotted globe that spins on its own and can be dragged, with location markers.",
+    "category": "illustrations",
+    "tags": [
+      "globe",
+      "webgl",
+      "map"
+    ]
+  },
+  {
+    "slug": "glyph-matrix",
+    "title": "Glyph Matrix",
+    "summary": "A grid of characters that subtly shift and fade, like a quiet terminal rain.",
+    "category": "backgrounds",
+    "tags": [
+      "glyphs",
+      "matrix",
+      "canvas"
+    ]
+  },
+  {
+    "slug": "glare-hover",
+    "title": "Glare Hover",
+    "summary": "A diagonal glare that sweeps across a card or button on hover.",
+    "category": "animations",
+    "tags": [
+      "glare",
+      "hover",
+      "shine"
+    ]
+  },
+  {
+    "slug": "shimmer-button",
+    "title": "Shimmer Button",
+    "summary": "A button with a light that travels around its edge and a soft inner glow.",
+    "category": "buttons",
+    "tags": [
+      "shimmer",
+      "cta",
+      "light"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-shimmer-slide": "shimmer-slide var(--speed) ease-in-out infinite alternate",
+        "animate-spin-around": "spin-around calc(var(--speed) * 2) infinite linear"
+      }
+    },
+    "css": {
+      "@keyframes shimmer-slide": {
+        "to": {
+          "transform": "translate(calc(100cqw - 100%), 0)"
+        }
+      },
+      "@keyframes spin-around": {
+        "0%": {
+          "transform": "translateZ(0) rotate(0)"
+        },
+        "15%, 35%": {
+          "transform": "translateZ(0) rotate(90deg)"
+        },
+        "65%, 85%": {
+          "transform": "translateZ(0) rotate(270deg)"
+        },
+        "100%": {
+          "transform": "translateZ(0) rotate(360deg)"
+        }
+      }
+    }
+  },
+  {
+    "slug": "bento-feature-grid",
+    "title": "Bento Grid",
+    "summary": "A responsive bento layout of feature cards with icon, description, background and a hover call to action.",
+    "category": "blocks",
+    "tags": [
+      "bento",
+      "features",
+      "layout"
+    ]
+  },
+  {
+    "slug": "particles",
+    "title": "Particles",
+    "summary": "A canvas of drifting particles that gently move away from the pointer.",
+    "category": "backgrounds",
+    "tags": [
+      "particles",
+      "canvas",
+      "mouse"
+    ]
+  },
+  {
+    "slug": "number-ticker-spring",
+    "title": "Number Ticker (Spring)",
+    "summary": "Counts up or down to a value with spring physics when it scrolls into view.",
+    "category": "text-animations",
+    "tags": [
+      "number",
+      "counter",
+      "spring"
+    ]
+  },
+  {
+    "slug": "ripple",
+    "title": "Ripple",
+    "summary": "Concentric circles that pulse outward from the center, behind a logo or call to action.",
+    "category": "backgrounds",
+    "tags": [
+      "ripple",
+      "circles",
+      "pulse"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-ripple": "ripple var(--duration,2s) ease calc(var(--i, 0)*.2s) infinite"
+      }
+    },
+    "css": {
+      "@keyframes ripple": {
+        "0%, 100%": {
+          "transform": "translate(-50%, -50%) scale(1)"
+        },
+        "50%": {
+          "transform": "translate(-50%, -50%) scale(0.9)"
+        }
+      }
+    }
+  },
+  {
+    "slug": "retro-grid",
+    "title": "Retro Grid",
+    "summary": "An animated perspective grid scrolling toward the horizon, synthwave style.",
+    "category": "backgrounds",
+    "tags": [
+      "retro",
+      "grid",
+      "synthwave"
+    ]
+  },
+  {
+    "slug": "animated-list",
+    "title": "Animated List",
+    "summary": "Reveals list items one by one with a spring, like notifications arriving.",
+    "category": "animations",
+    "tags": [
+      "list",
+      "notifications",
+      "stagger"
+    ]
+  },
+  {
+    "slug": "animated-shiny-text",
+    "title": "Animated Shiny Text",
+    "summary": "A light glare that pans across text so it seems to shimmer.",
+    "category": "text-animations",
+    "tags": [
+      "shine",
+      "shimmer",
+      "badge"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-shiny-text": "shiny-text 8s infinite"
+      }
+    },
+    "css": {
+      "@keyframes shiny-text": {
+        "0%, 90%, 100%": {
+          "background-position": "calc(-100% - var(--shiny-width)) 0"
+        },
+        "30%, 60%": {
+          "background-position": "calc(100% + var(--shiny-width)) 0"
+        }
+      }
+    }
+  },
+  {
+    "slug": "animated-grid-pattern",
+    "title": "Animated Grid Pattern",
+    "summary": "An SVG grid where random squares fade in and out.",
+    "category": "backgrounds",
+    "tags": [
+      "grid",
+      "svg",
+      "animated"
+    ]
+  },
+  {
+    "slug": "border-beam",
+    "title": "Border Beam",
+    "summary": "A beam of light that travels along the border of its container.",
+    "category": "animations",
+    "tags": [
+      "border",
+      "beam",
+      "light"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "animated-beam",
+    "title": "Animated Beam",
+    "summary": "Animated light beams that travel along curved paths between elements.",
+    "category": "illustrations",
+    "tags": [
+      "beam",
+      "integrations",
+      "svg"
+    ]
+  },
+  {
+    "slug": "text-reveal-scroll",
+    "title": "Text Reveal on Scroll",
+    "summary": "A paragraph whose words light up one by one as the page scrolls.",
+    "category": "text-animations",
+    "tags": [
+      "scroll",
+      "reveal",
+      "words"
+    ]
+  },
+  {
+    "slug": "sweep-text-reveal",
+    "title": "Sweep Text Reveal",
+    "summary": "A colored band sweeps across text, leaving a gradient shine before it settles on the base color.",
+    "category": "text-animations",
+    "tags": [
+      "sweep",
+      "gradient",
+      "reveal"
+    ]
+  },
+  {
+    "slug": "hyper-text",
+    "title": "Hyper Text",
+    "summary": "Scrambles letters before settling on the final text, on load or on hover.",
+    "category": "text-animations",
+    "tags": [
+      "scramble",
+      "letters",
+      "hover"
+    ]
+  },
+  {
+    "slug": "gradient-flow-text",
+    "title": "Animated Gradient Text",
+    "summary": "Text filled with a gradient that flows continuously.",
+    "category": "text-animations",
+    "tags": [
+      "gradient",
+      "text",
+      "loop"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-gradient": "gradient 8s linear infinite"
+      }
+    },
+    "css": {
+      "@keyframes gradient": {
+        "to": {
+          "background-position": "var(--bg-size, 300%) 0"
+        }
+      }
+    }
+  },
+  {
+    "slug": "orbiting-circles",
+    "title": "Orbiting Circles",
+    "summary": "Icons that orbit a center point along circular paths, with optional ring guides.",
+    "category": "illustrations",
+    "tags": [
+      "orbit",
+      "icons",
+      "integrations"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-orbit": "orbit calc(var(--duration)*1s) linear infinite"
+      }
+    },
+    "css": {
+      "@keyframes orbit": {
+        "0%": {
+          "transform": "rotate(calc(var(--angle) * 1deg)) translateY(calc(var(--radius) * 1px)) rotate(calc(var(--angle) * -1deg))"
+        },
+        "100%": {
+          "transform": "rotate(calc(var(--angle) * 1deg + 360deg)) translateY(calc(var(--radius) * 1px)) rotate(calc((var(--angle) * -1deg) - 360deg))"
+        }
+      }
+    }
+  },
+  {
+    "slug": "icon-dock",
+    "title": "Dock",
+    "summary": "A desktop-style dock whose icons magnify as the pointer moves across them.",
+    "category": "navigation",
+    "tags": [
+      "dock",
+      "magnify",
+      "icons"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "word-rotate",
+    "title": "Word Rotate",
+    "summary": "Rotates through a list of words with a vertical slide.",
+    "category": "text-animations",
+    "tags": [
+      "rotate",
+      "words",
+      "slide"
+    ]
+  },
+  {
+    "slug": "avatar-circles",
+    "title": "Avatar Circles",
+    "summary": "A row of overlapping avatar circles with a count of extra people.",
+    "category": "primitives",
+    "tags": [
+      "avatars",
+      "group",
+      "social"
+    ]
+  },
+  {
+    "slug": "typing-animation",
+    "title": "Typing Animation",
+    "summary": "Types text out character by character, with a blinking cursor and optional delete-and-retype loop.",
+    "category": "text-animations",
+    "tags": [
+      "typing",
+      "typewriter",
+      "cursor"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-blink-cursor": "blink-cursor 1.2s step-end infinite"
+      }
+    },
+    "css": {
+      "@keyframes blink-cursor": {
+        "0%, 49%": {
+          "opacity": "1"
+        },
+        "50%, 100%": {
+          "opacity": "0"
+        }
+      }
+    }
+  },
+  {
+    "slug": "sparkles-text",
+    "title": "Sparkles Text",
+    "summary": "Text surrounded by small stars that twinkle in and out.",
+    "category": "text-animations",
+    "tags": [
+      "sparkles",
+      "stars",
+      "heading"
+    ]
+  },
+  {
+    "slug": "circular-spinning-text",
+    "title": "Spinning Text",
+    "summary": "Text laid out on a circle that rotates continuously.",
+    "category": "text-animations",
+    "tags": [
+      "circle",
+      "rotate",
+      "badge"
+    ]
+  },
+  {
+    "slug": "comic-text",
+    "title": "Comic Text",
+    "summary": "Bold comic-book lettering with a halftone fill that pops in.",
+    "category": "text-animations",
+    "tags": [
+      "comic",
+      "pop",
+      "halftone"
+    ]
+  },
+  {
+    "slug": "icon-cloud",
+    "title": "Icon Cloud",
+    "summary": "An interactive 3D sphere of icons or images that rotates and can be dragged.",
+    "category": "interactive",
+    "tags": [
+      "3d",
+      "icons",
+      "sphere"
+    ]
+  },
+  {
+    "slug": "text-entrance-animate",
+    "title": "Text Animate",
+    "summary": "Animates text by character, word or line with fade, blur, slide and scale presets.",
+    "category": "text-animations",
+    "tags": [
+      "fade",
+      "blur",
+      "stagger"
+    ]
+  },
+  {
+    "slug": "scroll-velocity-text",
+    "title": "Scroll Velocity Text",
+    "summary": "Rows of text that scroll sideways and speed up with the page's scroll velocity.",
+    "category": "text-animations",
+    "tags": [
+      "scroll",
+      "marquee",
+      "velocity"
+    ]
+  },
+  {
+    "slug": "shiny-button",
+    "title": "Shiny Button",
+    "summary": "A button with a soft light sweep across its label, tuned for light and dark mode.",
+    "category": "buttons",
+    "tags": [
+      "shine",
+      "button",
+      "gloss"
+    ]
+  },
+  {
+    "slug": "shine-border",
+    "title": "Shine Border",
+    "summary": "An animated gradient border that shimmers around any container.",
+    "category": "animations",
+    "tags": [
+      "border",
+      "gradient",
+      "shine"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-shine": "shine var(--duration) infinite linear"
+      }
+    },
+    "css": {
+      "@keyframes shine": {
+        "0%": {
+          "background-position": "0% 0%"
+        },
+        "50%": {
+          "background-position": "100% 100%"
+        },
+        "to": {
+          "background-position": "0% 0%"
+        }
+      }
+    }
+  },
+  {
+    "slug": "circular-progress-gauge",
+    "title": "Circular Progress Gauge",
+    "summary": "A circular gauge that animates to a value and shows the percentage in the middle.",
+    "category": "feedback",
+    "tags": [
+      "progress",
+      "gauge",
+      "circle"
+    ]
+  },
+  {
+    "slug": "confetti",
+    "title": "Confetti",
+    "summary": "Fires canvas confetti on demand, from a component, button or imperative ref.",
+    "category": "micro-interactions",
+    "tags": [
+      "confetti",
+      "celebrate",
+      "canvas"
+    ]
+  },
+  {
+    "slug": "cool-mode",
+    "title": "Cool Mode",
+    "summary": "Wraps a button or link so clicking it bursts particles from the pointer.",
+    "category": "micro-interactions",
+    "tags": [
+      "particles",
+      "click",
+      "fun"
+    ]
+  },
+  {
+    "slug": "pulsating-button",
+    "title": "Pulsating Button",
+    "summary": "A button with a soft pulsing ring that draws attention.",
+    "category": "buttons",
+    "tags": [
+      "pulse",
+      "cta",
+      "attention"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-pulse-glow": "pulse-glow var(--duration) ease-out infinite",
+        "animate-pulse-ripple": "pulse-ripple var(--duration) cubic-bezier(0.16, 1, 0.3, 1) infinite"
+      }
+    },
+    "css": {
+      "@keyframes pulse-glow": {
+        "0%, 100%": {
+          "box-shadow": "0 0 0 0 var(--pulse-color, oklch(from var(--bg) l c h / 0.5))"
+        },
+        "50%": {
+          "box-shadow": "0 0 0 var(--distance) var(--pulse-color, oklch(from var(--bg) l c h / 0.5))"
+        }
+      },
+      "@keyframes pulse-ripple": {
+        "0%": {
+          "box-shadow": "0 0 0 0 oklch(from var(--pulse-color, var(--bg)) l c h / 1)"
+        },
+        "100%": {
+          "box-shadow": "0 0 0 var(--distance) oklch(from var(--pulse-color, var(--bg)) l c h / 0)"
+        }
+      }
+    }
+  },
+  {
+    "slug": "click-ripple-button",
+    "title": "Ripple Button",
+    "summary": "A button that sends a ripple out from the exact point you click.",
+    "category": "buttons",
+    "tags": [
+      "ripple",
+      "click",
+      "feedback"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-rippling": "rippling var(--duration) ease-out"
+      }
+    },
+    "css": {
+      "@keyframes rippling": {
+        "0%": {
+          "opacity": "1"
+        },
+        "100%": {
+          "transform": "scale(2)",
+          "opacity": "0"
+        }
+      }
+    }
+  },
+  {
+    "slug": "file-tree",
+    "title": "File Tree",
+    "summary": "A collapsible folder and file tree with selection and keyboard support.",
+    "category": "data-display",
+    "tags": [
+      "tree",
+      "files",
+      "folders"
+    ]
+  },
+  {
+    "slug": "blur-fade",
+    "title": "Blur Fade",
+    "summary": "Fades and unblurs content into place when it enters the viewport.",
+    "category": "animations",
+    "tags": [
+      "fade",
+      "blur",
+      "in-view"
+    ]
+  },
+  {
+    "slug": "browser-mockup",
+    "title": "Browser Mockup",
+    "summary": "A desktop browser window frame drawn in SVG, with an address bar and room for a screenshot or video.",
+    "category": "illustrations",
+    "tags": [
+      "mockup",
+      "browser",
+      "screenshot"
+    ]
+  },
+  {
+    "slug": "iphone",
+    "title": "iPhone Mockup",
+    "summary": "A phone frame drawn in SVG that wraps a screenshot, video or any content.",
+    "category": "illustrations",
+    "tags": [
+      "mockup",
+      "device",
+      "phone"
+    ]
+  },
+  {
+    "slug": "rainbow-button",
+    "title": "Rainbow Button",
+    "summary": "A dark button with a flowing rainbow glow under its edge.",
+    "category": "buttons",
+    "tags": [
+      "rainbow",
+      "gradient",
+      "cta"
+    ],
+    "cssVars": {
+      "theme": {
+        "animate-rainbow": "rainbow var(--speed, 2s) infinite linear"
+      },
+      "light": {
+        "color-1": "oklch(66.2% 0.225 25.9)",
+        "color-2": "oklch(60.4% 0.26 302)",
+        "color-3": "oklch(69.6% 0.165 251)",
+        "color-4": "oklch(80.2% 0.134 225)",
+        "color-5": "oklch(90.7% 0.231 133)"
+      },
+      "dark": {
+        "color-1": "oklch(66.2% 0.225 25.9)",
+        "color-2": "oklch(60.4% 0.26 302)",
+        "color-3": "oklch(69.6% 0.165 251)",
+        "color-4": "oklch(80.2% 0.134 225)",
+        "color-5": "oklch(90.7% 0.231 133)"
+      }
+    },
+    "css": {
+      "@keyframes rainbow": {
+        "0%": {
+          "background-position": "0%"
+        },
+        "100%": {
+          "background-position": "200%"
+        }
+      }
+    }
+  },
+  {
+    "slug": "interactive-hover-button",
+    "title": "Interactive Hover Button",
+    "summary": "A pill button whose dot expands on hover to reveal the label again with an arrow.",
+    "category": "buttons",
+    "tags": [
+      "hover",
+      "arrow",
+      "cta"
+    ]
+  },
+  {
+    "slug": "terminal",
+    "title": "Terminal",
+    "summary": "A terminal window that types out commands and output line by line.",
+    "category": "data-display",
+    "tags": [
+      "terminal",
+      "typing",
+      "cli"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "video-text",
+    "title": "Video Text",
+    "summary": "Huge heading text with a video playing inside the letters.",
+    "category": "text-animations",
+    "tags": [
+      "video",
+      "mask",
+      "heading"
+    ]
+  },
+  {
+    "slug": "pixel-image",
+    "title": "Pixel Image",
+    "summary": "Reveals an image as a grid of pixels that fade in, optionally from grayscale to color.",
+    "category": "animations",
+    "tags": [
+      "pixel",
+      "image",
+      "reveal"
+    ]
+  },
+  {
+    "slug": "highlighter",
+    "title": "Highlighter",
+    "summary": "Draws a hand-sketched highlight, underline, box or circle around text when it comes into view.",
+    "category": "text-animations",
+    "tags": [
+      "highlight",
+      "marker",
+      "annotate"
+    ]
+  },
+  {
+    "slug": "animated-theme-toggler",
+    "title": "Animated Theme Toggler",
+    "summary": "A theme switch that reveals the new theme with a View Transition clip-path wipe from the button.",
+    "category": "micro-interactions",
+    "tags": [
+      "theme",
+      "dark-mode",
+      "transition"
+    ],
+    "css": {
+      "::view-transition-old(root), ::view-transition-new(root)": {
+        "animation": "none",
+        "mix-blend-mode": "normal"
+      },
+      "html[data-aistack-theme-vt=\"active\"]::view-transition-group(root)": {
+        "animation-duration": "var(--aistack-theme-toggle-vt-duration)"
+      },
+      "html[data-aistack-theme-vt=\"active\"]::view-transition-new(root)": {
+        "clip-path": "var(--aistack-theme-vt-clip-from)"
+      }
+    }
+  },
+  {
+    "slug": "light-rays",
+    "title": "Light Rays",
+    "summary": "Soft animated rays of light shining down from the top of a container.",
+    "category": "backgrounds",
+    "tags": [
+      "rays",
+      "light",
+      "glow"
+    ]
+  },
+  {
+    "slug": "backlight",
+    "title": "Backlight",
+    "summary": "Adds a blurred glow behind an image, video or SVG using its own colors.",
+    "category": "animations",
+    "tags": [
+      "glow",
+      "blur",
+      "media"
+    ]
+  },
+  {
+    "slug": "kinetic-text",
+    "title": "Kinetic Text",
+    "summary": "Characters that grow bolder as the pointer passes over them, using variable font weight.",
+    "category": "text-animations",
+    "tags": [
+      "variable-font",
+      "weight",
+      "hover"
+    ]
+  },
+  {
+    "slug": "text-3d-flip",
+    "title": "Text 3D Flip",
+    "summary": "Flips each letter in 3D with a staggered wave on hover.",
+    "category": "text-animations",
+    "tags": [
+      "3d",
+      "flip",
+      "hover"
+    ]
+  },
+  {
+    "slug": "floating-3d-particles",
+    "title": "Floating 3D Particles",
+    "summary": "A canvas particle field with perspective projection that slowly rotates and drifts.",
+    "category": "backgrounds",
+    "tags": [
+      "particles",
+      "3d",
+      "canvas"
+    ]
+  },
+  {
+    "slug": "dither",
+    "title": "Dither",
+    "summary": "An animated WebGL2 layer of ordered-dither dots with 17 patterns, image and video input and pointer glow.",
+    "category": "backgrounds",
+    "tags": [
+      "webgl",
+      "dither",
+      "shader"
+    ]
+  }
+]

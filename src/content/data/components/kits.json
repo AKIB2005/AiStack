@@ -1,0 +1,1566 @@
+[
+  {
+    "slug": "account-card",
+    "title": "Account Card",
+    "summary": "A connected social account with its platform on the avatar, its followers, and two weeks of posts as tiny bars. Hover a bar to see that day.",
+    "category": "cards",
+    "tags": [
+      "account",
+      "profile",
+      "social",
+      "card"
+    ]
+  },
+  {
+    "slug": "action-search-bar",
+    "title": "Command Palette",
+    "summary": "⌘K command palette with nested pages, fuzzy matching and in-row progress for running actions.",
+    "category": "navigation",
+    "tags": [
+      "command palette",
+      "cmd k",
+      "command menu",
+      "fuzzy search"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "activity-terrain",
+    "title": "Activity Terrain",
+    "summary": "A contribution heatmap that tilts up into a 3D terrain you can turn, built with React and canvas.",
+    "category": "cards",
+    "tags": [
+      "heatmap",
+      "contributions",
+      "activity",
+      "chart"
+    ]
+  },
+  {
+    "slug": "ai-agent-lanes",
+    "title": "AI Agent Lanes",
+    "summary": "A lead agent hands work to sub-agents that run side by side. Each gets a lane of tool calls, and you can scrub through the whole run.",
+    "category": "agent-ui",
+    "tags": [
+      "agents",
+      "sub-agents",
+      "multi-agent",
+      "tool calls"
+    ]
+  },
+  {
+    "slug": "ai-attachment",
+    "title": "AI Attachment",
+    "summary": "A file dropped into the chat uploads, then the assistant reads it page by page. Page citations in the answer light up the page they point at.",
+    "category": "ai-chat",
+    "tags": [
+      "attachment",
+      "pdf",
+      "file",
+      "upload"
+    ]
+  },
+  {
+    "slug": "ai-autocomplete",
+    "title": "AI Autocomplete",
+    "summary": "A text box that suggests how your sentence ends in grey after the caret. Tab takes it all, the right arrow takes one word, and typing the same letters keeps it.",
+    "category": "ai-chat",
+    "tags": [
+      "autocomplete",
+      "ghost text",
+      "suggestion",
+      "inline"
+    ]
+  },
+  {
+    "slug": "ai-branches",
+    "title": "AI Conversation Branches",
+    "summary": "A chat where editing a message starts a new branch. A small tree beside it shows every version, and you can jump between them.",
+    "category": "ai-chat",
+    "tags": [
+      "branches",
+      "conversation tree",
+      "edit message",
+      "versions"
+    ]
+  },
+  {
+    "slug": "ai-chat",
+    "title": "AI Chat",
+    "summary": "An AI chat interface that keeps your place. Your message moves to the top and the reply streams into the space below it, a pill brings you back when you scroll away, and every reply has Copy, rating and Retry.",
+    "category": "ai-chat",
+    "tags": [
+      "chat",
+      "message",
+      "thread",
+      "conversation"
+    ]
+  },
+  {
+    "slug": "ai-checkout",
+    "title": "AI Checkout",
+    "summary": "An order the assistant puts together, paid without leaving the chat. The button fills while the charge runs, then the card folds into a one-line receipt.",
+    "category": "agent-ui",
+    "tags": [
+      "checkout",
+      "payment",
+      "agentic commerce",
+      "order"
+    ]
+  },
+  {
+    "slug": "ai-checkpoint",
+    "title": "AI Checkpoint",
+    "summary": "A point in the conversation you can go back to. Restore one and the turns after it fold into a stack you can redo, while the message you sent hands itself back to the composer to edit.",
+    "category": "agent-ui",
+    "tags": [
+      "checkpoint",
+      "restore",
+      "undo",
+      "redo"
+    ]
+  },
+  {
+    "slug": "ai-citations",
+    "title": "AI Inline Citations",
+    "summary": "An answer with source chips beside each claim. One preview glides between chips and lights up the sentence it backs.",
+    "category": "ai-chat",
+    "tags": [
+      "citations",
+      "sources",
+      "references",
+      "hover card"
+    ]
+  },
+  {
+    "slug": "ai-code-run",
+    "title": "AI Code Run",
+    "summary": "The assistant runs a short Python script in the reply. A marker steps down the lines, the output prints, and the chart it draws grows in.",
+    "category": "agent-ui",
+    "tags": [
+      "code",
+      "run",
+      "python",
+      "sandbox"
+    ]
+  },
+  {
+    "slug": "ai-connect",
+    "title": "AI Connect",
+    "summary": "A tool call that stops because an app is not connected. Connect it right in the message, and the call picks up where it stopped.",
+    "category": "agent-ui",
+    "tags": [
+      "connect",
+      "oauth",
+      "integration",
+      "tool call"
+    ]
+  },
+  {
+    "slug": "ai-context-meter",
+    "title": "AI Context Meter",
+    "summary": "How full the context window is, as a ring in the prompt footer that opens a breakdown by source and compacts when it fills.",
+    "category": "agent-ui",
+    "tags": [
+      "context window",
+      "tokens",
+      "usage",
+      "compact"
+    ]
+  },
+  {
+    "slug": "ai-diff-review",
+    "title": "AI Diff Review",
+    "summary": "A coding agent's edits streaming in file by file, then reviewed per file with accept, reject and undo.",
+    "category": "agent-ui",
+    "tags": [
+      "diff",
+      "code review",
+      "file changes",
+      "coding agent"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "ai-file-tree",
+    "title": "AI File Tree",
+    "summary": "The files an agent changed, as a folder tree that grows while it writes. Counts climb on the file being written and roll up into each folder, and single-child folders join into one row.",
+    "category": "agent-ui",
+    "tags": [
+      "file tree",
+      "changed files",
+      "diff",
+      "coding agent"
+    ]
+  },
+  {
+    "slug": "ai-handoff",
+    "title": "AI Handoff",
+    "summary": "The assistant hands the chat to a person, with what they will see so you don't repeat yourself. The queue counts down and the agent joins the thread.",
+    "category": "agent-ui",
+    "tags": [
+      "handoff",
+      "support",
+      "human",
+      "agent"
+    ]
+  },
+  {
+    "slug": "ai-inline-edit",
+    "title": "AI Inline Edit",
+    "summary": "Select text in a document and ask AI to rewrite it. The edit streams in place as a word-level diff you accept, discard or try again.",
+    "category": "ai-chat",
+    "tags": [
+      "inline edit",
+      "rewrite",
+      "cmd k",
+      "selection"
+    ]
+  },
+  {
+    "slug": "ai-loading",
+    "title": "AI State Loading",
+    "summary": "AI agent progress as a list of steps with a live log, elapsed time and a summary when done.",
+    "category": "agent-ui",
+    "tags": [
+      "terminal log",
+      "console",
+      "agent status",
+      "task runner"
+    ]
+  },
+  {
+    "slug": "ai-memory",
+    "title": "AI Memory",
+    "summary": "An assistant that saves what it learns about you into a memory list. New facts replace the ones they contradict, and you can edit or forget any of them.",
+    "category": "agent-ui",
+    "tags": [
+      "memory",
+      "personalization",
+      "assistant",
+      "facts"
+    ]
+  },
+  {
+    "slug": "ai-message-queue",
+    "title": "AI Message Queue",
+    "summary": "Keep typing while the agent works. Follow-ups stack above the composer, where you can reorder, edit or send one now, and go in one by one when the run ends.",
+    "category": "ai-chat",
+    "tags": [
+      "queue",
+      "follow-up",
+      "agent",
+      "interrupt"
+    ]
+  },
+  {
+    "slug": "ai-model-selector",
+    "title": "AI Model Selector",
+    "summary": "Pick a model and how hard it thinks. Effort is a detent track that reshapes for each model and keeps your level when you switch.",
+    "category": "ai-chat",
+    "tags": [
+      "model picker",
+      "model switcher",
+      "reasoning effort",
+      "thinking"
+    ]
+  },
+  {
+    "slug": "ai-order-status",
+    "title": "AI Order Status",
+    "summary": "A live delivery card in the reply. The courier moves along the route while the ETA counts down, and the route turns green on arrival.",
+    "category": "agent-ui",
+    "tags": [
+      "order",
+      "delivery",
+      "tracking",
+      "eta"
+    ]
+  },
+  {
+    "slug": "ai-plan",
+    "title": "AI Plan",
+    "summary": "The steps an agent plans to take, written in as it drafts them, then worked through. The rail fills to the running step, each finished step draws its check, and the plan folds once it is done.",
+    "category": "agent-ui",
+    "tags": [
+      "plan",
+      "agent",
+      "steps",
+      "progress"
+    ]
+  },
+  {
+    "slug": "ai-post",
+    "title": "AI Post",
+    "summary": "A post the assistant sent to several accounts at once. Each row counts the characters against that network's limit and shows when it went out, or when it will.",
+    "category": "agent-ui",
+    "tags": [
+      "social media",
+      "post",
+      "scheduler",
+      "publish"
+    ]
+  },
+  {
+    "slug": "ai-reasoning",
+    "title": "AI Reasoning",
+    "summary": "The model's thinking as it streams, as a chain of thoughts, searches and reads. The live step is lit and the thread draws down to it, then the chain folds into \"Thought for 12s\".",
+    "category": "ai-chat",
+    "tags": [
+      "reasoning",
+      "thinking",
+      "agent",
+      "streaming"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "ai-redact",
+    "title": "AI Redact",
+    "summary": "Masks names, emails, card numbers and keys as placeholders before a prompt is sent, then fills the real values back into the reply.",
+    "category": "ai-chat",
+    "tags": [
+      "redact",
+      "pii",
+      "privacy",
+      "masking"
+    ]
+  },
+  {
+    "slug": "ai-schedule",
+    "title": "AI Schedule",
+    "summary": "Meeting times the assistant found, each with a strip of both calendars so you can see why it is free. Booking folds the list into the event.",
+    "category": "agent-ui",
+    "tags": [
+      "schedule",
+      "calendar",
+      "meeting",
+      "booking"
+    ]
+  },
+  {
+    "slug": "ai-send",
+    "title": "AI Send",
+    "summary": "An email the assistant drafted, editable in place. Send starts a short countdown you can undo before anything goes out.",
+    "category": "agent-ui",
+    "tags": [
+      "send",
+      "email",
+      "draft",
+      "undo"
+    ]
+  },
+  {
+    "slug": "ai-sources",
+    "title": "AI Sources",
+    "summary": "The pages a reply used, folded into one pill of stacked site marks. Open it and each mark flies to its row in the list, with the line from the page that backs the reply.",
+    "category": "ai-chat",
+    "tags": [
+      "sources",
+      "citations",
+      "references",
+      "links"
+    ]
+  },
+  {
+    "slug": "ai-stack-trace",
+    "title": "AI Stack Trace",
+    "summary": "A tool call that failed, with its stack. Your own frames come first and open on the line that threw, a caret under the column; library frames fold into one row.",
+    "category": "agent-ui",
+    "tags": [
+      "stack trace",
+      "error",
+      "exception",
+      "tool call"
+    ]
+  },
+  {
+    "slug": "ai-suggestions",
+    "title": "AI Suggestions",
+    "summary": "Prompts you can send in one tap. Point at a chip and it writes itself into the composer as a preview; tap it and the chip grows into your message, then follow-ups arrive under the reply.",
+    "category": "ai-chat",
+    "tags": [
+      "suggestions",
+      "prompts",
+      "starters",
+      "follow-ups"
+    ]
+  },
+  {
+    "slug": "ai-terminal",
+    "title": "AI Terminal",
+    "summary": "A command the agent runs, typed in, then its output as it streams. The output follows the newest line unless you scroll up, and once the command exits it folds to the last lines with the exit code.",
+    "category": "agent-ui",
+    "tags": [
+      "terminal",
+      "shell",
+      "command",
+      "bash"
+    ]
+  },
+  {
+    "slug": "ai-test-results",
+    "title": "AI Test Results",
+    "summary": "A test run by the agent. One tick per test fills in as each finishes, suites count up as they run, and a failing suite opens on its own to the assertion with expected against received.",
+    "category": "agent-ui",
+    "tags": [
+      "tests",
+      "test results",
+      "unit tests",
+      "coding agent"
+    ]
+  },
+  {
+    "slug": "ai-text-loading",
+    "title": "AI Text Loading",
+    "summary": "AI thinking text with a soft wave through the letters and words that swap letter by letter.",
+    "category": "ai-chat",
+    "tags": [
+      "thinking",
+      "streaming",
+      "processing",
+      "status text"
+    ]
+  },
+  {
+    "slug": "ai-todo",
+    "title": "AI Todo",
+    "summary": "The agent's to-do list, split into what is left and what is done. A finished task draws its check and strike, then slides down into Done, and tasks the agent adds midway arrive highlighted.",
+    "category": "agent-ui",
+    "tags": [
+      "todo",
+      "to-do",
+      "queue",
+      "tasks"
+    ]
+  },
+  {
+    "slug": "ai-token-alternatives",
+    "title": "AI Token Alternatives",
+    "summary": "An answer where every unsure word shows what else the model weighed. Pick another word and the reply writes itself again from there.",
+    "category": "ai-chat",
+    "tags": [
+      "tokens",
+      "logprobs",
+      "alternatives",
+      "probabilities"
+    ]
+  },
+  {
+    "slug": "ai-tool-approval",
+    "title": "AI Tool Approval",
+    "summary": "Approve or deny an agent's tool calls. Destructive calls need a press and hold, and decided calls fold into a trace with their output.",
+    "category": "agent-ui",
+    "tags": [
+      "tool call",
+      "confirmation",
+      "approval",
+      "permission"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "ai-tool-calls",
+    "title": "AI Tool Calls",
+    "summary": "Tool calls inside a chat reply. Each call streams in as one row with a live timer, then they fold into a single line once the answer is ready.",
+    "category": "agent-ui",
+    "tags": [
+      "tool calls",
+      "function calling",
+      "agent",
+      "chat"
+    ]
+  },
+  {
+    "slug": "ai-upload",
+    "title": "AI Upload",
+    "summary": "A drop zone the assistant shows when a post needs photos or a video. Each file uploads with its own progress, and one button hands the links back to the chat.",
+    "category": "ai-chat",
+    "tags": [
+      "upload",
+      "drop zone",
+      "file upload",
+      "media"
+    ]
+  },
+  {
+    "slug": "ai-voice",
+    "title": "AI Voice",
+    "summary": "Voice input with a scrolling waveform, then a take you can play back, discard or send.",
+    "category": "ai-chat",
+    "tags": [
+      "microphone",
+      "dictation",
+      "voice",
+      "waveform"
+    ]
+  },
+  {
+    "slug": "amount-pad",
+    "title": "Amount Pad",
+    "summary": "A numeric keypad for sending money. Digits spring into place, commas slide them along, and the amount shrinks to fit as it grows.",
+    "category": "inputs-forms",
+    "tags": [
+      "amount input",
+      "keypad",
+      "numpad",
+      "payment"
+    ]
+  },
+  {
+    "slug": "activity-rings-card",
+    "title": "Activity Rings Card",
+    "summary": "Activity rings that draw with a count-up, lap past 100% with a shadowed end cap and dim to focus, built with React and Motion.",
+    "category": "cards",
+    "tags": [
+      "fitness rings",
+      "progress circle",
+      "radial chart",
+      "health"
+    ]
+  },
+  {
+    "slug": "attract-button",
+    "title": "Magnet Button",
+    "summary": "A magnetic call-to-action button wrapped in a field of iron filings that align to its field and lean toward your cursor.",
+    "category": "buttons",
+    "tags": [
+      "magnetic",
+      "iron filings",
+      "magnet",
+      "hover effect"
+    ]
+  },
+  {
+    "slug": "avatar-picker",
+    "title": "Avatar Picker",
+    "summary": "Generated avatars from a name, morphing as you type, on a 3D coin you can flick, tap or shuffle.",
+    "category": "inputs-forms",
+    "tags": [
+      "avatar",
+      "profile picture",
+      "generated avatar",
+      "onboarding"
+    ]
+  },
+  {
+    "slug": "background-paths",
+    "title": "Background Paths",
+    "summary": "A ribbon of lines in one color that keeps flowing at any size and parts around the cursor.",
+    "category": "backgrounds",
+    "tags": [
+      "waves",
+      "flowing lines",
+      "hero backdrop",
+      "landing page"
+    ]
+  },
+  {
+    "slug": "bell-button",
+    "title": "Bell Button",
+    "summary": "A subscribe button whose bell swings and rings, with a clapper that really strikes.",
+    "category": "buttons",
+    "tags": [
+      "subscribe",
+      "notification",
+      "bell",
+      "toggle"
+    ]
+  },
+  {
+    "slug": "widget-grid",
+    "title": "Widget Grid",
+    "summary": "A draggable bento grid of dashboard widgets you lift, move and resize on 6 columns, with spring physics and full keyboard support.",
+    "category": "interactive",
+    "tags": [
+      "widget grid",
+      "dashboard",
+      "reorder",
+      "resize"
+    ]
+  },
+  {
+    "slug": "boarding-pass",
+    "title": "Boarding Pass",
+    "summary": "A boarding pass that keeps itself current. When the gate or times change, only the changed characters roll over, the old value struck through.",
+    "category": "cards",
+    "tags": [
+      "boarding pass",
+      "flight",
+      "ticket",
+      "travel"
+    ]
+  },
+  {
+    "slug": "card-field",
+    "title": "Card Field",
+    "summary": "A one-row credit card input for checkout. The number groups the way the brand prints it, then slides to its last four to make room for expiry and CVC.",
+    "category": "inputs-forms",
+    "tags": [
+      "credit card",
+      "card input",
+      "checkout",
+      "payment"
+    ]
+  },
+  {
+    "slug": "card-flip",
+    "title": "Flick Card",
+    "summary": "A 3D flip card you spin with a drag or a flick, with thickness, light and a floor shadow that follow the angle.",
+    "category": "cards",
+    "tags": [
+      "flip card",
+      "3d rotate",
+      "two sided",
+      "drag"
+    ]
+  },
+  {
+    "slug": "throw-deck",
+    "title": "Throw Deck",
+    "summary": "A swipeable card stack. Drag or flick the top card off and it goes under the deck, with arrow keys and a details view.",
+    "category": "interactive",
+    "tags": [
+      "card deck",
+      "swipe cards",
+      "throw",
+      "drag"
+    ]
+  },
+  {
+    "slug": "carousel-cards",
+    "title": "Momentum Rail",
+    "summary": "A card carousel you flick with momentum, snapping on a spring, with scroll-driven cover-flow depth and parallax.",
+    "category": "interactive",
+    "tags": [
+      "carousel",
+      "slider",
+      "momentum",
+      "drag"
+    ]
+  },
+  {
+    "slug": "cart-button",
+    "title": "Cart Button",
+    "summary": "An Add button that opens into a quantity stepper in place, with a bin at one and press-and-hold to repeat.",
+    "category": "buttons",
+    "tags": [
+      "cart",
+      "quantity",
+      "stepper",
+      "add to cart"
+    ]
+  },
+  {
+    "slug": "caustics-background",
+    "title": "Caustics Background",
+    "summary": "A hero on the floor of a pool. Light ripples across it, clicks drop rings that bend the light, and the headline's shadow wobbles below.",
+    "category": "backgrounds",
+    "tags": [
+      "caustics",
+      "water",
+      "pool",
+      "webgl"
+    ]
+  },
+  {
+    "slug": "clip-trimmer",
+    "title": "Clip Trimmer",
+    "summary": "A video trimmer timeline with a filmstrip, handles that snap to whole seconds and a playhead that loops the kept range.",
+    "category": "interactive",
+    "tags": [
+      "video",
+      "trim",
+      "timeline",
+      "editor"
+    ]
+  },
+  {
+    "slug": "command-button",
+    "title": "Command Button",
+    "summary": "A button with its shortcut drawn as keycaps that sink as you press the real keys.",
+    "category": "buttons",
+    "tags": [
+      "cmd k",
+      "hotkey",
+      "kbd",
+      "keycap"
+    ]
+  },
+  {
+    "slug": "contact-sheet",
+    "title": "Contact Sheet",
+    "summary": "Pick from a shoot the way photographers do. Circle a frame in china marker, click again to strike it, and look through a loupe at the detail first.",
+    "category": "interactive",
+    "tags": [
+      "contact sheet",
+      "photo picker",
+      "culling",
+      "film"
+    ]
+  },
+  {
+    "slug": "cradle-text",
+    "title": "Cradle Text",
+    "summary": "A headline hung like a Newton's cradle, so a knock on one letter clacks through the word, built with React and pendulum physics.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "headline",
+      "newton's cradle",
+      "pendulum"
+    ]
+  },
+  {
+    "slug": "currency-transfer",
+    "title": "Currency Transfer",
+    "summary": "Transfer tracker that converts the amount in place, walks through each step on a filling rail and ends with a copyable reference.",
+    "category": "cards",
+    "tags": [
+      "payment",
+      "fintech",
+      "transfer tracker",
+      "transaction"
+    ]
+  },
+  {
+    "slug": "detent-dial",
+    "title": "Detent Dial",
+    "summary": "A rotary knob input that clicks from notch to notch and coasts when flicked, built with React and Motion.",
+    "category": "inputs-forms",
+    "tags": [
+      "knob",
+      "dial",
+      "rotary",
+      "thermostat"
+    ]
+  },
+  {
+    "slug": "dot-field",
+    "title": "Dot Field",
+    "summary": "An interactive dot background. The halftone dot membrane ripples behind a swipe and rings out from a click, built with React and Canvas.",
+    "category": "backgrounds",
+    "tags": [
+      "halftone",
+      "dot grid",
+      "spring physics",
+      "hero backdrop"
+    ]
+  },
+  {
+    "slug": "drape-background",
+    "title": "Drape Background",
+    "summary": "A pleated curtain in a breeze that you can push and pull, built with React, WebGL and a cloth simulation.",
+    "category": "backgrounds",
+    "tags": [
+      "cloth",
+      "curtain",
+      "fabric",
+      "webgl"
+    ]
+  },
+  {
+    "slug": "dynamic-text",
+    "title": "Dynamic Text",
+    "summary": "Morphing text where shared letters travel, old ones fall and new ones land, with decode and cycle modes.",
+    "category": "text-animations",
+    "tags": [
+      "morph text",
+      "text morph",
+      "rotating words",
+      "decode"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "empty-state-morph",
+    "title": "Morphing Empty State",
+    "summary": "An empty list that shows what is missing and turns into it: the card in the drawing becomes your first project, ready to rename.",
+    "category": "feedback",
+    "tags": [
+      "empty state",
+      "blank slate",
+      "zero state",
+      "onboarding"
+    ]
+  },
+  {
+    "slug": "extruded-text",
+    "title": "Extruded Text",
+    "summary": "Zinc 3D extruded text lit by your pointer, with letters that press in like keycaps.",
+    "category": "text-animations",
+    "tags": [
+      "3d text",
+      "extrude",
+      "keycap",
+      "heading"
+    ]
+  },
+  {
+    "slug": "file-upload-queue",
+    "title": "File Upload",
+    "summary": "A multi-file upload queue with per-file progress, retry and cancel.",
+    "category": "inputs-forms",
+    "tags": [
+      "dropzone",
+      "attachment",
+      "drag-n-drop",
+      "uploader"
+    ]
+  },
+  {
+    "slug": "flow-field",
+    "title": "Wind Flow Field",
+    "summary": "A flow field background. Streamlines part around the cursor, swirl in its wake and scatter on click, built with React and Canvas.",
+    "category": "backgrounds",
+    "tags": [
+      "wind",
+      "flow field",
+      "streamlines",
+      "particles"
+    ]
+  },
+  {
+    "slug": "focal-point-picker",
+    "title": "Focal Point Picker",
+    "summary": "Set where a photo's subject is and see every crop follow it live. Hover a crop to see what it cuts.",
+    "category": "interactive",
+    "tags": [
+      "focal point",
+      "hotspot",
+      "crop",
+      "cms"
+    ]
+  },
+  {
+    "slug": "signal-glitch-text",
+    "title": "Glitch Text",
+    "summary": "Flat text that cuts into hard-shifted bands with a thin red/cyan split, on idle, hover or text change.",
+    "category": "text-animations",
+    "tags": [
+      "signal text",
+      "glitch",
+      "sliced text",
+      "distortion"
+    ]
+  },
+  {
+    "slug": "gradient-button",
+    "title": "Gradient Button",
+    "summary": "Layered gradient button with emerald, purple and orange variants, a gradient border, a soft inner glow, press feedback and an optional icon.",
+    "category": "buttons",
+    "tags": [
+      "cta",
+      "colorful",
+      "shiny",
+      "glossy"
+    ]
+  },
+  {
+    "slug": "halftone-background",
+    "title": "Halftone Background",
+    "summary": "Any image, or a lit sphere, printed as a halftone dot screen, with a loupe that looks closer under the cursor, built with React and canvas.",
+    "category": "backgrounds",
+    "tags": [
+      "halftone",
+      "dots",
+      "print",
+      "image"
+    ]
+  },
+  {
+    "slug": "helpful-rating",
+    "title": "Helpful Rating",
+    "summary": "A page rating whose face changes with each answer, then asks what went wrong or what helped, with quick reasons and an optional note.",
+    "category": "feedback",
+    "tags": [
+      "rating",
+      "feedback",
+      "helpful",
+      "survey"
+    ]
+  },
+  {
+    "slug": "hold-button",
+    "title": "Hold Button",
+    "summary": "Press and hold to confirm, with a fill that drains back on early release and a drawn check on completion.",
+    "category": "micro-interactions",
+    "tags": [
+      "long press",
+      "confirm action",
+      "destructive"
+    ]
+  },
+  {
+    "slug": "ink-background",
+    "title": "Ink Background",
+    "summary": "A hero written in ink on water. Stir it and the letters bleed, click to drop ink, and the headline gathers itself again.",
+    "category": "backgrounds",
+    "tags": [
+      "fluid",
+      "ink",
+      "water",
+      "webgl"
+    ]
+  },
+  {
+    "slug": "inline-alert",
+    "title": "Inline Alert",
+    "summary": "An alert that does something about the problem: it lists the failed checks, re-runs them one by one, and turns from red to green when they pass.",
+    "category": "feedback",
+    "tags": [
+      "alert",
+      "banner",
+      "callout",
+      "error"
+    ]
+  },
+  {
+    "slug": "lightbox-grid",
+    "title": "Lightbox Grid",
+    "summary": "A photo gallery grid whose thumbnails open into a lightbox and fly back to their slot when you drag them down.",
+    "category": "interactive",
+    "tags": [
+      "lightbox",
+      "gallery",
+      "photos",
+      "image viewer"
+    ]
+  },
+  {
+    "slug": "liquid-gauge",
+    "title": "Liquid Gauge",
+    "summary": "A liquid progress gauge for usage meters. The liquid sloshes, ripples and bubbles, built with React and a wave simulation.",
+    "category": "cards",
+    "tags": [
+      "gauge",
+      "meter",
+      "progress",
+      "storage"
+    ]
+  },
+  {
+    "slug": "liquid-slider",
+    "title": "Liquid Slider",
+    "summary": "A vertical slider you fill like a glass, with a sloshing surface and rising bubbles.",
+    "category": "inputs-forms",
+    "tags": [
+      "slider",
+      "range",
+      "volume",
+      "water"
+    ]
+  },
+  {
+    "slug": "loader",
+    "title": "Loader",
+    "summary": "Animated loading indicator with rotating gradient rings, size variants and customizable title text. Built with React and Tailwind CSS.",
+    "category": "loaders",
+    "tags": [
+      "spinner",
+      "loading state",
+      "progress",
+      "waiting"
+    ]
+  },
+  {
+    "slug": "location-picker",
+    "title": "Location Picker",
+    "summary": "Set a pickup point the way ride apps do. Drag the map under a fixed pin; it lifts off its shadow, glides onto the nearest curb, drops, and the street rolls in.",
+    "category": "inputs-forms",
+    "tags": [
+      "map",
+      "pickup",
+      "location",
+      "address"
+    ]
+  },
+  {
+    "slug": "marker-text",
+    "title": "Marker Text",
+    "summary": "Hand-drawn highlights, underlines, circles, boxes and strikes that draw themselves in reading order when the text comes into view.",
+    "category": "text-animations",
+    "tags": [
+      "highlight",
+      "annotation",
+      "marker",
+      "underline"
+    ]
+  },
+  {
+    "slug": "marking-menu",
+    "title": "Marking Menu",
+    "summary": "A radial menu you hold to open or flick to pick blind, built with React and Motion.",
+    "category": "navigation",
+    "tags": [
+      "radial menu",
+      "pie menu",
+      "marking menu",
+      "gesture"
+    ]
+  },
+  {
+    "slug": "metric-card",
+    "title": "Metric Card",
+    "summary": "A revenue KPI card. Scrub a day, drag a range, or pick a segment; the number rolls, the line morphs and the breakdown follows.",
+    "category": "cards",
+    "tags": [
+      "kpi",
+      "metric",
+      "stat",
+      "dashboard"
+    ]
+  },
+  {
+    "slug": "morph-popover",
+    "title": "Morph Popover",
+    "summary": "A button that grows into the form it opens, with its label sliding up to become the title, then shrinks into a confirmation.",
+    "category": "overlays",
+    "tags": [
+      "popover",
+      "feedback",
+      "form",
+      "morph"
+    ]
+  },
+  {
+    "slug": "morphic-navbar",
+    "title": "Split Nav",
+    "summary": "An animated navbar that splits around the active link, with drag-to-scrub, flick projection and an optional compact fold.",
+    "category": "navigation",
+    "tags": [
+      "menu",
+      "navbar",
+      "segmented control",
+      "scrub"
+    ]
+  },
+  {
+    "slug": "notification-fan",
+    "title": "Notification Fan",
+    "summary": "Stacked notifications that fan out on hover and swipe away, built with React and Tailwind CSS.",
+    "category": "cards",
+    "tags": [
+      "notifications",
+      "toast",
+      "stack",
+      "inbox"
+    ]
+  },
+  {
+    "slug": "now-playing",
+    "title": "Now Playing",
+    "summary": "A music player card with a spinning disc you can grab and turn to scrub, built with React and Tailwind CSS.",
+    "category": "cards",
+    "tags": [
+      "music player",
+      "now playing",
+      "vinyl",
+      "turntable"
+    ]
+  },
+  {
+    "slug": "page-flip",
+    "title": "Page Flip",
+    "summary": "A page flip book you turn by the corner. Drag a page over the spine or tap to turn it.",
+    "category": "interactive",
+    "tags": [
+      "page flip",
+      "flipbook",
+      "book",
+      "menu"
+    ]
+  },
+  {
+    "slug": "particle-button",
+    "title": "Particle Button",
+    "summary": "A loading button for async actions, with a spinner, a drawn check and a particle burst on success.",
+    "category": "buttons",
+    "tags": [
+      "status button",
+      "async button",
+      "loading button",
+      "save button"
+    ]
+  },
+  {
+    "slug": "photo-straighten",
+    "title": "Photo Straighten",
+    "summary": "Level a crooked photo on a ruler you drag or flick. The crop grows to hide the corners, and a grid shows while you adjust.",
+    "category": "interactive",
+    "tags": [
+      "straighten",
+      "rotate",
+      "level",
+      "horizon"
+    ]
+  },
+  {
+    "slug": "platform-picker",
+    "title": "Platform Picker",
+    "summary": "The add-an-account panel. Pick a platform from the grid, read what connecting it takes, and come back to the grid with the new account counted.",
+    "category": "inputs-forms",
+    "tags": [
+      "picker",
+      "integrations",
+      "connect account",
+      "oauth"
+    ]
+  },
+  {
+    "slug": "plucked-text",
+    "title": "Plucked Text",
+    "summary": "A headline sitting on a string you can pluck, strum and let ring, built with React and real string physics.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "headline",
+      "string",
+      "pluck"
+    ]
+  },
+  {
+    "slug": "profile-dropdown",
+    "title": "Account Menu",
+    "summary": "A profile dropdown. The account card morphs into its own menu, with account switching, status, theme and hold-to-sign-out.",
+    "category": "navigation",
+    "tags": [
+      "account menu",
+      "profile dropdown",
+      "user menu",
+      "switch account"
+    ]
+  },
+  {
+    "slug": "promise-toast",
+    "title": "Promise Toast",
+    "summary": "A toast notification that follows a task: the ring spins while it works, closes into a check or a warning when it lands, and offers Undo or Retry. Toasts stack, fan out on hover and swipe away.",
+    "category": "feedback",
+    "tags": [
+      "toast",
+      "notification",
+      "async",
+      "undo"
+    ]
+  },
+  {
+    "slug": "pull-cord",
+    "title": "Pull Cord",
+    "summary": "A lamp switch you pull on a swinging cord, built with React and a rope simulation.",
+    "category": "micro-interactions",
+    "tags": [
+      "toggle",
+      "switch",
+      "light switch",
+      "dark mode"
+    ]
+  },
+  {
+    "slug": "rain-glass-background",
+    "title": "Rain Glass Background",
+    "summary": "A hero seen through a rainy window. Drops gather and run, each a tiny lens on the view, and dragging wipes the fog off the glass.",
+    "category": "backgrounds",
+    "tags": [
+      "rain",
+      "glass",
+      "window",
+      "drops"
+    ]
+  },
+  {
+    "slug": "receipt-printer",
+    "title": "Receipt Printer",
+    "summary": "A receipt that prints line by line, then tears off and falls when you pull it, built with React.",
+    "category": "cards",
+    "tags": [
+      "receipt",
+      "order summary",
+      "checkout",
+      "invoice"
+    ]
+  },
+  {
+    "slug": "save-button",
+    "title": "Save Button",
+    "summary": "A bookmark button that files into collections. Tap to save to the last one, then change it or make a new one from the strip.",
+    "category": "buttons",
+    "tags": [
+      "save",
+      "bookmark",
+      "collection",
+      "favorite"
+    ]
+  },
+  {
+    "slug": "save-status",
+    "title": "Save Status",
+    "summary": "An autosave pill for editors that says Editing, Saving or Saved, counts changes while offline, and syncs them when the connection comes back.",
+    "category": "feedback",
+    "tags": [
+      "autosave",
+      "save",
+      "status",
+      "offline"
+    ]
+  },
+  {
+    "slug": "scroll-index",
+    "title": "Scroll Index",
+    "summary": "A table of contents rail for long pages, with a tick per heading that you can hover, click or drag to scrub, built with React.",
+    "category": "navigation",
+    "tags": [
+      "toc",
+      "scroll",
+      "scrubber",
+      "minimap"
+    ]
+  },
+  {
+    "slug": "seat-map",
+    "title": "Seat Map",
+    "summary": "Pick seats for a show. Drag along a row to take several, and it points out any single seat you'd leave stranded.",
+    "category": "inputs-forms",
+    "tags": [
+      "seat picker",
+      "seat selection",
+      "cinema",
+      "theater"
+    ]
+  },
+  {
+    "slug": "shadow-text",
+    "title": "Shadow Text",
+    "summary": "A headline that works as a sundial. Each letter casts a long, soft shadow set by the reader's clock, and bringing the pointer close turns it into a lamp.",
+    "category": "text-animations",
+    "tags": [
+      "shadow",
+      "long shadow",
+      "sundial",
+      "light"
+    ]
+  },
+  {
+    "slug": "shape-hero",
+    "title": "Shape Hero",
+    "summary": "A landing page hero section where shapes drop in, pile up under the headline and can be grabbed and thrown.",
+    "category": "blocks",
+    "tags": [
+      "landing page",
+      "header",
+      "hero",
+      "physics"
+    ]
+  },
+  {
+    "slug": "signature-pad",
+    "title": "Signature Pad",
+    "summary": "A signature field with a sprung pen tip, speed-weighted ink and SVG output.",
+    "category": "inputs-forms",
+    "tags": [
+      "signature",
+      "sign",
+      "draw",
+      "canvas"
+    ]
+  },
+  {
+    "slug": "slide-text-button",
+    "title": "Slide Text Button",
+    "summary": "Animated link button with a vertical text slide on hover and default and ghost variants, built with React, Next.js Link, and Tailwind CSS.",
+    "category": "buttons",
+    "tags": [
+      "hover swap",
+      "text roll",
+      "link button",
+      "cta"
+    ]
+  },
+  {
+    "slug": "slide-to-confirm",
+    "title": "Slide to Confirm",
+    "summary": "A confirm control for payments and other actions you can't take back. Slide the thumb to the end, or flick it.",
+    "category": "micro-interactions",
+    "tags": [
+      "swipe button",
+      "confirm",
+      "payment",
+      "checkout"
+    ]
+  },
+  {
+    "slug": "slot-picker",
+    "title": "Slot Picker",
+    "summary": "A time slot picker for booking meetings on a day rail. Drag a meeting into a free gap; it hops over existing bookings, resizes in place and shows the host's local time.",
+    "category": "inputs-forms",
+    "tags": [
+      "booking",
+      "scheduling",
+      "calendar",
+      "appointment"
+    ]
+  },
+  {
+    "slug": "smooth-drawer",
+    "title": "Smooth Drawer",
+    "summary": "A checkout bottom sheet on Vaul snap points, peeking at the total and dragging up for details.",
+    "category": "navigation",
+    "tags": [
+      "bottom sheet",
+      "checkout",
+      "snap points",
+      "drawer"
+    ]
+  },
+  {
+    "slug": "smooth-tab",
+    "title": "Swipe Tabs",
+    "summary": "Animated tabs with a swipeable panel, a drag-tracked indicator and spring physics.",
+    "category": "navigation",
+    "tags": [
+      "tabs",
+      "swipe",
+      "segmented control",
+      "gesture"
+    ]
+  },
+  {
+    "slug": "spending-ring",
+    "title": "Spending Ring",
+    "summary": "A spending breakdown donut chart you spin like a dial. Flick the ring and it settles with a category under the marker.",
+    "category": "cards",
+    "tags": [
+      "spending",
+      "budget",
+      "finance",
+      "donut"
+    ]
+  },
+  {
+    "slug": "split-flap-text",
+    "title": "Split Flap Text",
+    "summary": "Departure-board lettering for headlines and status lines. Each tile flips only as far as its new letter, on a hinge, a beat after its neighbour.",
+    "category": "text-animations",
+    "tags": [
+      "split flap",
+      "solari",
+      "departure board",
+      "flip"
+    ]
+  },
+  {
+    "slug": "spoiler-text",
+    "title": "Spoiler Text",
+    "summary": "Inline text hidden under drifting specks, like a chat spoiler. A click blows the specks away from the point you touched.",
+    "category": "text-animations",
+    "tags": [
+      "spoiler",
+      "hidden text",
+      "reveal",
+      "redacted"
+    ]
+  },
+  {
+    "slug": "stack-panel",
+    "title": "Stack Panel",
+    "summary": "A panel that drills into pages like settings on a phone. The tapped row's label flies up into the title, and a swipe right takes you back.",
+    "category": "navigation",
+    "tags": [
+      "navigation stack",
+      "drill down",
+      "settings",
+      "push"
+    ]
+  },
+  {
+    "slug": "stacked-empty-state",
+    "title": "Stacked Empty State",
+    "summary": "An empty list drawn as a blank post on top of two others, fanned out like one post going to several places. The cards spread a little on hover.",
+    "category": "feedback",
+    "tags": [
+      "empty state",
+      "blank slate",
+      "zero state",
+      "no results"
+    ]
+  },
+  {
+    "slug": "status-island",
+    "title": "Status Island",
+    "summary": "A Dynamic Island style pill that reports background work, reshaping as tasks change and opening into a list of everything in flight.",
+    "category": "feedback",
+    "tags": [
+      "toast",
+      "status",
+      "progress",
+      "upload"
+    ]
+  },
+  {
+    "slug": "stay-picker",
+    "title": "Stay Picker",
+    "summary": "A date range picker for booking stays. Every night shows its price, sold-out nights are hatched, and your stay is one pill that wraps across weeks.",
+    "category": "inputs-forms",
+    "tags": [
+      "date range",
+      "calendar",
+      "booking",
+      "hotel"
+    ]
+  },
+  {
+    "slug": "switch-button",
+    "title": "Switch Button",
+    "summary": "A light and dark mode theme toggle whose sun folds into a moon while the new theme spreads from the button as a circle.",
+    "category": "micro-interactions",
+    "tags": [
+      "dark mode",
+      "theme toggle",
+      "light mode",
+      "appearance"
+    ]
+  },
+  {
+    "slug": "synced-transcript",
+    "title": "Synced Transcript",
+    "summary": "A transcript that follows the spoken word, lets you click any word to jump there, and waits when you scroll away.",
+    "category": "interactive",
+    "tags": [
+      "transcript",
+      "captions",
+      "podcast",
+      "lyrics"
+    ]
+  },
+  {
+    "slug": "team-selector",
+    "title": "Team Selector",
+    "summary": "Seat picker with a scrubbable number, generated avatars and an optional rolling price line.",
+    "category": "inputs-forms",
+    "tags": [
+      "seat picker",
+      "members",
+      "counter",
+      "stepper"
+    ]
+  },
+  {
+    "slug": "tear-button",
+    "title": "Tear Button",
+    "summary": "A confirm button you tear off like a ticket stub, hole by hole.",
+    "category": "buttons",
+    "tags": [
+      "confirm",
+      "delete",
+      "destructive",
+      "ticket"
+    ]
+  },
+  {
+    "slug": "timezone-planner",
+    "title": "Time Zone Planner",
+    "summary": "Find a meeting time across time zones. Turn the meeting round a 24-hour dial where each ring is someone's day.",
+    "category": "inputs-forms",
+    "tags": [
+      "timezone",
+      "time zone",
+      "meeting",
+      "scheduler"
+    ]
+  },
+  {
+    "slug": "tip-selector",
+    "title": "Tip Selector",
+    "summary": "A tip picker for checkout, set on a tape you drag and flick. The ticks you pass fill in, the amounts roll, and Round up makes the total a whole amount.",
+    "category": "inputs-forms",
+    "tags": [
+      "tip",
+      "gratuity",
+      "checkout",
+      "delivery"
+    ]
+  },
+  {
+    "slug": "toolbar",
+    "title": "Tool Dock",
+    "summary": "A floating editor toolbar like Figma's, with a sliding selection plate, shortcut tooltips and flyouts, that you can throw to any edge.",
+    "category": "navigation",
+    "tags": [
+      "tool dock",
+      "editor toolbar",
+      "tool palette",
+      "keyboard shortcuts"
+    ]
+  },
+  {
+    "slug": "topo-background",
+    "title": "Topo Background",
+    "summary": "A topographic contour map background that drifts, rises under the cursor and ripples on click, built with React and Canvas.",
+    "category": "backgrounds",
+    "tags": [
+      "topographic",
+      "contour lines",
+      "map",
+      "hero backdrop"
+    ]
+  },
+  {
+    "slug": "type-writer",
+    "title": "Typing Text",
+    "summary": "A typewriter effect that makes the odd typo and corrects it, erases by selecting, and blinks its caret only when idle, built with React and Motion.",
+    "category": "text-animations",
+    "tags": [
+      "typewriter",
+      "typing effect",
+      "caret",
+      "typos"
+    ]
+  },
+  {
+    "slug": "undo-button",
+    "title": "Undo Button",
+    "summary": "An action button that gives you a few seconds to take it back, with the time left drawn around its own edge.",
+    "category": "buttons",
+    "tags": [
+      "undo",
+      "archive",
+      "delete",
+      "countdown"
+    ]
+  },
+  {
+    "slug": "uptime-card",
+    "title": "Uptime Card",
+    "summary": "A status page card with 90 days per service that swell under the cursor, and a day you click opens its incident log.",
+    "category": "cards",
+    "tags": [
+      "uptime",
+      "status",
+      "status page",
+      "incident"
+    ]
+  },
+  {
+    "slug": "open-in-v0-button",
+    "title": "Open in v0 Button",
+    "summary": "Open in v0 button that sends a component registry JSON to v0.dev for instant editing, built with React, the shadcn Button, and Tailwind CSS.",
+    "category": "buttons",
+    "tags": [
+      "v0",
+      "export",
+      "share",
+      "registry"
+    ]
+  },
+  {
+    "slug": "wheel-picker",
+    "title": "Wheel Picker",
+    "summary": "iOS-style 3D drum picker with flick momentum, built with React and Motion.",
+    "category": "inputs-forms",
+    "tags": [
+      "picker",
+      "time picker",
+      "date picker",
+      "drum"
+    ]
+  }
+]

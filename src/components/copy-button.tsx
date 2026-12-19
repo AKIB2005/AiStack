@@ -4,7 +4,7 @@ import { Check, Copy } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 
-export function CopyButton({ value, label, className }: { value: string; label?: string; className?: string }) {
+export function CopyButton({ value, src, label, className }: { value?: string; src?: string; label?: string; className?: string }) {
   const [copied, setCopied] = useState(false);
   return (
     <button
@@ -12,13 +12,15 @@ export function CopyButton({ value, label, className }: { value: string; label?:
       onClick={async (e) => {
         e.preventDefault();
         e.stopPropagation();
-        await navigator.clipboard.writeText(value);
+        let text = value ?? "";
+        if (value === undefined && src) text = await (await fetch(src)).text();
+        await navigator.clipboard.writeText(text);
         setCopied(true);
         setTimeout(() => setCopied(false), 1400);
       }}
       aria-label={label ? `Copy ${label}` : "Copy"}
       className={cn(
-        "inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-xs font-medium text-muted transition hover:bg-surface-2 hover:text-fg",
+        "inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-xs font-medium text-dim transition hover:bg-surface-2 hover:text-fg",
         className,
       )}
     >

@@ -35,7 +35,7 @@ export function hash(input: string): number {
 
 export const SITE = {
   name: "AiStack",
-  tagline: "Components, prompts, skills and MCP servers your AI agent can use.",
+  tagline: "Components, prompts, skills, subagents, rules and MCP servers your AI agent can use.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   github: "https://github.com/Sandipxg/aistack",
 } as const;

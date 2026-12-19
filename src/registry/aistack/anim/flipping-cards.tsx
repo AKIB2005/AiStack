@@ -1,0 +1,37 @@
+/* Copyright (c) 2024-2026 Animata. MIT License. Modified for AiStack. See THIRD_PARTY_NOTICES.md */
+import type { ComponentProps } from "react";
+
+import FlipCard, { FlipCardBack, FlipCardFront } from "@/registry/aistack/anim/flip-card";
+import { cn } from "@/lib/utils";
+
+type FlippingCardsRootProps = ComponentProps<"div">;
+
+function FlippingCardsRoot({ className, ...props }: FlippingCardsRootProps) {
+  return <div className={cn("grid grid-cols-3 gap-4 max-sm:grid-cols-2", className)} {...props} />;
+}
+
+type FlippingCardsItemProps = ComponentProps<typeof FlipCard>;
+
+function FlippingCardsItem({ className, ...props }: FlippingCardsItemProps) {
+  return (
+    <FlipCard className={cn("h-60 w-48 [&>div]:rounded-none", className)} rotate="y" {...props} />
+  );
+}
+
+const FlippingCardsItemWithFaces = Object.assign(FlippingCardsItem, {
+  Front: FlipCardFront,
+  Back: FlipCardBack,
+});
+
+const FlippingCards = Object.assign(FlippingCardsRoot, {
+  Item: FlippingCardsItemWithFaces,
+}) as typeof FlippingCardsRoot & {
+  Item: typeof FlippingCardsItemWithFaces;
+};
+
+export function getFlippingCardsAccent(_index: number) {
+  return "var(--accent)";
+}
+
+export default FlippingCards;
+export { FlippingCards, FlippingCardsItemWithFaces as FlippingCardsItem };

@@ -9,12 +9,15 @@ import { ResourceCard } from "./resource-card";
 
 type Sort = "featured" | "newest" | "az";
 
+const PAGE = 48;
+
 /** Client-side search, source filter and sort over a list of cards. */
 export function ResourceBrowser({ items, sources }: { items: CardData[]; sources: { id: SourceId; name: string }[] }) {
   const [q, setQ] = useState("");
   const [source, setSource] = useState<SourceId | "all">("all");
   const [sort, setSort] = useState<Sort>("featured");
   const [view, setView] = useState<"grid" | "list">("grid");
+  const [limit, setLimit] = useState(PAGE);
 
   const shown = useMemo(() => {
     const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -37,12 +40,15 @@ export function ResourceBrowser({ items, sources }: { items: CardData[]; sources
           <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-subtle" />
           <input
             value={q}
-            onChange={(e) => setQ(e.target.value)}
+            onChange={(e) => {
+              setQ(e.target.value);
+              setLimit(PAGE);
+            }}
             placeholder={`Filter ${items.length} items…`}
-            className="h-9 w-full rounded-lg border border-border bg-surface pl-9 pr-8 text-sm outline-none placeholder:text-subtle focus:border-accent"
+            className="h-9 w-full rounded-lg border border-line bg-surface pl-9 pr-8 text-sm outline-none placeholder:text-subtle focus:border-brand"
           />
           {q && (
-            <button onClick={() => setQ("")} aria-label="Clear filter" className="absolute right-2 top-1/2 -translate-y-1/2 text-subtle hover:text-fg">
+            <button onClick={() => { setQ(""); setLimit(PAGE); }} aria-label="Clear filter" className="absolute right-2 top-1/2 -translate-y-1/2 text-subtle hover:text-fg">
               <X className="size-4" />
             </button>
           )}
@@ -54,10 +60,13 @@ export function ResourceBrowser({ items, sources }: { items: CardData[]; sources
                 key={s.id}
                 role="radio"
                 aria-checked={source === s.id}
-                onClick={() => setSource(s.id)}
+                onClick={() => {
+                  setSource(s.id);
+                  setLimit(PAGE);
+                }}
                 className={cn(
                   "h-9 rounded-lg px-3 text-sm font-medium transition",
-                  source === s.id ? "bg-fg text-bg" : "text-muted hover:bg-surface hover:text-fg",
+                  source === s.id ? "bg-fg text-bg" : "text-dim hover:bg-surface hover:text-fg",
                 )}
               >
                 {s.name}
@@ -67,15 +76,18 @@ export function ResourceBrowser({ items, sources }: { items: CardData[]; sources
         )}
         <select
           value={sort}
-          onChange={(e) => setSort(e.target.value as Sort)}
+          onChange={(e) => {
+            setSort(e.target.value as Sort);
+            setLimit(PAGE);
+          }}
           aria-label="Sort"
-          className="h-9 rounded-lg border border-border bg-surface px-2 text-sm text-fg outline-none"
+          className="h-9 rounded-lg border border-line bg-surface px-2 text-sm text-fg outline-none"
         >
           <option value="featured">Featured</option>
           <option value="newest">Newest</option>
           <option value="az">A–Z</option>
         </select>
-        <div className="hidden rounded-lg border border-border bg-surface p-0.5 sm:flex">
+        <div className="hidden rounded-lg border border-line bg-surface p-0.5 sm:flex">
           {(["grid", "list"] as const).map((v) => (
             <button
               key={v}
@@ -90,23 +102,36 @@ export function ResourceBrowser({ items, sources }: { items: CardData[]; sources
         </div>
       </div>
 
-      <p className="mb-3 text-sm text-muted" role="status">
+      <p className="mb-3 text-sm text-dim" role="status">
         {shown.length} {shown.length === 1 ? "result" : "results"}
       </p>
 
       {items.length === 0 ? (
-        <div className="rounded-xl border border-dashed border-border p-10 text-center text-sm text-muted">
+        <div className="rounded-xl border border-dashed border-line p-10 text-center text-sm text-dim">
           Nothing here yet. New items for this category are on the way.
         </div>
       ) : shown.length === 0 ? (
-        <div className="rounded-xl border border-dashed border-border p-10 text-center text-sm text-muted">
+        <div className="rounded-xl border border-dashed border-line p-10 text-center text-sm text-dim">
           Nothing matches “{q}”. Try a shorter word, or clear the source filter.
         </div>
       ) : (
         <div className={cn("grid gap-3", view === "grid" && "md:grid-cols-2 2xl:grid-cols-3")}>
-          {shown.map((item) => (
+          {shown.slice(0, limit).map((item) => (
             <ResourceCard key={`${item.kind}/${item.slug}`} item={item} />
           ))}
+        </div>
+      )}
+      {shown.length > limit && (
+        <div className="mt-6 flex flex-col items-center gap-2">
+          <button
+            onClick={() => setLimit((l) => l + PAGE)}
+            className="h-10 rounded-lg border border-line bg-surface px-5 text-sm font-semibold hover:border-subtle"
+          >
+            Show more
+          </button>
+          <span className="text-xs text-subtle">
+            Showing {limit} of {shown.length}
+          </span>
         </div>
       )}
     </div>

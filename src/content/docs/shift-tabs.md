@@ -1,0 +1,26 @@
+### When to use
+
+- Composable tabs that tilt and shift on hover, with manual keyboard selection.
+
+### Usage
+
+Compose tabs with primitives. Wrap each label in `ShiftTabs.Label`, or pass plain text as `Tab` children. Structure: `<nav>`, inner `role="tablist"`, and `<button role="tab">` per item.
+
+```tsx
+import ShiftTabs from "@/components/ui/shift-tabs";
+
+<ShiftTabs defaultActiveIndex={0}>
+  <ShiftTabs.List aria-label="Repository">
+    <ShiftTabs.Tab label="Issues">
+      <ShiftTabs.Label>Issues</ShiftTabs.Label>
+    </ShiftTabs.Tab>
+    <ShiftTabs.Tab label="Pull Requests">
+      <ShiftTabs.Label>Pull Requests</ShiftTabs.Label>
+    </ShiftTabs.Tab>
+  </ShiftTabs.List>
+</ShiftTabs>
+```
+
+**Keyboard (manual activation):** **Tab** visits every tab; **arrow** keys move focus; **Enter** or **Space** selects. Click selects immediately.
+
+Use `activeIndex` and `onActiveIndexChange` for controlled mode. Only the selected tab keeps the foreground frame; inactive tabs show it on hover. Focus ring uses `ring-offset-2` with `rounded-lg` on the tab control.

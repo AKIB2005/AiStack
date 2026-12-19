@@ -19,13 +19,13 @@ export function Thumb({ seed, icon, className, label }: { seed: string; icon: st
     >
       <div
         className="absolute inset-0 opacity-40"
-        style={{ backgroundImage: "radial-gradient(var(--border) 1px, transparent 1px)", backgroundSize: "14px 14px" }}
+        style={{ backgroundImage: "radial-gradient(var(--line) 1px, transparent 1px)", backgroundSize: "14px 14px" }}
       />
       <div className="relative flex flex-col items-center gap-2">
         <span className="flex size-11 items-center justify-center rounded-2xl border border-white/40 bg-white/70 shadow-sm backdrop-blur dark:border-white/10 dark:bg-black/40">
           <Icon name={icon} className="size-5 text-fg" />
         </span>
-        {label && <span className="font-mono text-[11px] text-muted">{label}</span>}
+        {label && <span className="font-mono text-[11px] text-dim">{label}</span>}
       </div>
     </div>
   );

@@ -1,0 +1,45 @@
+### Usage
+
+With no `files`, the component plays the demo above. Pass `files` and it draws the files your agent changed: a `path`, a `status` (`added`, `modified`, `deleted` or `renamed`), and the line counts. Mark the file being written with `writing` and it pulses, and its folder keeps pulsing when folded.
+
+```tsx
+"use client";
+
+import { isToolUIPart, type UIMessage } from "ai";
+import AIFileTree, {
+  type ChangedFile,
+} from "@/components/ui/ai-file-tree";
+
+interface WriteInput {
+  path: string;
+  additions: number;
+  deletions: number;
+  created?: boolean;
+}
+
+export function ChangedFiles({
+  message,
+  onOpen,
+}: {
+  message: UIMessage;
+  onOpen: (path: string) => void;
+}) {
+  const files: ChangedFile[] = message.parts
+    .filter(isToolUIPart)
+    .filter((part) => part.type === "tool-write_file" && part.input)
+    .map((part) => {
+      const input = part.input as WriteInput;
+      return {
+        path: input.path,
+        status: input.created ? "added" : "modified",
+        additions: input.additions,
+        deletions: input.deletions,
+        writing: part.state !== "output-available",
+      };
+    });
+
+  return <AIFileTree files={files} onSelect={onOpen} />;
+}
+```
+
+Folders come first, then files, both by name. Fold a folder and its row shows the sum of its files. The root carries `data-state="writing"` or `"done"`, and each file row its status.

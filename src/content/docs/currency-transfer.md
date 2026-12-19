@@ -1,0 +1,17 @@
+### Usage
+
+With no props the card runs a demo: the payment is taken, converted, sent and arrives on its own. Pass `status` to drive it from your own transfer state. While `status` is `"processing"` the steps run up to the last one and wait there.
+
+```tsx
+<CurrencyTransfer
+  from={{ amount: 1200, currency: "GBP", symbol: "£", bank: "Monzo", last4: "1180" }}
+  to={{ amount: 1404, currency: "USD", symbol: "$", bank: "Chase", last4: "4589", name: "Sam Carter" }}
+  rate={1.17}
+  txnId="TXN-8F2K19QZ"
+  timestamp="2:30 PM"
+  status={state}
+  onRetry={retry}
+/>
+```
+
+Status changes are announced to screen readers, and with reduced motion the digits, rail and ticks jump to their state.

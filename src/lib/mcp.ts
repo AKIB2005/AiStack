@@ -20,13 +20,13 @@ import { SITE } from "@/lib/utils";
 
 export const PROTOCOL_VERSION = "2025-06-18";
 
-const kindEnum = z.enum(["components", "prompts", "skills", "mcp"]);
+const kindEnum = z.enum(["components", "prompts", "skills", "agents", "rules", "mcp"]);
 
 const TOOLS = [
   {
     name: "search",
     description:
-      "Search AiStack for UI components, copy-ready prompts, Claude skills and MCP servers. Returns slug, kind, category and a one-line summary for each match.",
+      "Search AiStack for UI components, copy-ready prompts, Claude skills, subagents, agent rules (CLAUDE.md/AGENTS.md/Cursor) and MCP servers. Returns slug, kind, category and a one-line summary for each match.",
     inputSchema: {
       type: "object",
       properties: {
@@ -66,13 +66,13 @@ const TOOLS = [
   },
   {
     name: "get_install_command",
-    description: "The exact shell command that installs a component or skill, or adds an MCP server to Claude Code.",
+    description: "The exact shell command that installs a component, skill, subagent or rules file, or adds an MCP server to Claude Code.",
     inputSchema: {
       type: "object",
-      properties: { kind: { type: "string", enum: ["components", "skills", "mcp"] }, slug: { type: "string" } },
+      properties: { kind: { type: "string", enum: ["components", "skills", "agents", "rules", "mcp"] }, slug: { type: "string" } },
       required: ["kind", "slug"],
     },
-    schema: z.object({ kind: z.enum(["components", "skills", "mcp"]), slug: z.string() }),
+    schema: z.object({ kind: z.enum(["components", "skills", "agents", "rules", "mcp"]), slug: z.string() }),
   },
   {
     name: "get_prompt",
@@ -96,13 +96,31 @@ function detail(r: Resource) {
   const base = { ...brief(r), tags: r.tags, upstream: r.url };
   switch (r.kind) {
     case "components":
-      return { ...base, install: withSite(r.install), alternatives: r.altInstalls, styling: r.styling };
+      return r.html != null
+        ? { ...base, html: r.html, css: r.cssCode, styling: "html+css" }
+        : { ...base, install: withSite(r.install), alternatives: r.altInstalls, styling: r.styling };
     case "prompts":
       return { ...base, prompt: r.prompt, variables: r.variables, worksWith: r.worksWith };
     case "skills":
-      return { ...base, install: withSite(r.install), author: r.author, skillMd: r.skillMd ? withSite(r.skillMd) : undefined };
+      return {
+        ...base,
+        install: withSite(r.install),
+        author: r.author,
+        skillMd: r.skillMd ? withSite(r.skillMd) : undefined,
+        files: r.files?.map((f) => ({ path: f.path, url: `${SITE.url}/raw/skills/${r.slug}/${f.path}` })),
+      };
+    case "agents":
+      return { ...base, file: `.claude/agents/${r.slug}.md`, content: r.content, tools: r.tools, model: r.model };
+    case "rules":
+      return { ...base, filename: r.filename, content: r.content };
     case "mcp":
-      return { ...base, claudeCommand: withSite(r.claudeCommand), jsonConfig: JSON.parse(withSite(r.jsonConfig)), tools: r.tools };
+      return {
+        ...base,
+        claudeCommand: r.claudeCommand ? withSite(r.claudeCommand) : undefined,
+        jsonConfig: r.jsonConfig ? JSON.parse(withSite(r.jsonConfig)) : undefined,
+        setup: r.claudeCommand ? undefined : r.url,
+        tools: r.tools,
+      };
   }
 }
 
@@ -178,7 +196,7 @@ export function handleMessage(msg: JsonRpcRequest): object | null {
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: "aistack", version: "0.1.0" },
         instructions:
-          "AiStack is a catalog of UI components, prompts, Claude skills and MCP servers for AI agents. Start with search; call get_resource before installing so you use the exact command. Respect each item's license (see source).",
+          "AiStack is a catalog of UI components, prompts, Claude skills, subagents, agent rules and MCP servers for AI agents. Start with search; call get_resource before installing so you use the exact command. Respect each item's license (see source).",
       });
     case "ping":
       return ok({});

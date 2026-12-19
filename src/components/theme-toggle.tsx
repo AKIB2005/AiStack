@@ -13,7 +13,7 @@ export function ThemeToggle() {
           localStorage.setItem("theme", dark ? "dark" : "light");
         } catch {}
       }}
-      className="flex size-9 items-center justify-center rounded-lg text-muted hover:bg-surface-2 hover:text-fg"
+      className="flex size-9 items-center justify-center rounded-lg text-dim hover:bg-surface-2 hover:text-fg"
     >
       <Sun className="hidden size-[18px] dark:block" />
       <Moon className="size-[18px] dark:hidden" />

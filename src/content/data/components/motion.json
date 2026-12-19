@@ -1,0 +1,369 @@
+[
+  {
+    "slug": "accordion",
+    "title": "Motion Accordion",
+    "summary": "An accordion whose panels open and close with a smooth height animation. Only one item is open at a time and the transition is fully customizable.",
+    "category": "interactive",
+    "tags": [
+      "accordion",
+      "faq",
+      "expand"
+    ]
+  },
+  {
+    "slug": "animated-background",
+    "title": "Animated Background",
+    "summary": "A highlight that glides between items on click or hover. Use it for tabs, segmented controls and hover cards.",
+    "category": "interactive",
+    "tags": [
+      "tabs",
+      "hover",
+      "highlight"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "animated-group",
+    "title": "Animated Group",
+    "summary": "Animates its children in one after another with ready-made presets like fade, slide, scale, blur, zoom, flip and bounce.",
+    "category": "animations",
+    "tags": [
+      "stagger",
+      "entrance",
+      "list"
+    ]
+  },
+  {
+    "slug": "animated-number",
+    "title": "Animated Number",
+    "summary": "A number that springs to its new value with locale formatting. Good for counters, prices and stats.",
+    "category": "text-animations",
+    "tags": [
+      "number",
+      "counter",
+      "spring"
+    ]
+  },
+  {
+    "slug": "border-trail-orbit",
+    "title": "Border Trail Orbit",
+    "summary": "A glowing dot that travels around a container's border. Pair it with a skeleton or card to signal loading or focus.",
+    "category": "animations",
+    "tags": [
+      "border",
+      "glow",
+      "loading"
+    ]
+  },
+  {
+    "slug": "carousel",
+    "title": "Motion Carousel",
+    "summary": "A draggable carousel with controlled index, previous and next buttons and indicator dots.",
+    "category": "interactive",
+    "tags": [
+      "carousel",
+      "slider",
+      "drag"
+    ]
+  },
+  {
+    "slug": "cursor",
+    "title": "Custom Cursor",
+    "summary": "Replaces the pointer with any React element that follows the mouse with a spring, globally or inside one parent.",
+    "category": "animations",
+    "tags": [
+      "cursor",
+      "pointer",
+      "follow"
+    ]
+  },
+  {
+    "slug": "motion-dialog",
+    "title": "Motion Dialog",
+    "summary": "A native <dialog> based modal with animated enter and exit, scroll lock and customizable variants.",
+    "category": "overlays",
+    "tags": [
+      "dialog",
+      "modal",
+      "overlay"
+    ]
+  },
+  {
+    "slug": "disclosure",
+    "title": "Disclosure",
+    "summary": "A single show and hide section with animated content. Wraps any trigger and handles keyboard and aria-expanded.",
+    "category": "interactive",
+    "tags": [
+      "disclosure",
+      "collapse",
+      "expand"
+    ]
+  },
+  {
+    "slug": "dock-magnifying",
+    "title": "Magnifying Dock",
+    "summary": "A macOS style dock whose icons grow as the pointer approaches, with labels that pop up on hover.",
+    "category": "navigation",
+    "tags": [
+      "dock",
+      "menu",
+      "magnify"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "glow-effect",
+    "title": "Glow Effect",
+    "summary": "An animated, blurred color glow to put behind buttons and cards, with rotate, pulse, breathe, color shift and flow modes.",
+    "category": "backgrounds",
+    "tags": [
+      "glow",
+      "gradient",
+      "blur"
+    ]
+  },
+  {
+    "slug": "image-comparison",
+    "title": "Image Comparison",
+    "summary": "A before and after slider for two images, dragged or following the hover.",
+    "category": "interactive",
+    "tags": [
+      "image",
+      "compare",
+      "slider"
+    ]
+  },
+  {
+    "slug": "in-view",
+    "title": "In View",
+    "summary": "Animates its content when it scrolls into the viewport, once or every time.",
+    "category": "animations",
+    "tags": [
+      "scroll",
+      "reveal",
+      "viewport"
+    ]
+  },
+  {
+    "slug": "infinite-slider",
+    "title": "Infinite Slider",
+    "summary": "An endless marquee of logos or cards, horizontal or vertical, that can slow down on hover.",
+    "category": "interactive",
+    "tags": [
+      "marquee",
+      "logos",
+      "loop"
+    ]
+  },
+  {
+    "slug": "magnetic",
+    "title": "Magnetic",
+    "summary": "Makes any element drift toward the pointer when it gets close, for tactile buttons and icons.",
+    "category": "micro-interactions",
+    "tags": [
+      "magnetic",
+      "hover",
+      "pointer"
+    ]
+  },
+  {
+    "slug": "morphing-dialog",
+    "title": "Morphing Dialog",
+    "summary": "A card that morphs into a full dialog with shared-layout animation of its image, title and text.",
+    "category": "overlays",
+    "tags": [
+      "dialog",
+      "morph",
+      "card"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "morphing-popover",
+    "title": "Morphing Popover",
+    "summary": "A trigger that morphs into a popover panel, for inline notes, quick forms and menus.",
+    "category": "overlays",
+    "tags": [
+      "popover",
+      "morph",
+      "form"
+    ]
+  },
+  {
+    "slug": "progressive-blur-edge",
+    "title": "Progressive Blur Edge",
+    "summary": "A layered blur that fades from sharp to blurry toward one edge, for captions over images and scroll edges.",
+    "category": "backgrounds",
+    "tags": [
+      "blur",
+      "overlay",
+      "image"
+    ]
+  },
+  {
+    "slug": "scroll-progress-bar",
+    "title": "Scroll Progress Bar",
+    "summary": "A thin bar that fills as the page or a scroll container is read.",
+    "category": "feedback",
+    "tags": [
+      "scroll",
+      "progress",
+      "reading"
+    ]
+  },
+  {
+    "slug": "sliding-number",
+    "title": "Sliding Number",
+    "summary": "Digits that roll up or down like an odometer when the value changes. Supports decimals and zero padding.",
+    "category": "text-animations",
+    "tags": [
+      "number",
+      "counter",
+      "clock"
+    ]
+  },
+  {
+    "slug": "spinning-text-circle",
+    "title": "Spinning Text Circle",
+    "summary": "Text laid out on a circle that rotates continuously, for badges and stamps.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "circle",
+      "rotate"
+    ]
+  },
+  {
+    "slug": "spotlight",
+    "title": "Spotlight",
+    "summary": "A soft radial light that follows the pointer inside its parent. Great on borders and dark cards.",
+    "category": "animations",
+    "tags": [
+      "spotlight",
+      "hover",
+      "glow"
+    ]
+  },
+  {
+    "slug": "text-effect",
+    "title": "Text Effect",
+    "summary": "Reveals text per word, character or line with presets like blur, fade, scale and slide.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "reveal",
+      "stagger"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "text-loop",
+    "title": "Text Loop",
+    "summary": "Cycles through a list of phrases in place on a timer, with a configurable transition.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "rotate",
+      "loop"
+    ]
+  },
+  {
+    "slug": "text-morph",
+    "title": "Text Morph",
+    "summary": "Morphs one string into another by animating shared letters into place.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "morph",
+      "button"
+    ]
+  },
+  {
+    "slug": "text-roll",
+    "title": "Text Roll",
+    "summary": "Each letter rolls out and a fresh copy rolls in, with staggered timing.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "roll",
+      "hover"
+    ]
+  },
+  {
+    "slug": "text-scramble",
+    "title": "Text Scramble",
+    "summary": "Scrambles text through random characters before settling, on mount or on trigger.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "scramble",
+      "hacker"
+    ]
+  },
+  {
+    "slug": "text-shimmer",
+    "title": "Text Shimmer",
+    "summary": "A light sweep across text, colored with CSS variables. Ideal for loading and thinking labels.",
+    "category": "text-animations",
+    "tags": [
+      "shimmer",
+      "loading",
+      "text"
+    ]
+  },
+  {
+    "slug": "text-shimmer-wave",
+    "title": "Text Shimmer Wave",
+    "summary": "Letters lift, scale and brighten in a wave that travels across the text.",
+    "category": "text-animations",
+    "tags": [
+      "shimmer",
+      "wave",
+      "loading"
+    ]
+  },
+  {
+    "slug": "tilt",
+    "title": "Tilt",
+    "summary": "Tilts its content in 3D toward the pointer with a spring. Combine with Spotlight for a glossy card.",
+    "category": "cards",
+    "tags": [
+      "tilt",
+      "3d",
+      "card"
+    ]
+  },
+  {
+    "slug": "toolbar-dynamic",
+    "title": "Dynamic Toolbar",
+    "summary": "A compact toolbar that expands into a search field with a springy width animation and closes on outside click.",
+    "category": "navigation",
+    "tags": [
+      "toolbar",
+      "search",
+      "expand"
+    ]
+  },
+  {
+    "slug": "toolbar-expandable",
+    "title": "Expandable Toolbar",
+    "summary": "A bottom toolbar whose buttons open animated panels above it, sized to their content.",
+    "category": "navigation",
+    "tags": [
+      "toolbar",
+      "panel",
+      "expand"
+    ]
+  },
+  {
+    "slug": "transition-panel",
+    "title": "Transition Panel",
+    "summary": "Animates between panels when the active index changes, for tabs, steps and wizards.",
+    "category": "interactive",
+    "tags": [
+      "tabs",
+      "panel",
+      "transition"
+    ]
+  }
+]

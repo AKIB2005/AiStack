@@ -1,10 +1,11 @@
-export type Kind = "components" | "prompts" | "skills" | "mcp";
+export type Kind = "components" | "prompts" | "skills" | "agents" | "rules" | "mcp";
 
 export type SourceId =
   | "aistack"
   | "anthropic"
   | "shadcn"
   | "community";
+
 
 export interface Source {
   id: SourceId;
@@ -57,6 +58,12 @@ export interface ComponentResource extends Base {
   altInstalls?: { label: string; command: string }[];
   /** Set for components we ship ourselves: key into the live preview map and registry. */
   localId?: string;
+  /** Pure HTML/CSS elements (no React): rendered in an iframe and copied as markup. */
+  html?: string;
+  cssCode?: string;
+  /** Extra CSS in shadcn registry format (keyframes, theme variables). */
+  cssVars?: Record<string, Record<string, string>>;
+  css?: Record<string, unknown>;
   dependencies?: string[];
   styling: "tailwind" | "css" | "inline";
 }
@@ -75,17 +82,34 @@ export interface SkillResource extends Base {
   install: string;
   /** Full SKILL.md for skills we publish; omitted for upstream ones we only link to. */
   skillMd?: string;
+  /** Other text files in the skill folder. */
+  files?: { path: string; content: string }[];
   author: string;
 }
 
 export interface McpResource extends Base {
   kind: "mcp";
-  transport: "http" | "stdio";
-  /** One-line install for Claude Code. */
-  claudeCommand: string;
+  transport?: "http" | "stdio";
+  /** One-line install for Claude Code; absent when setup lives on the vendor's page. */
+  claudeCommand?: string;
   /** JSON for clients that use an mcpServers config. */
-  jsonConfig: string;
+  jsonConfig?: string;
   tools: string[];
 }
 
-export type Resource = ComponentResource | PromptResource | SkillResource | McpResource;
+export interface AgentResource extends Base {
+  kind: "agents";
+  /** The full agent file: YAML frontmatter + system prompt. */
+  content: string;
+  tools?: string[];
+  model?: string;
+}
+
+export interface RuleResource extends Base {
+  kind: "rules";
+  content: string;
+  /** Where the file goes in a project, e.g. CLAUDE.md or .cursorrules. */
+  filename: string;
+}
+
+export type Resource = ComponentResource | PromptResource | SkillResource | AgentResource | RuleResource | McpResource;

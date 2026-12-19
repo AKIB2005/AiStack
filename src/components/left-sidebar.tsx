@@ -20,8 +20,8 @@ export function LeftSidebar({ className }: { className?: string }) {
       <ul className="space-y-0.5">
         {MAIN.map((l) => (
           <li key={l.href}>
-            <Link href={l.href} className="flex items-center gap-3 rounded-lg px-3 py-2 text-fg hover:bg-accent-soft hover:text-accent">
-              <Icon name={l.icon} className="size-[18px] text-muted" />
+            <Link href={l.href} className="flex items-center gap-3 rounded-lg px-3 py-2 text-fg hover:bg-brand-soft hover:text-brand">
+              <Icon name={l.icon} className="size-[18px] text-dim" />
               <span className="flex-1">{l.label}</span>
               {"count" in l && <span className="text-xs tabular-nums text-subtle">{l.count}</span>}
             </Link>
@@ -35,7 +35,7 @@ export function LeftSidebar({ className }: { className?: string }) {
             <li key={c.id}>
               <Link
                 href={`/components/category/${c.id}`}
-                className="flex items-center gap-3 rounded-lg px-3 py-1.5 text-sm text-muted hover:bg-accent-soft hover:text-accent"
+                className="flex items-center gap-3 rounded-lg px-3 py-1.5 text-sm text-dim hover:bg-brand-soft hover:text-brand"
               >
                 <Icon name={c.icon} className="size-4" />
                 <span className="flex-1">{c.name}</span>

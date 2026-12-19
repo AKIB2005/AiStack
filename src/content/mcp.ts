@@ -1,4 +1,5 @@
 import type { McpResource, SourceId } from "./types";
+import { PACKS } from "./packs.generated";
 
 const http = (name: string, url: string) => ({
   transport: "http" as const,
@@ -16,7 +17,7 @@ type Entry = Omit<McpResource, "kind" | "transport" | "claudeCommand" | "jsonCon
 const m = (x: Entry): McpResource => ({ kind: "mcp", ...x });
 const community: SourceId = "community";
 
-export const MCP_SERVERS: McpResource[] = [
+const CURATED: McpResource[] = [
   m({
     slug: "aistack",
     title: "AiStack MCP",
@@ -154,4 +155,57 @@ export const MCP_SERVERS: McpResource[] = [
     tools: ["get_design_context", "get_variable_defs", "get_screenshot", "get_code_connect_map"],
     ...http("figma", "https://mcp.figma.com/mcp"),
   }),
+];
+
+interface PackMcp {
+  slug: string;
+  title: string;
+  summary: string;
+  category: string;
+  tags: string[];
+  featured?: boolean;
+  url?: string;
+  transport?: "http" | "stdio";
+  httpUrl?: string;
+  command?: string;
+  args?: string[];
+  env?: string[];
+  tools?: string[];
+}
+
+function packSetup(x: PackMcp) {
+  if (x.httpUrl) return http(x.slug, x.httpUrl);
+  if (x.command) {
+    const args = x.args ?? [];
+    const envFlags = (x.env ?? []).map((e) => `-e ${e}=<value>`).join(" ");
+    const env = x.env?.length ? { env: Object.fromEntries(x.env.map((e) => [e, "<value>"])) } : {};
+    return {
+      transport: "stdio" as const,
+      claudeCommand: `claude mcp add ${x.slug}${envFlags ? ` ${envFlags}` : ""} -- ${x.command} ${args.join(" ")}`.trim(),
+      jsonConfig: JSON.stringify({ mcpServers: { [x.slug]: { command: x.command, args, ...env } } }, null, 2),
+    };
+  }
+  return { transport: x.transport };
+}
+
+const CURATED_SLUGS = new Set(CURATED.map((x) => x.slug));
+
+export const MCP_SERVERS: McpResource[] = [
+  ...CURATED,
+  ...(PACKS.mcp as PackMcp[])
+    .filter((x) => !CURATED_SLUGS.has(x.slug))
+    .map((x) => ({
+      kind: "mcp" as const,
+      source: "community" as SourceId,
+      slug: x.slug,
+      title: x.title,
+      summary: x.summary,
+      category: x.category,
+      tags: x.tags ?? [],
+      featured: x.featured,
+      added: "2026-12-19",
+      url: x.url,
+      tools: x.tools ?? [],
+      ...packSetup(x),
+    })),
 ];

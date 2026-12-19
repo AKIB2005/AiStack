@@ -16,11 +16,17 @@ export interface CardData {
   sourceName: string;
   added: string;
   featured: boolean;
-  action: { label: string; value: string };
+  /** What the card's copy button copies: inline text, or a URL fetched on click for long texts. */
+  action: { label: string; value?: string; src?: string };
   live: boolean;
+  isHtml: boolean;
+  /** Markup for HTML/CSS elements, only included when the card shows a cover. */
+  html?: { html: string; css: string };
 }
 
-export function toCard(r: Resource): CardData {
+export function toCard(r: Resource, opts: { cover?: boolean } = {}): CardData {
+  const isHtml = r.kind === "components" && r.html != null;
+  const action = primaryAction(r);
   const cat = getKind(r.kind)?.categories.find((c) => c.id === r.category);
   return {
     kind: r.kind,
@@ -35,7 +41,14 @@ export function toCard(r: Resource): CardData {
     sourceName: SOURCES[r.source].name,
     added: r.added,
     featured: !!r.featured,
-    action: primaryAction(r),
-    live: r.kind === "components" && !!r.localId,
+    action:
+      r.kind === "prompts"
+        ? { label: action.label, src: `/raw/prompts/${r.slug}` }
+        : isHtml
+          ? { label: action.label, src: `/raw/elements/${r.slug}` }
+          : action,
+    live: r.kind === "components" && (!!r.localId || r.html != null),
+    isHtml,
+    html: opts.cover && r.kind === "components" && r.html != null ? { html: r.html, css: r.cssCode ?? "" } : undefined,
   };
 }

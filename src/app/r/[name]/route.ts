@@ -1,26 +1,56 @@
 import { COMPONENTS } from "@/content/components";
 import { REGISTRY_SOURCES } from "@/registry/generated";
+import { SITE } from "@/lib/utils";
 
-/** shadcn registry items for AiStack components: npx shadcn add <site>/r/<name>.json */
+/**
+ * shadcn registry items for every AiStack component:
+ *   npx shadcn add <site>/r/<name>.json
+ * Imports of other AiStack components become registry dependencies on this
+ * registry; imports of shadcn/ui base components become dependencies on the
+ * official shadcn registry, so the CLI installs everything a file needs.
+ */
 export function generateStaticParams() {
   return Object.keys(REGISTRY_SOURCES).map((name) => ({ name: `${name}.json` }));
 }
+
+const OWN = /(["'])@\/registry\/aistack\/(?:[\w-]+\/)*([\w-]+)\1/g;
+const BASE_UI = /(["'])@\/components\/ui\/([\w-]+)\1/g;
+const HOOKS = /(["'])@\/hooks\/([\w-]+)\1/g;
 
 export async function GET(_req: Request, { params }: RouteContext<"/r/[name]">) {
   const name = (await params).name.replace(/\.json$/, "");
   const src = REGISTRY_SOURCES[name];
   const classic = name.endsWith("-classic");
   const meta = COMPONENTS.find((c) => c.localId === (classic ? name.slice(0, -"-classic".length) : name));
-  if (!src || !meta) return Response.json({ error: "Not found" }, { status: 404 });
+  if (!src) return Response.json({ error: "Not found" }, { status: 404 });
+
+  const registryDependencies = new Set<string>();
+  const content = src.code
+    .replace(OWN, (_m, q: string, dep: string) => {
+      if (dep !== name) registryDependencies.add(`${SITE.url}/r/${dep}.json`);
+      return `${q}@/components/ui/${dep}${q}`;
+    })
+    .replace(BASE_UI, (m, _q: string, dep: string) => {
+      registryDependencies.add(dep);
+      return m;
+    })
+    .replace(HOOKS, (m, _q: string, dep: string) => {
+      registryDependencies.add(dep);
+      return m;
+    });
+
   return Response.json(
     {
       $schema: "https://ui.shadcn.com/schema/registry-item.json",
       name,
       type: "registry:ui",
-      title: classic ? `${meta.title} (classic)` : meta.title,
-      description: meta.summary,
+      title: meta ? (classic ? `${meta.title} (classic)` : meta.title) : name,
+      description: meta?.summary ?? "",
       dependencies: src.dependencies,
-      files: [{ path: `registry/aistack/${src.file}`, type: "registry:ui", content: src.code }],
+      registryDependencies: [...registryDependencies],
+      ...(meta?.cssVars ? { cssVars: meta.cssVars } : {}),
+      ...(meta?.css ? { css: meta.css } : {}),
+      files: [{ path: `registry/aistack/${src.file}`, type: "registry:ui", content }],
     },
     { headers: { "Access-Control-Allow-Origin": "*" } },
   );
