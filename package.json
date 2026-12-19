@@ -4,10 +4,8 @@
   "private": true,
   "scripts": {
     "registry": "node scripts/build-registry.mts",
-    "predev": "node scripts/build-registry.mts",
-    "dev": "next dev",
-    "prebuild": "node scripts/build-registry.mts",
-    "build": "next build",
+    "dev": "node scripts/build-registry.mts && next dev",
+    "build": "node scripts/build-registry.mts && next build",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit"
@@ -66,5 +64,8 @@
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   },
-  "packageManager": "pnpm@10.28.0"
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.18"
+  }
 }
