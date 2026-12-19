@@ -1,0 +1,18 @@
+import {
+  Accessibility, Bell, BellRing, Blocks, BookOpen, Bot, Brush, Bug, Code, Database, FileText, FlaskConical, Frame,
+  GitPullRequest, Globe, GraduationCap, Hammer, Home, Image, Layers, LayoutTemplate, LibraryBig, Menu,
+  MessagesSquare, MousePointerClick, Palette, PanelTop, PenLine, PenTool, Plug, Rocket, Search, Server,
+  ShieldCheck, Sparkles, Square, Table, Tags, Terminal, TextCursorInput, Type, Wrench, Zap, type LucideIcon,
+} from "lucide-react";
+
+const ICONS: Record<string, LucideIcon> = {
+  Accessibility, Bell, BellRing, Blocks, BookOpen, Bot, Brush, Bug, Code, Database, FileText, FlaskConical, Frame,
+  GitPullRequest, Globe, GraduationCap, Hammer, Home, Image, Layers, LayoutTemplate, LibraryBig, Menu,
+  MessagesSquare, MousePointerClick, Palette, PanelTop, PenLine, PenTool, Plug, Rocket, Search, Server,
+  ShieldCheck, Sparkles, Square, Table, Tags, Terminal, TextCursorInput, Type, Wrench, Zap,
+};
+
+export function Icon({ name, className }: { name: string; className?: string }) {
+  const C = ICONS[name] ?? Square;
+  return <C className={className} aria-hidden />;
+}

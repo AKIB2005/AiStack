@@ -1,0 +1,110 @@
+"use client";
+
+import { LayoutGrid, List, Search, X } from "lucide-react";
+import { useMemo, useState } from "react";
+import type { CardData } from "@/content/card";
+import type { SourceId } from "@/content/types";
+import { cn } from "@/lib/utils";
+import { ResourceCard } from "./resource-card";
+
+type Sort = "featured" | "newest" | "az";
+
+/** Client-side search, source filter and sort over a list of cards. */
+export function ResourceBrowser({ items, sources }: { items: CardData[]; sources: { id: SourceId; name: string }[] }) {
+  const [q, setQ] = useState("");
+  const [source, setSource] = useState<SourceId | "all">("all");
+  const [sort, setSort] = useState<Sort>("featured");
+  const [view, setView] = useState<"grid" | "list">("grid");
+
+  const shown = useMemo(() => {
+    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    const out = items.filter(
+      (i) =>
+        (source === "all" || i.source === source) &&
+        terms.every((t) => `${i.title} ${i.summary} ${i.tags.join(" ")} ${i.categoryName}`.toLowerCase().includes(t)),
+    );
+    if (sort === "newest") out.sort((a, b) => b.added.localeCompare(a.added));
+    else if (sort === "az") out.sort((a, b) => a.title.localeCompare(b.title));
+    else out.sort((a, b) => Number(b.featured) - Number(a.featured));
+    return out;
+  }, [items, q, source, sort]);
+
+  return (
+    <div>
+      <div className="sticky top-14 z-20 -mx-1 mb-4 flex flex-wrap items-center gap-2 bg-bg/90 px-1 py-2 backdrop-blur">
+        <label className="relative min-w-[200px] flex-1">
+          <span className="sr-only">Filter</span>
+          <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-subtle" />
+          <input
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder={`Filter ${items.length} items…`}
+            className="h-9 w-full rounded-lg border border-border bg-surface pl-9 pr-8 text-sm outline-none placeholder:text-subtle focus:border-accent"
+          />
+          {q && (
+            <button onClick={() => setQ("")} aria-label="Clear filter" className="absolute right-2 top-1/2 -translate-y-1/2 text-subtle hover:text-fg">
+              <X className="size-4" />
+            </button>
+          )}
+        </label>
+        {sources.length > 1 && (
+          <div className="flex flex-wrap gap-1" role="radiogroup" aria-label="Source">
+            {[{ id: "all" as const, name: "All" }, ...sources].map((s) => (
+              <button
+                key={s.id}
+                role="radio"
+                aria-checked={source === s.id}
+                onClick={() => setSource(s.id)}
+                className={cn(
+                  "h-9 rounded-lg px-3 text-sm font-medium transition",
+                  source === s.id ? "bg-fg text-bg" : "text-muted hover:bg-surface hover:text-fg",
+                )}
+              >
+                {s.name}
+              </button>
+            ))}
+          </div>
+        )}
+        <select
+          value={sort}
+          onChange={(e) => setSort(e.target.value as Sort)}
+          aria-label="Sort"
+          className="h-9 rounded-lg border border-border bg-surface px-2 text-sm text-fg outline-none"
+        >
+          <option value="featured">Featured</option>
+          <option value="newest">Newest</option>
+          <option value="az">A–Z</option>
+        </select>
+        <div className="hidden rounded-lg border border-border bg-surface p-0.5 sm:flex">
+          {(["grid", "list"] as const).map((v) => (
+            <button
+              key={v}
+              onClick={() => setView(v)}
+              aria-label={`${v} view`}
+              aria-pressed={view === v}
+              className={cn("rounded-md p-1.5", view === v ? "bg-surface-2 text-fg" : "text-subtle hover:text-fg")}
+            >
+              {v === "grid" ? <LayoutGrid className="size-4" /> : <List className="size-4" />}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <p className="mb-3 text-sm text-muted" role="status">
+        {shown.length} {shown.length === 1 ? "result" : "results"}
+      </p>
+
+      {shown.length === 0 ? (
+        <div className="rounded-xl border border-dashed border-border p-10 text-center text-sm text-muted">
+          Nothing matches “{q}”. Try a shorter word, or clear the source filter.
+        </div>
+      ) : (
+        <div className={cn("grid gap-3", view === "grid" && "md:grid-cols-2 2xl:grid-cols-3")}>
+          {shown.map((item) => (
+            <ResourceCard key={`${item.kind}/${item.slug}`} item={item} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}

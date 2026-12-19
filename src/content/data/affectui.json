@@ -1,0 +1,527 @@
+[
+  {
+    "name": "Avatar",
+    "docsUrl": "https://www.affectui.com/components/avatar",
+    "description": "A person's picture or initials on a soft color of their own",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/avatar-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Badge",
+    "docsUrl": "https://www.affectui.com/components/badge",
+    "description": "A small status label that carries the color",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/badge-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Breadcrumb",
+    "docsUrl": "https://www.affectui.com/components/breadcrumb",
+    "description": "Where a page sits and the way back up",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/breadcrumb-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Button",
+    "docsUrl": "https://www.affectui.com/components/button",
+    "description": "Primary, secondary, ghost and destructive buttons with icons, sizes and a shimmering loading state",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/button-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Card",
+    "docsUrl": "https://www.affectui.com/components/card",
+    "description": "The card every screen is built from",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/card-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Change Summary",
+    "docsUrl": "https://www.affectui.com/components/change-summary",
+    "description": "What moved since last time",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/change-summary-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Checkbox",
+    "docsUrl": "https://www.affectui.com/components/checkbox",
+    "description": "A real checkbox with a label and a second line, a some-of-them state for Select all, an error and a card row",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/checkbox-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Code Block",
+    "docsUrl": "https://www.affectui.com/components/code-block",
+    "description": "Code to read and copy",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/code-block-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Color Picker",
+    "docsUrl": "https://www.affectui.com/components/color-picker",
+    "description": "A swatch button that opens a color card",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/color-picker-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Comment Thread",
+    "docsUrl": "https://www.affectui.com/components/comment-thread",
+    "description": "One comment with replies",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/comment-thread-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Context Menu",
+    "docsUrl": "https://www.affectui.com/components/context-menu",
+    "description": "The menu a right-click opens, right at the pointer",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/context-menu-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Date Picker",
+    "docsUrl": "https://www.affectui.com/components/date-picker",
+    "description": "Pick one day in the Text Field's look",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/date-picker-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Decision Inbox",
+    "docsUrl": "https://www.affectui.com/components/decision-inbox",
+    "description": "Open decisions with two quick answers each",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/decision-inbox-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Dialog",
+    "docsUrl": "https://www.affectui.com/components/dialog",
+    "description": "A modal window on a dimmed backdrop",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/dialog-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Dropdown Menu",
+    "docsUrl": "https://www.affectui.com/components/dropdown-menu",
+    "description": "Actions and choices behind any trigger",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/dropdown-menu-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Email Draft",
+    "docsUrl": "https://www.affectui.com/components/email-draft",
+    "description": "Agent-written email for review",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/email-draft-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Empty State",
+    "docsUrl": "https://www.affectui.com/components/empty-state",
+    "description": "What a list, table or panel shows while it has nothing yet",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/empty-state-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Filter Menu",
+    "docsUrl": "https://www.affectui.com/components/filter-menu",
+    "description": "Grouped filters with removable chips, collapsible checkbox groups, Clear all and full keyboard control",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/filter-menu-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Form Field",
+    "docsUrl": "https://www.affectui.com/components/form-field",
+    "description": "The frame around any control",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/form-field-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Hover Card",
+    "docsUrl": "https://www.affectui.com/components/hover-card",
+    "description": "A preview of what a link or name points to",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/hover-card-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Icon Button",
+    "docsUrl": "https://www.affectui.com/components/icon-button",
+    "description": "A square button that is only an icon",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/icon-button-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Kbd",
+    "docsUrl": "https://www.affectui.com/components/kbd",
+    "description": "A key chip for shortcuts",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/kbd-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Message Actions",
+    "docsUrl": "https://www.affectui.com/components/message-actions",
+    "description": "The quiet bar under an AI message",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/message-actions-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Notification Stack",
+    "docsUrl": "https://www.affectui.com/components/notification-stack",
+    "description": "Notice cards stacked behind each other",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/notification-stack-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Number Input",
+    "docsUrl": "https://www.affectui.com/components/number-input",
+    "description": "A field for one number",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/number-input-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "OTP Input",
+    "docsUrl": "https://www.affectui.com/components/otp-input",
+    "description": "The verification code field done right",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/otp-input-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Pagination",
+    "docsUrl": "https://www.affectui.com/components/pagination",
+    "description": "Pages of a long list",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/pagination-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Popover",
+    "docsUrl": "https://www.affectui.com/components/popover",
+    "description": "A small floating card attached to its trigger",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/popover-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Profile Menu",
+    "docsUrl": "https://www.affectui.com/components/profile-menu",
+    "description": "Account card with the signed-in user, menu actions and profile setup progress",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/profile-menu-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Progress Tracker",
+    "docsUrl": "https://www.affectui.com/components/progress-tracker",
+    "description": "Onboarding checklist with an animated progress bar, ticks that draw themselves and auto play",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/progress-tracker-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Rating",
+    "docsUrl": "https://www.affectui.com/components/rating",
+    "description": "Stars or thumbs up and down for an AI answer",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/rating-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Reaction Bar",
+    "docsUrl": "https://www.affectui.com/components/reaction-bar",
+    "description": "Like, comment, repost and share in one pill",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/reaction-bar-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Resizable",
+    "docsUrl": "https://www.affectui.com/components/resizable",
+    "description": "Panes side by side or stacked with a line between them you can drag",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/resizable-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Scroll Area",
+    "docsUrl": "https://www.affectui.com/components/scroll-area",
+    "description": "A box that scrolls the browser's own way with a slim scrollbar of its own",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/scroll-area-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Segmented Control",
+    "docsUrl": "https://www.affectui.com/components/segmented-control",
+    "description": "Switch between two to six options",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/segmented-control-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Select",
+    "docsUrl": "https://www.affectui.com/components/select",
+    "description": "Pick one option in the Text Field's look",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/select-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Separator",
+    "docsUrl": "https://www.affectui.com/components/separator",
+    "description": "A thin line between groups",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/separator-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Skeleton",
+    "docsUrl": "https://www.affectui.com/components/skeleton",
+    "description": "Gray shapes in the exact size of the content they stand in for",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/skeleton-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Smart Recommendation",
+    "docsUrl": "https://www.affectui.com/components/smart-recommendation",
+    "description": "Suggestion card with a confidence signal, alternatives to switch to and accept with undo",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/smart-recommendation-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Spinner",
+    "docsUrl": "https://www.affectui.com/components/spinner",
+    "description": "A small turning arc for work that runs right now",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/spinner-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Switch",
+    "docsUrl": "https://www.affectui.com/components/switch",
+    "description": "On or off for things that apply right away",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/switch-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Tag Input",
+    "docsUrl": "https://www.affectui.com/components/tag-input",
+    "description": "Several values in one field as chips",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/tag-input-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Text Area",
+    "docsUrl": "https://www.affectui.com/components/text-area",
+    "description": "The multi-line twin of the Text Field",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/text-area-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Text Field",
+    "docsUrl": "https://www.affectui.com/components/text-field",
+    "description": "One input for every form",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/text-field-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Thinking Loader",
+    "docsUrl": "https://www.affectui.com/components/thinking-loader",
+    "description": "A small working pill for AI replies",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/thinking-loader-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Time Picker",
+    "docsUrl": "https://www.affectui.com/components/time-picker",
+    "description": "A time of day you type or pick",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/time-picker-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Tips Panel",
+    "docsUrl": "https://www.affectui.com/components/tips-panel",
+    "description": "Grid of short tips with one action each",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/tips-panel-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Toggle Group",
+    "docsUrl": "https://www.affectui.com/components/toggle-group",
+    "description": "A row of toggle buttons",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/toggle-group-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Tool Call Card",
+    "docsUrl": "https://www.affectui.com/components/tool-call-card",
+    "description": "An agent's tool call in one line",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/tool-call-card-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Tooltip",
+    "docsUrl": "https://www.affectui.com/components/tooltip",
+    "description": "A small dark label for one control",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/tooltip-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Tree View",
+    "docsUrl": "https://www.affectui.com/components/tree-view",
+    "description": "A nested list of folders and files or any hierarchy",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/tree-view-clean.json",
+    "section": "Components"
+  },
+  {
+    "name": "Logo Marquee",
+    "docsUrl": "https://www.affectui.com/blocks/logo-marquee",
+    "description": "The endless “Trusted by” strip",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/logo-marquee-clean.json",
+    "section": "Blocks"
+  },
+  {
+    "name": "Testimonial Wall",
+    "docsUrl": "https://www.affectui.com/blocks/testimonial-wall",
+    "description": "The landing-page wall of quotes",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/testimonial-wall-clean.json",
+    "section": "Blocks"
+  },
+  {
+    "name": "Agent Team",
+    "docsUrl": "https://www.affectui.com/illustrations/agent-team",
+    "description": "A prompt types itself and branches out into three agents, each with a role and overlapping tool logos",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/agent-team.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Cover Flow",
+    "docsUrl": "https://www.affectui.com/illustrations/cover-flow",
+    "description": "Browse covers in 3D",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/cover-flow.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "DACH Region",
+    "docsUrl": "https://www.affectui.com/illustrations/region-dach",
+    "description": "DACH map with fading neighbours and a pastel band along the border, switchable to the US, China, India, Brazil or Japan",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/region-dach.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Empty Calendar",
+    "docsUrl": "https://www.affectui.com/illustrations/empty-calendar",
+    "description": "Stack of calendar cards marked empty, fanning out on hover",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/empty-calendar.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Enrichment Orbit",
+    "docsUrl": "https://www.affectui.com/illustrations/enrichment-orbit",
+    "description": "Grok tile inside two rings with comets and data nodes orbiting around it",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/enrichment-orbit.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Frost Cloud",
+    "docsUrl": "https://www.affectui.com/illustrations/frost-cloud",
+    "description": "A frosted white cloud with eyes cut out of it, on a blue or red-orange sky",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/frost-cloud.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Ghosted Chat",
+    "docsUrl": "https://www.affectui.com/illustrations/ghosted-chat",
+    "description": "Unanswered chat messages marked as read, with a thumbs-down reply on hover",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/ghosted-chat.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Glow Cloud",
+    "docsUrl": "https://www.affectui.com/illustrations/glow-cloud",
+    "description": "A glowing cloud with eyes in red-orange or blue",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/glow-cloud.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Integration Beam",
+    "docsUrl": "https://www.affectui.com/illustrations/integration-beam",
+    "description": "Your product between the tools it connects",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/integration-beam.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Integration Grid",
+    "docsUrl": "https://www.affectui.com/illustrations/integration-grid",
+    "description": "Honeycomb-like wall of integration logos around a bright centre tile with your product mark, fading out toward the edges",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/integration-grid.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Layer Stack",
+    "docsUrl": "https://www.affectui.com/illustrations/layer-stack",
+    "description": "Isometric stack of five layers with a list beside it",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/layer-stack.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Lead Sourcing",
+    "docsUrl": "https://www.affectui.com/illustrations/lead-sourcing",
+    "description": "ChatGPT tile linked to Gmail and Grok, with a shine running along the connection",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/lead-sourcing.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Logo Cluster",
+    "docsUrl": "https://www.affectui.com/illustrations/logo-cluster",
+    "description": "Your mark on a white disc in the middle",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/logo-cluster.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Model Orbit",
+    "docsUrl": "https://www.affectui.com/illustrations/model-orbit",
+    "description": "AI model makers evenly around a slanted track",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/model-orbit.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Model Wheel",
+    "docsUrl": "https://www.affectui.com/illustrations/model-wheel",
+    "description": "AI model names on a turning drum",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/model-wheel.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Side Folder",
+    "docsUrl": "https://www.affectui.com/illustrations/side-folder",
+    "description": "Glassy blue folder on its side, documents sliding out to the right as the pocket swings open on hover",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/side-folder.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Tab Overload",
+    "docsUrl": "https://www.affectui.com/illustrations/tab-overload",
+    "description": "Overlapping browser windows where the highlight follows the hovered tab",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/tab-overload.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Team Invite",
+    "docsUrl": "https://www.affectui.com/illustrations/team-invite",
+    "description": "Connected teammates",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/team-invite.json",
+    "section": "Illustrations"
+  },
+  {
+    "name": "Grid Background",
+    "docsUrl": "https://www.affectui.com/motion/grid-background",
+    "description": "A fine line grid that drifts slowly behind your content and fades out towards the edges",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/grid-background.json",
+    "section": "Motion"
+  },
+  {
+    "name": "Number Ticker",
+    "docsUrl": "https://www.affectui.com/motion/number-ticker",
+    "description": "Odometer-style numbers",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/number-ticker.json",
+    "section": "Motion"
+  },
+  {
+    "name": "Shimmer Loader",
+    "docsUrl": "https://www.affectui.com/motion/shimmer-loader",
+    "description": "Skeleton blocks that share one soft light sweep, plus shimmering text for “Thinking…” states",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/shimmer-loader.json",
+    "section": "Motion"
+  },
+  {
+    "name": "Text Reveal",
+    "docsUrl": "https://www.affectui.com/motion/text-reveal",
+    "description": "Text that arrives word by word or letter by letter",
+    "install": "npx shadcn@latest add https://www.affectui.com/r/text-reveal.json",
+    "section": "Motion"
+  }
+]

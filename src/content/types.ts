@@ -1,0 +1,93 @@
+export type Kind = "components" | "prompts" | "skills" | "mcp";
+
+export type SourceId =
+  | "aistack"
+  | "react-bits"
+  | "affectui"
+  | "anthropic"
+  | "shadcn"
+  | "community";
+
+export interface Source {
+  id: SourceId;
+  name: string;
+  url: string;
+  repo?: string;
+  license: string;
+  /** True when we may show the item's source code on our pages. */
+  redistributable: boolean;
+  note: string;
+}
+
+export interface Category {
+  id: string;
+  name: string;
+  description: string;
+  /** lucide icon name, resolved in components/icon.tsx */
+  icon: string;
+}
+
+export interface KindInfo {
+  id: Kind;
+  name: string;
+  singular: string;
+  description: string;
+  icon: string;
+  categories: Category[];
+}
+
+interface Base {
+  kind: Kind;
+  slug: string;
+  title: string;
+  summary: string;
+  category: string;
+  tags: string[];
+  source: SourceId;
+  /** Where the item lives upstream. */
+  url?: string;
+  /** ISO date the item was added upstream or here. */
+  added: string;
+  featured?: boolean;
+}
+
+export interface ComponentResource extends Base {
+  kind: "components";
+  /** One command that adds the item to a project. */
+  install: string;
+  /** Other ways to install (variants, classic styles, jsrepo...). */
+  altInstalls?: { label: string; command: string }[];
+  /** Set for components we ship ourselves: key into the live preview map and registry. */
+  localId?: string;
+  dependencies?: string[];
+  styling: "tailwind" | "css" | "inline";
+}
+
+export interface PromptResource extends Base {
+  kind: "prompts";
+  prompt: string;
+  /** Placeholders like {{component}} that the user fills in. */
+  variables: string[];
+  worksWith: string[];
+}
+
+export interface SkillResource extends Base {
+  kind: "skills";
+  /** How to add the skill (plugin command or folder copy). */
+  install: string;
+  /** Full SKILL.md for skills we publish; omitted for upstream ones we only link to. */
+  skillMd?: string;
+  author: string;
+}
+
+export interface McpResource extends Base {
+  kind: "mcp";
+  transport: "http" | "stdio";
+  /** One-line install for Claude Code. */
+  claudeCommand: string;
+  /** JSON for clients that use an mcpServers config. */
+  jsonConfig: string;
+  tools: string[];
+}
+
+export type Resource = ComponentResource | PromptResource | SkillResource | McpResource;
