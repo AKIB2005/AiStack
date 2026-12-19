@@ -34,8 +34,12 @@ import { ResourceCard } from "@/components/resource-card";
 import { Tag } from "@/components/badges";
 import { Thumb } from "@/components/thumb";
 
+/**
+ * Only featured items are built ahead of time; every other item page is
+ * rendered on its first visit and then served from the cache.
+ */
 export function generateStaticParams() {
-  return ALL.map((r) => ({ kind: r.kind, slug: r.slug }));
+  return ALL.filter((r) => r.featured).map((r) => ({ kind: r.kind, slug: r.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/[kind]/[slug]">): Promise<Metadata> {

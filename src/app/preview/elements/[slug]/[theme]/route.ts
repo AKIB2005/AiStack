@@ -1,11 +1,14 @@
+import { buildSample, CDN_CACHE } from "@/lib/cdn";
 import { COMPONENTS } from "@/content/components";
 
 /** A standalone page for one HTML/CSS element, loaded by card previews in an iframe. */
 export function generateStaticParams() {
-  return COMPONENTS.filter((c) => c.html != null).flatMap((c) => [
+  return buildSample(
+    COMPONENTS.filter((c) => c.html != null).flatMap((c) => [
     { slug: c.slug, theme: "light" },
     { slug: c.slug, theme: "dark" },
-  ]);
+  ]),
+  );
 }
 
 export async function GET(_req: Request, { params }: RouteContext<"/preview/elements/[slug]/[theme]">) {
@@ -18,5 +21,5 @@ html,body{height:100%;margin:0}
 body{display:flex;align-items:center;justify-content:center;font-family:ui-sans-serif,system-ui,sans-serif;background:${dark ? "#151517" : "#ffffff"};color:${dark ? "#f4f4f5" : "#1c1917"};overflow:hidden}
 ${el.cssCode ?? ""}
 </style></head><body>${el.html}</body></html>`;
-  return new Response(doc, { headers: { "Content-Type": "text/html; charset=utf-8" } });
+  return new Response(doc, { headers: { "Content-Type": "text/html; charset=utf-8", ...CDN_CACHE } });
 }

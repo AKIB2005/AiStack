@@ -24,7 +24,7 @@ pnpm dev        # http://localhost:3000
 
 Other scripts: `pnpm build`, `pnpm lint`, `pnpm typecheck`. Set `NEXT_PUBLIC_SITE_URL` to the public URL in production; install commands and the MCP URL are built from it.
 
-Stack: Next.js 16 (App Router, Cache Components), React 19, TypeScript (strict), Tailwind CSS 4, shadcn/ui, motion, lucide-react, Zod. A full build prerenders about 11,600 pages in under 3 minutes.
+Stack: Next.js 16 (App Router, Cache Components), React 19, TypeScript (strict), Tailwind CSS 4, shadcn/ui, motion, lucide-react, Zod. Only list pages, category pages and featured items are built ahead (about 240 pages, ~1 minute); every other item page, raw file and registry JSON is rendered on its first request and then served from the cache until the next deploy.
 
 ## For agents
 

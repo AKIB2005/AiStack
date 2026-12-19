@@ -1,3 +1,4 @@
+import { buildSample, CDN_CACHE } from "@/lib/cdn";
 import { COMPONENTS } from "@/content/components";
 import { REGISTRY_SOURCES } from "@/registry/generated";
 import { SITE } from "@/lib/utils";
@@ -10,7 +11,9 @@ import { SITE } from "@/lib/utils";
  * official shadcn registry, so the CLI installs everything a file needs.
  */
 export function generateStaticParams() {
-  return Object.keys(REGISTRY_SOURCES).map((name) => ({ name: `${name}.json` }));
+  return buildSample(
+    Object.keys(REGISTRY_SOURCES).map((name) => ({ name: `${name}.json` })),
+  );
 }
 
 const OWN = /(["'])@\/registry\/aistack\/(?:[\w-]+\/)*([\w-]+)\1/g;
@@ -52,6 +55,6 @@ export async function GET(_req: Request, { params }: RouteContext<"/r/[name]">) 
       ...(meta?.css ? { css: meta.css } : {}),
       files: [{ path: `registry/aistack/${src.file}`, type: "registry:ui", content }],
     },
-    { headers: { "Access-Control-Allow-Origin": "*" } },
+    { headers: { "Access-Control-Allow-Origin": "*", ...CDN_CACHE } },
   );
 }
