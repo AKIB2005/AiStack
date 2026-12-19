@@ -8,7 +8,15 @@
       "accordion",
       "faq",
       "expand"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/accordion.tsx",
+      "name": "accordion",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "animated-background",
@@ -20,7 +28,15 @@
       "hover",
       "highlight"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/animated-background.tsx",
+      "name": "animated-background",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "animated-group",
@@ -31,7 +47,15 @@
       "stagger",
       "entrance",
       "list"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/animated-group.tsx",
+      "name": "animated-group",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "animated-number",
@@ -42,7 +66,15 @@
       "number",
       "counter",
       "spring"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/animated-number.tsx",
+      "name": "animated-number",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "border-trail-orbit",
@@ -53,7 +85,15 @@
       "border",
       "glow",
       "loading"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/border-trail.tsx",
+      "name": "border-trail",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "carousel",
@@ -64,7 +104,15 @@
       "carousel",
       "slider",
       "drag"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/carousel.tsx",
+      "name": "carousel",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "cursor",
@@ -75,7 +123,15 @@
       "cursor",
       "pointer",
       "follow"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/cursor.tsx",
+      "name": "cursor",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "motion-dialog",
@@ -86,7 +142,15 @@
       "dialog",
       "modal",
       "overlay"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/dialog.tsx",
+      "name": "dialog",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "disclosure",
@@ -97,7 +161,15 @@
       "disclosure",
       "collapse",
       "expand"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/disclosure.tsx",
+      "name": "disclosure",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dock-magnifying",
@@ -109,7 +181,15 @@
       "menu",
       "magnify"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/dock.tsx",
+      "name": "dock",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "glow-effect",
@@ -120,7 +200,15 @@
       "glow",
       "gradient",
       "blur"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/glow-effect.tsx",
+      "name": "glow-effect",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "image-comparison",
@@ -131,7 +219,15 @@
       "image",
       "compare",
       "slider"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/image-comparison.tsx",
+      "name": "image-comparison",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "in-view",
@@ -142,7 +238,15 @@
       "scroll",
       "reveal",
       "viewport"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/in-view.tsx",
+      "name": "in-view",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "infinite-slider",
@@ -153,7 +257,15 @@
       "marquee",
       "logos",
       "loop"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/infinite-slider.tsx",
+      "name": "infinite-slider",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "magnetic",
@@ -164,7 +276,15 @@
       "magnetic",
       "hover",
       "pointer"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/magnetic.tsx",
+      "name": "magnetic",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "morphing-dialog",
@@ -176,7 +296,15 @@
       "morph",
       "card"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/morphing-dialog.tsx",
+      "name": "morphing-dialog",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "morphing-popover",
@@ -187,7 +315,15 @@
       "popover",
       "morph",
       "form"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/morphing-popover.tsx",
+      "name": "morphing-popover",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "progressive-blur-edge",
@@ -198,7 +334,15 @@
       "blur",
       "overlay",
       "image"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/progressive-blur.tsx",
+      "name": "progressive-blur",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "scroll-progress-bar",
@@ -209,7 +353,15 @@
       "scroll",
       "progress",
       "reading"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/scroll-progress.tsx",
+      "name": "scroll-progress",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "sliding-number",
@@ -220,7 +372,15 @@
       "number",
       "counter",
       "clock"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/sliding-number.tsx",
+      "name": "sliding-number",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "spinning-text-circle",
@@ -231,7 +391,15 @@
       "text",
       "circle",
       "rotate"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/spinning-text.tsx",
+      "name": "spinning-text",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "spotlight",
@@ -242,7 +410,15 @@
       "spotlight",
       "hover",
       "glow"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/spotlight.tsx",
+      "name": "spotlight",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-effect",
@@ -254,7 +430,15 @@
       "reveal",
       "stagger"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/text-effect.tsx",
+      "name": "text-effect",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-loop",
@@ -265,7 +449,15 @@
       "text",
       "rotate",
       "loop"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/text-loop.tsx",
+      "name": "text-loop",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-morph",
@@ -276,7 +468,15 @@
       "text",
       "morph",
       "button"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/text-morph.tsx",
+      "name": "text-morph",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-roll",
@@ -287,7 +487,15 @@
       "text",
       "roll",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/text-roll.tsx",
+      "name": "text-roll",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-scramble",
@@ -298,7 +506,15 @@
       "text",
       "scramble",
       "hacker"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/text-scramble.tsx",
+      "name": "text-scramble",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-shimmer",
@@ -309,7 +525,15 @@
       "shimmer",
       "loading",
       "text"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/text-shimmer.tsx",
+      "name": "text-shimmer",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-shimmer-wave",
@@ -320,7 +544,15 @@
       "shimmer",
       "wave",
       "loading"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/text-shimmer-wave.tsx",
+      "name": "text-shimmer-wave",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "tilt",
@@ -331,7 +563,15 @@
       "tilt",
       "3d",
       "card"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/tilt.tsx",
+      "name": "tilt",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "toolbar-dynamic",
@@ -342,7 +582,15 @@
       "toolbar",
       "search",
       "expand"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/toolbar-dynamic.tsx",
+      "name": "toolbar-dynamic",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "toolbar-expandable",
@@ -353,7 +601,15 @@
       "toolbar",
       "panel",
       "expand"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/toolbar-expandable.tsx",
+      "name": "toolbar-expandable",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "transition-panel",
@@ -364,6 +620,14 @@
       "tabs",
       "panel",
       "transition"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "path": "components/core/transition-panel.tsx",
+      "name": "transition-panel",
+      "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "license": "MIT",
+      "match": "high"
+    }
   }
 ]

@@ -10,7 +10,15 @@
       "glow",
       "card"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/magic-card.tsx",
+      "name": "magic-card",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "android",
@@ -21,7 +29,15 @@
       "mockup",
       "device",
       "phone"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/android.tsx",
+      "name": "android",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "warp-background",
@@ -32,7 +48,15 @@
       "perspective",
       "beams",
       "grid"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/warp-background.tsx",
+      "name": "warp-background",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "line-shadow-text",
@@ -58,6 +82,14 @@
           "background-position": "100% -100%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/line-shadow-text.tsx",
+      "name": "line-shadow-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -98,6 +130,14 @@
           "transform": "rotate(-5deg) scale(0.9)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/aurora-text.tsx",
+      "name": "aurora-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -109,7 +149,15 @@
       "morph",
       "blur",
       "rotate"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/morphing-text.tsx",
+      "name": "morphing-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "page-scroll-progress",
@@ -120,7 +168,15 @@
       "scroll",
       "progress",
       "reading"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/scroll-progress.tsx",
+      "name": "scroll-progress",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "lens",
@@ -131,7 +187,15 @@
       "zoom",
       "magnifier",
       "image"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/lens.tsx",
+      "name": "lens",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "custom-pointer",
@@ -142,7 +206,15 @@
       "cursor",
       "pointer",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/pointer.tsx",
+      "name": "pointer",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "smooth-cursor",
@@ -153,7 +225,15 @@
       "cursor",
       "spring",
       "physics"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/smooth-cursor.tsx",
+      "name": "smooth-cursor",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "progressive-blur-overlay",
@@ -164,7 +244,15 @@
       "blur",
       "scroll",
       "fade"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/progressive-blur.tsx",
+      "name": "progressive-blur",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "neon-gradient-card",
@@ -190,6 +278,14 @@
           "background-position": "bottom center"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/neon-gradient-card.tsx",
+      "name": "neon-gradient-card",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -201,7 +297,15 @@
       "noise",
       "grain",
       "texture"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/noise-texture.tsx",
+      "name": "noise-texture",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "meteors",
@@ -232,6 +336,14 @@
           "opacity": "0"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/meteors.tsx",
+      "name": "meteors",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -243,7 +355,15 @@
       "grid",
       "svg",
       "pattern"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/grid-pattern.tsx",
+      "name": "grid-pattern",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "hexagon-pattern",
@@ -254,7 +374,15 @@
       "hexagon",
       "svg",
       "pattern"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/hexagon-pattern.tsx",
+      "name": "hexagon-pattern",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "striped-pattern",
@@ -265,7 +393,15 @@
       "stripes",
       "svg",
       "pattern"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/striped-pattern.tsx",
+      "name": "striped-pattern",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "interactive-grid-pattern",
@@ -276,7 +412,15 @@
       "grid",
       "hover",
       "svg"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/interactive-grid-pattern.tsx",
+      "name": "interactive-grid-pattern",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dot-pattern",
@@ -287,7 +431,15 @@
       "dots",
       "svg",
       "pattern"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/dot-pattern.tsx",
+      "name": "dot-pattern",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "flickering-grid",
@@ -298,7 +450,15 @@
       "canvas",
       "grid",
       "flicker"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/flickering-grid.tsx",
+      "name": "flickering-grid",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "hero-video-dialog",
@@ -309,7 +469,15 @@
       "video",
       "dialog",
       "hero"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/hero-video-dialog.tsx",
+      "name": "hero-video-dialog",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "code-comparison",
@@ -320,7 +488,15 @@
       "code",
       "diff",
       "shiki"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/code-comparison.tsx",
+      "name": "code-comparison",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "infinite-marquee",
@@ -356,6 +532,14 @@
           "transform": "translateY(calc(-100% - var(--gap)))"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/marquee.tsx",
+      "name": "marquee",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -367,7 +551,15 @@
       "globe",
       "webgl",
       "map"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/globe.tsx",
+      "name": "globe",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "glyph-matrix",
@@ -378,7 +570,15 @@
       "glyphs",
       "matrix",
       "canvas"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/glyph-matrix.tsx",
+      "name": "glyph-matrix",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "glare-hover",
@@ -389,7 +589,15 @@
       "glare",
       "hover",
       "shine"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/glare-hover.tsx",
+      "name": "glare-hover",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "shimmer-button",
@@ -427,6 +635,14 @@
           "transform": "translateZ(0) rotate(360deg)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/shimmer-button.tsx",
+      "name": "shimmer-button",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -438,7 +654,15 @@
       "bento",
       "features",
       "layout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/bento-grid.tsx",
+      "name": "bento-grid",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "particles",
@@ -449,7 +673,15 @@
       "particles",
       "canvas",
       "mouse"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/particles.tsx",
+      "name": "particles",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "number-ticker-spring",
@@ -460,7 +692,15 @@
       "number",
       "counter",
       "spring"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/number-ticker.tsx",
+      "name": "number-ticker",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "ripple",
@@ -486,6 +726,14 @@
           "transform": "translate(-50%, -50%) scale(0.9)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/ripple.tsx",
+      "name": "ripple",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -497,7 +745,15 @@
       "retro",
       "grid",
       "synthwave"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/retro-grid.tsx",
+      "name": "retro-grid",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "animated-list",
@@ -508,7 +764,15 @@
       "list",
       "notifications",
       "stagger"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/animated-list.tsx",
+      "name": "animated-list",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "animated-shiny-text",
@@ -534,6 +798,14 @@
           "background-position": "calc(100% + var(--shiny-width)) 0"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/animated-shiny-text.tsx",
+      "name": "animated-shiny-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -545,7 +817,15 @@
       "grid",
       "svg",
       "animated"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/animated-grid-pattern.tsx",
+      "name": "animated-grid-pattern",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "border-beam",
@@ -557,7 +837,15 @@
       "beam",
       "light"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/border-beam.tsx",
+      "name": "border-beam",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "animated-beam",
@@ -568,7 +856,15 @@
       "beam",
       "integrations",
       "svg"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/animated-beam.tsx",
+      "name": "animated-beam",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-reveal-scroll",
@@ -579,7 +875,15 @@
       "scroll",
       "reveal",
       "words"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/text-reveal.tsx",
+      "name": "text-reveal",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "sweep-text-reveal",
@@ -590,7 +894,15 @@
       "sweep",
       "gradient",
       "reveal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/dia-text-reveal.tsx",
+      "name": "dia-text-reveal",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "hyper-text",
@@ -601,7 +913,15 @@
       "scramble",
       "letters",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/hyper-text.tsx",
+      "name": "hyper-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "gradient-flow-text",
@@ -624,6 +944,14 @@
           "background-position": "var(--bg-size, 300%) 0"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/animated-gradient-text.tsx",
+      "name": "animated-gradient-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -650,6 +978,14 @@
           "transform": "rotate(calc(var(--angle) * 1deg + 360deg)) translateY(calc(var(--radius) * 1px)) rotate(calc((var(--angle) * -1deg) - 360deg))"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/orbiting-circles.tsx",
+      "name": "orbiting-circles",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -662,7 +998,15 @@
       "magnify",
       "icons"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/dock.tsx",
+      "name": "dock",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "word-rotate",
@@ -673,7 +1017,15 @@
       "rotate",
       "words",
       "slide"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/word-rotate.tsx",
+      "name": "word-rotate",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "avatar-circles",
@@ -684,7 +1036,15 @@
       "avatars",
       "group",
       "social"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/avatar-circles.tsx",
+      "name": "avatar-circles",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "typing-animation",
@@ -710,6 +1070,14 @@
           "opacity": "0"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/typing-animation.tsx",
+      "name": "typing-animation",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -721,7 +1089,15 @@
       "sparkles",
       "stars",
       "heading"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/sparkles-text.tsx",
+      "name": "sparkles-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "circular-spinning-text",
@@ -732,7 +1108,15 @@
       "circle",
       "rotate",
       "badge"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/spinning-text.tsx",
+      "name": "spinning-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "comic-text",
@@ -743,7 +1127,15 @@
       "comic",
       "pop",
       "halftone"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/comic-text.tsx",
+      "name": "comic-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "icon-cloud",
@@ -754,7 +1146,15 @@
       "3d",
       "icons",
       "sphere"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/icon-cloud.tsx",
+      "name": "icon-cloud",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-entrance-animate",
@@ -765,7 +1165,15 @@
       "fade",
       "blur",
       "stagger"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/text-animate.tsx",
+      "name": "text-animate",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "scroll-velocity-text",
@@ -776,7 +1184,15 @@
       "scroll",
       "marquee",
       "velocity"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/scroll-based-velocity.tsx",
+      "name": "scroll-based-velocity",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "shiny-button",
@@ -787,7 +1203,15 @@
       "shine",
       "button",
       "gloss"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/shiny-button.tsx",
+      "name": "shiny-button",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "shine-border",
@@ -816,6 +1240,14 @@
           "background-position": "0% 0%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/shine-border.tsx",
+      "name": "shine-border",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -827,7 +1259,15 @@
       "progress",
       "gauge",
       "circle"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/animated-circular-progress-bar.tsx",
+      "name": "animated-circular-progress-bar",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "confetti",
@@ -838,7 +1278,15 @@
       "confetti",
       "celebrate",
       "canvas"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/confetti.tsx",
+      "name": "confetti",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "cool-mode",
@@ -849,7 +1297,15 @@
       "particles",
       "click",
       "fun"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/cool-mode.tsx",
+      "name": "cool-mode",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "pulsating-button",
@@ -884,6 +1340,14 @@
           "box-shadow": "0 0 0 var(--distance) oklch(from var(--pulse-color, var(--bg)) l c h / 0)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/pulsating-button.tsx",
+      "name": "pulsating-button",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -911,6 +1375,14 @@
           "opacity": "0"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/ripple-button.tsx",
+      "name": "ripple-button",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -922,7 +1394,15 @@
       "tree",
       "files",
       "folders"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/file-tree.tsx",
+      "name": "file-tree",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "blur-fade",
@@ -933,7 +1413,15 @@
       "fade",
       "blur",
       "in-view"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/blur-fade.tsx",
+      "name": "blur-fade",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "browser-mockup",
@@ -944,7 +1432,15 @@
       "mockup",
       "browser",
       "screenshot"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/safari.tsx",
+      "name": "safari",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "iphone",
@@ -955,7 +1451,15 @@
       "mockup",
       "device",
       "phone"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/iphone.tsx",
+      "name": "iphone",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "rainbow-button",
@@ -995,6 +1499,14 @@
           "background-position": "200%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/rainbow-button.tsx",
+      "name": "rainbow-button",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1006,7 +1518,15 @@
       "hover",
       "arrow",
       "cta"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/interactive-hover-button.tsx",
+      "name": "interactive-hover-button",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "terminal",
@@ -1018,7 +1538,15 @@
       "typing",
       "cli"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/terminal.tsx",
+      "name": "terminal",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "video-text",
@@ -1029,7 +1557,15 @@
       "video",
       "mask",
       "heading"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/video-text.tsx",
+      "name": "video-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "pixel-image",
@@ -1040,7 +1576,15 @@
       "pixel",
       "image",
       "reveal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/pixel-image.tsx",
+      "name": "pixel-image",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "highlighter",
@@ -1051,7 +1595,15 @@
       "highlight",
       "marker",
       "annotate"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/highlighter.tsx",
+      "name": "highlighter",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "animated-theme-toggler",
@@ -1074,6 +1626,14 @@
       "html[data-aistack-theme-vt=\"active\"]::view-transition-new(root)": {
         "clip-path": "var(--aistack-theme-vt-clip-from)"
       }
+    },
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/animated-theme-toggler.tsx",
+      "name": "animated-theme-toggler",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1085,7 +1645,15 @@
       "rays",
       "light",
       "glow"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/light-rays.tsx",
+      "name": "light-rays",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "backlight",
@@ -1096,7 +1664,15 @@
       "glow",
       "blur",
       "media"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/backlight.tsx",
+      "name": "backlight",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "kinetic-text",
@@ -1107,7 +1683,15 @@
       "variable-font",
       "weight",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/kinetic-text.tsx",
+      "name": "kinetic-text",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-3d-flip",
@@ -1118,7 +1702,15 @@
       "3d",
       "flip",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/text-3d-flip.tsx",
+      "name": "text-3d-flip",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "floating-3d-particles",
@@ -1129,7 +1721,15 @@
       "particles",
       "3d",
       "canvas"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/floating-3d-particles.tsx",
+      "name": "floating-3d-particles",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dither",
@@ -1140,6 +1740,14 @@
       "webgl",
       "dither",
       "shader"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/magicuidesign/magicui",
+      "path": "apps/www/registry/magicui/dither.tsx",
+      "name": "dither",
+      "commit": "6d7d530e4f9db5418b737d4b02a6ef6c868123b6",
+      "license": "MIT",
+      "match": "high"
+    }
   }
 ]

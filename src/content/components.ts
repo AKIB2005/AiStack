@@ -1,4 +1,4 @@
-import type { ComponentResource } from "./types";
+import type { ComponentResource, Origin } from "./types";
 import uiKit from "./data/ui-kit.json";
 import { PACKS } from "./packs.generated";
 
@@ -52,7 +52,7 @@ const KIT_CATEGORY: Record<string, string> = {
 const KIT_SECTION: Record<string, string> = { Blocks: "blocks", Illustrations: "illustrations", Motion: "animations" };
 const KIT_FEATURED = new Set(["Tool Call Card", "Decision Inbox", "Thinking Loader", "Agent Team", "Shimmer Loader", "Email Draft"]);
 
-interface KitItem { name: string; slug: string; description: string; section: string; classic: boolean }
+interface KitItem { name: string; slug: string; description: string; section: string; classic: boolean; origin?: Origin }
 
 const UI_KIT: ComponentResource[] = (uiKit as KitItem[]).map((c) => ({
   kind: "components",
@@ -65,6 +65,7 @@ const UI_KIT: ComponentResource[] = (uiKit as KitItem[]).map((c) => ({
   tags: c.section === "Components" ? ["zero-deps", "dark-mode"] : [c.section.toLowerCase(), "zero-deps"],
   added: "2026-12-19",
   featured: KIT_FEATURED.has(c.name),
+  origin: c.origin,
   styling: "inline",
   install: `npx shadcn@latest add {{SITE}}/r/${c.slug}.json`,
   altInstalls: c.classic ? [{ label: "Classic style", command: `npx shadcn@latest add {{SITE}}/r/${c.slug}-classic.json` }] : undefined,
@@ -86,6 +87,7 @@ interface PackComponent {
   cssCode?: string;
   cssVars?: Record<string, Record<string, string>>;
   css?: Record<string, unknown>;
+  origin?: Origin;
 }
 
 const PACK_COMPONENTS: ComponentResource[] = (PACKS.components as PackComponent[]).map((c) => ({
@@ -97,6 +99,7 @@ const PACK_COMPONENTS: ComponentResource[] = (PACKS.components as PackComponent[
   category: c.category,
   tags: c.tags ?? [],
   featured: c.featured,
+  origin: c.origin,
   added: "2026-12-19",
   ...(c.html != null
     ? { styling: "css" as const, html: c.html, cssCode: c.cssCode ?? "", install: "" }

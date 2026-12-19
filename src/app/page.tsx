@@ -9,8 +9,8 @@ import { Icon } from "@/lib/icons";
 import { HomeTabs } from "@/components/home-tabs";
 
 export default function Home() {
-  const feat = featured(12).map((r) => toCard(r, { cover: true }));
-  const fresh = latest(12).map((r) => toCard(r, { cover: true }));
+  const feat = featured(12).map((r) => toCard(r));
+  const fresh = latest(12).map((r) => toCard(r));
   return (
     <PageShell right={<RightSidebar />}>
       <section className="relative mb-4 overflow-hidden rounded-xl border border-line bg-surface p-6 sm:p-8">
@@ -68,9 +68,9 @@ export default function Home() {
 
 function Feed({ items }: { items: ReturnType<typeof toCard>[] }) {
   return (
-    <div className="space-y-3">
-      {items.map((item, i) => (
-        <ResourceCard key={`${item.kind}/${item.slug}`} item={item} cover={i === 0 || item.live} />
+    <div className="grid gap-3 md:grid-cols-2">
+      {items.map((item) => (
+        <ResourceCard key={`${item.kind}/${item.slug}`} item={item} />
       ))}
     </div>
   );

@@ -115,7 +115,7 @@ export function ResourceBrowser({ items, sources }: { items: CardData[]; sources
           Nothing matches “{q}”. Try a shorter word, or clear the source filter.
         </div>
       ) : (
-        <div className={cn("grid gap-3", view === "grid" && "md:grid-cols-2 2xl:grid-cols-3")}>
+        <div className={cn("grid gap-3", view === "grid" && "sm:grid-cols-2 xl:grid-cols-3")}>
           {shown.slice(0, limit).map((item) => (
             <ResourceCard key={`${item.kind}/${item.slug}`} item={item} />
           ))}

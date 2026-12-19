@@ -1,0 +1,101 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import type { CardPreview as Preview } from "@/content/card";
+import { LivePreview } from "./live-preview";
+
+/**
+ * The preview strip at the top of every card, so people can see what an item
+ * is before opening it. Live demos and iframes mount only while the card is
+ * near the viewport and unmount when it scrolls far away, so long lists stay fast.
+ */
+export function CardPreview({ slug, preview }: { slug: string; preview: Preview }) {
+  if (preview.type === "text") return <TextPreview {...preview} />;
+  return <VisualPreview slug={slug} kind={preview.type} />;
+}
+
+function useNearViewport<T extends HTMLElement>() {
+  const ref = useRef<T>(null);
+  const [near, setNear] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([entry]) => setNear(entry.isIntersecting), { rootMargin: "300px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  return [ref, near] as const;
+}
+
+function useDarkMode() {
+  const [dark, setDark] = useState(false);
+  useEffect(() => {
+    const root = document.documentElement;
+    const update = () => setDark(root.classList.contains("dark"));
+    update();
+    const obs = new MutationObserver(update);
+    obs.observe(root, { attributes: true, attributeFilter: ["class"] });
+    return () => obs.disconnect();
+  }, []);
+  return dark;
+}
+
+/** Demos are designed for roughly 640×400; the card shows them scaled down. */
+const STAGE_W = 640;
+const STAGE_H = 400;
+
+function VisualPreview({ slug, kind }: { slug: string; kind: "live" | "html" }) {
+  const [ref, near] = useNearViewport<HTMLDivElement>();
+  const [scale, setScale] = useState(0.6);
+  const dark = useDarkMode();
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const ro = new ResizeObserver(([entry]) => setScale(Math.min(1, entry.contentRect.width / STAGE_W)));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [ref]);
+
+  return (
+    <div
+      ref={ref}
+      className="relative z-10 aspect-[16/10] overflow-hidden border-b border-line bg-background [transform:translateZ(0)]"
+      style={{ backgroundImage: "radial-gradient(var(--line) 1px, transparent 1px)", backgroundSize: "16px 16px" }}
+    >
+      {near &&
+        (kind === "html" ? (
+          <iframe
+            title="Preview"
+            src={`/preview/elements/${slug}/${dark ? "dark" : "light"}`}
+            sandbox=""
+            loading="lazy"
+            tabIndex={-1}
+            className="absolute inset-0 h-full w-full border-0"
+          />
+        ) : (
+          <div
+            className="absolute left-1/2 top-1/2 flex items-center justify-center p-6"
+            style={{ width: STAGE_W, height: STAGE_H, transform: `translate(-50%, -50%) scale(${scale})` }}
+          >
+            <LivePreview id={slug} />
+          </div>
+        ))}
+    </div>
+  );
+}
+
+function TextPreview({ label, body, mono }: { label: string; body: string; mono: boolean }) {
+  return (
+    <div className="relative aspect-[16/10] overflow-hidden border-b border-line bg-surface-2 p-4">
+      <div className="mb-2 flex items-center gap-1.5">
+        <span className="size-2 rounded-full bg-red-400/70" />
+        <span className="size-2 rounded-full bg-amber-400/70" />
+        <span className="size-2 rounded-full bg-emerald-400/70" />
+        <span className="ml-2 font-mono text-[11px] text-subtle">{label}</span>
+      </div>
+      <p className={mono ? "whitespace-pre-wrap break-words font-mono text-[12px] leading-relaxed text-dim" : "text-[13px] leading-relaxed text-dim"}>{body}</p>
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-surface-2 to-transparent" />
+    </div>
+  );
+}

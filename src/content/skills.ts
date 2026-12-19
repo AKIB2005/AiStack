@@ -1,4 +1,4 @@
-import type { SkillResource } from "./types";
+import type { Origin, SkillResource } from "./types";
 import { PACKS } from "./packs.generated";
 
 /* ------------------------------------------------------------------ */
@@ -206,6 +206,7 @@ interface PackSkill {
   featured?: boolean;
   skillMd: string;
   files?: { path: string; content: string }[];
+  origin?: Origin;
 }
 
 /** Shell commands that download a skill folder from this site into .claude/skills. */
@@ -231,6 +232,7 @@ const PACK_SKILLS: SkillResource[] = (PACKS.skills as PackSkill[]).map((x) => ({
   featured: x.featured,
   skillMd: x.skillMd,
   files: x.files,
+  origin: x.origin,
   install: skillInstall(x.slug, x.files),
 }));
 

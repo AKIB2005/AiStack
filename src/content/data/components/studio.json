@@ -9,7 +9,15 @@
       "suggestions",
       "cards",
       "stack"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/agent-suggest-card-stack.tsx",
+      "name": "agent-suggest-card-stack",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "ai-instructions",
@@ -21,7 +29,15 @@
       "popover",
       "settings",
       "ai"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/ai-instructions.tsx",
+      "name": "ai-instructions",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "analytics-chart",
@@ -33,7 +49,15 @@
       "analytics",
       "tooltip",
       "gradient"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/analytics-chart.tsx",
+      "name": "analytics-chart",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "phone-mockup",
@@ -45,7 +69,15 @@
       "phone",
       "device",
       "frame"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/apple-iphone-17-pro.tsx",
+      "name": "apple-iphone-17-pro",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "keyboard-mockup",
@@ -56,7 +88,15 @@
       "mockup",
       "keyboard",
       "device"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/apple-keyboard.tsx",
+      "name": "apple-keyboard",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "display-mockup",
@@ -68,7 +108,15 @@
       "monitor",
       "device",
       "dock"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/apple-pro-display-xdr.tsx",
+      "name": "apple-pro-display-xdr",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "watch-mockup",
@@ -79,7 +127,15 @@
       "mockup",
       "watch",
       "device"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/apple-watch-ultra.tsx",
+      "name": "apple-watch-ultra",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bg-animate-button",
@@ -90,7 +146,15 @@
       "button",
       "gradient",
       "animated"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/bg-animate-button.tsx",
+      "name": "bg-animate-button",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bg-animated-fractal-dot-grid",
@@ -102,7 +166,15 @@
       "dots",
       "grid",
       "waves"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/bg-animated-fractal-dot-grid.tsx",
+      "name": "bg-animated-fractal-dot-grid",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bg-animated-gradient",
@@ -113,7 +185,15 @@
       "gradient",
       "hero",
       "blobs"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/bg-animated-gradient.tsx",
+      "name": "bg-animated-gradient",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bg-media",
@@ -125,7 +205,15 @@
       "image",
       "hero",
       "overlay"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/bg-media.tsx",
+      "name": "bg-media",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "canvas-fractal-grid",
@@ -137,7 +225,15 @@
       "interactive",
       "dots",
       "mouse"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/canvas-fractal-grid.tsx",
+      "name": "canvas-fractal-grid",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "choice-poll",
@@ -149,7 +245,15 @@
       "vote",
       "radio",
       "results"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/choice-poll.tsx",
+      "name": "choice-poll",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "circuit-board",
@@ -161,7 +265,15 @@
       "circuit",
       "glow",
       "hero"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/circuit-board.tsx",
+      "name": "circuit-board",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "code-block-window",
@@ -173,7 +285,15 @@
       "tabs",
       "copy",
       "window"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/code-block.tsx",
+      "name": "code-block",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "collab-avatar",
@@ -184,7 +304,15 @@
       "avatar",
       "collaboration",
       "presence"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/collab-avatar.tsx",
+      "name": "collab-avatar",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "collab-toolbar",
@@ -195,7 +323,15 @@
       "toolbar",
       "avatars",
       "collaboration"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/collab-toolbar.tsx",
+      "name": "collab-toolbar",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "color-picker-swatch",
@@ -207,7 +343,15 @@
       "picker",
       "hsl",
       "swatch"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/color-picker.tsx",
+      "name": "color-picker",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "copy-button",
@@ -218,7 +362,15 @@
       "copy",
       "clipboard",
       "button"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/copy-button.tsx",
+      "name": "copy-button",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "cosmic-button",
@@ -254,6 +406,14 @@
           "transform": "rotate(-360deg)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/cosmic-button.tsx",
+      "name": "cosmic-button",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -266,7 +426,15 @@
       "image",
       "hover",
       "cutout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/cutout-card.tsx",
+      "name": "cutout-card",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "direction-aware-tabs",
@@ -277,7 +445,15 @@
       "tabs",
       "motion",
       "indicator"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/direction-aware-tabs.tsx",
+      "name": "direction-aware-tabs",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "distorted-glass",
@@ -289,7 +465,15 @@
       "filter",
       "blur",
       "svg"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/distorted-glass.tsx",
+      "name": "distorted-glass",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dither-image-canvas",
@@ -301,7 +485,15 @@
       "dither",
       "retro",
       "overlay"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/dither-image.tsx",
+      "name": "dither-image",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dock-magnify",
@@ -313,7 +505,15 @@
       "magnify",
       "hover",
       "menu"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/dock.tsx",
+      "name": "dock",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dynamic-island",
@@ -326,7 +526,15 @@
       "status",
       "pill"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/dynamic-island.tsx",
+      "name": "dynamic-island",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "edge-blur",
@@ -338,7 +546,15 @@
       "mask",
       "scroll",
       "edge"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/edge-blur.tsx",
+      "name": "edge-blur",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "expandable-screen",
@@ -350,7 +566,15 @@
       "morph",
       "layout",
       "modal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/expandable-screen.tsx",
+      "name": "expandable-screen",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "expandable",
@@ -362,7 +586,15 @@
       "expand",
       "accordion",
       "motion"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/expandable.tsx",
+      "name": "expandable",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "family-button",
@@ -373,7 +605,15 @@
       "button",
       "expand",
       "menu"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/family-button.tsx",
+      "name": "family-button",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "family-drawer",
@@ -386,7 +626,15 @@
       "sheet",
       "mobile"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/family-drawer.tsx",
+      "name": "family-drawer",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "feature-carousel",
@@ -398,7 +646,15 @@
       "features",
       "steps",
       "landing"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/feature-carousel.tsx",
+      "name": "feature-carousel",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "feature-poll",
@@ -409,7 +665,15 @@
       "poll",
       "features",
       "vote"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/feature-poll.tsx",
+      "name": "feature-poll",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "feature-sticky-section",
@@ -421,7 +685,15 @@
       "scroll",
       "features",
       "section"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/feature-sticky-section.tsx",
+      "name": "feature-sticky-section",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "feature-voting",
@@ -432,7 +704,15 @@
       "voting",
       "list",
       "feedback"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/feature-voting.tsx",
+      "name": "feature-voting",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "file-icons",
@@ -443,7 +723,15 @@
       "icons",
       "files",
       "languages"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/file-icons.tsx",
+      "name": "file-icons",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "floating-panel",
@@ -454,7 +742,15 @@
       "panel",
       "popover",
       "morph"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/floating-panel.tsx",
+      "name": "floating-panel",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "fluid-ai-workloads",
@@ -466,7 +762,15 @@
       "workloads",
       "animated",
       "svg"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/fluid-ai-workloads.tsx",
+      "name": "fluid-ai-workloads",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "folded-card",
@@ -477,7 +781,15 @@
       "card",
       "fold",
       "clip-path"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/folded-card.tsx",
+      "name": "folded-card",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "gateway-endpoint-illustration",
@@ -488,7 +800,15 @@
       "gateway",
       "api",
       "diagram"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/gateway-endpoint-illustration.tsx",
+      "name": "gateway-endpoint-illustration",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "gateway-route-illustration",
@@ -499,7 +819,15 @@
       "gateway",
       "routing",
       "diagram"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/gateway-route-illustration.tsx",
+      "name": "gateway-route-illustration",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "gateway-svg-illustration",
@@ -510,7 +838,15 @@
       "gateway",
       "latency",
       "svg"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/gateway-svg-illustration.tsx",
+      "name": "gateway-svg-illustration",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "globe-interactive",
@@ -523,7 +859,15 @@
       "map",
       "markers"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/globe.tsx",
+      "name": "globe",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "glow-button",
@@ -534,7 +878,15 @@
       "button",
       "glow",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/glow-button.tsx",
+      "name": "glow-button",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "gradient-button-group",
@@ -560,6 +912,14 @@
           "transform": "rotate(360deg)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/gradient-button-group.tsx",
+      "name": "gradient-button-group",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -571,7 +931,15 @@
       "heading",
       "gradient",
       "typography"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/gradient-heading.tsx",
+      "name": "gradient-heading",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "grid-beam",
@@ -582,7 +950,15 @@
       "grid",
       "beam",
       "canvas"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/grid-beam.tsx",
+      "name": "grid-beam",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "halo-badge",
@@ -593,7 +969,15 @@
       "badge",
       "status",
       "gradient"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/halo-badge.tsx",
+      "name": "halo-badge",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "halo-button",
@@ -605,7 +989,15 @@
       "gradient",
       "loading"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/halo-button.tsx",
+      "name": "halo-button",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "halo-card",
@@ -616,7 +1008,15 @@
       "card",
       "gradient",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/halo-card.tsx",
+      "name": "halo-card",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "halo-dropzone",
@@ -627,7 +1027,15 @@
       "upload",
       "dropzone",
       "files"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/halo-dropzone.tsx",
+      "name": "halo-dropzone",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "halo-field",
@@ -638,7 +1046,15 @@
       "field",
       "form",
       "label"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/halo-field.tsx",
+      "name": "halo-field",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "halo-input",
@@ -649,7 +1065,15 @@
       "input",
       "textarea",
       "focus"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/halo-input.tsx",
+      "name": "halo-input",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "halo-notification",
@@ -660,7 +1084,15 @@
       "notification",
       "alert",
       "toast"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/halo-notification.tsx",
+      "name": "halo-notification",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "halo-toast",
@@ -671,7 +1103,15 @@
       "toast",
       "notification",
       "sonner"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/halo-toast.tsx",
+      "name": "halo-toast",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "illustration-card-grid",
@@ -682,7 +1122,15 @@
       "grid",
       "features",
       "illustration"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/illustration-card-grid.tsx",
+      "name": "illustration-card-grid",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "illustration-comment-bubble",
@@ -693,7 +1141,15 @@
       "comments",
       "chat",
       "avatars"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/illustration-comment-bubble.tsx",
+      "name": "illustration-comment-bubble",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "illustration-cursor",
@@ -704,7 +1160,15 @@
       "cursor",
       "multiplayer",
       "collaboration"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/illustration-cursor.tsx",
+      "name": "illustration-cursor",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "illustration-fluid-rendering",
@@ -715,7 +1179,15 @@
       "rendering",
       "compute",
       "svg"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/illustration-fluid-rendering.tsx",
+      "name": "illustration-fluid-rendering",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "illustration-globe-edge",
@@ -726,7 +1198,15 @@
       "globe",
       "edge",
       "deploy"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/illustration-globe-vercel.tsx",
+      "name": "illustration-globe-vercel",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "illustration-graph",
@@ -737,7 +1217,15 @@
       "graph",
       "metrics",
       "chart"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/illustration-graph.tsx",
+      "name": "illustration-graph",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "intro-disclosure",
@@ -749,7 +1237,15 @@
       "dialog",
       "steps",
       "drawer"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/intro-disclosure.tsx",
+      "name": "intro-disclosure",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "kanban-board",
@@ -761,7 +1257,15 @@
       "drag",
       "board",
       "tasks"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/kanban-board.tsx",
+      "name": "kanban-board",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "lightboard",
@@ -773,7 +1277,15 @@
       "matrix",
       "text",
       "pixels"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/lightboard.tsx",
+      "name": "lightboard",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "loading-carousel",
@@ -785,7 +1297,15 @@
       "tips",
       "progress",
       "loading"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/loading-carousel.tsx",
+      "name": "loading-carousel",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "logo-carousel",
@@ -796,7 +1316,15 @@
       "logos",
       "carousel",
       "social-proof"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/logo-carousel.tsx",
+      "name": "logo-carousel",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "marketing-feature-code",
@@ -807,7 +1335,15 @@
       "marketing",
       "code",
       "feature"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/marketing-feature-code.tsx",
+      "name": "marketing-feature-code",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "marketing-hero-analytics",
@@ -818,7 +1354,15 @@
       "hero",
       "analytics",
       "marketing"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/marketing-hero-analytics.tsx",
+      "name": "marketing-hero-analytics",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "merging-bubbles",
@@ -830,7 +1374,15 @@
       "bubbles",
       "svg",
       "filter"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/merging-bubbles.tsx",
+      "name": "merging-bubbles",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "minimal-card",
@@ -841,7 +1393,15 @@
       "card",
       "minimal",
       "image"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/minimal-card.tsx",
+      "name": "minimal-card",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "mock-browser-window",
@@ -852,7 +1412,15 @@
       "browser",
       "mockup",
       "window"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/mock-browser-window.tsx",
+      "name": "mock-browser-window",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "morph-surface",
@@ -863,7 +1431,15 @@
       "morph",
       "feedback",
       "form"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/morph-surface.tsx",
+      "name": "morph-surface",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "neumorph-button",
@@ -874,7 +1450,15 @@
       "neumorphism",
       "button",
       "soft"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/neumorph-button.tsx",
+      "name": "neumorph-button",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "neumorph-eyebrow",
@@ -885,7 +1469,15 @@
       "eyebrow",
       "label",
       "neumorphism"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/neumorph-eyebrow.tsx",
+      "name": "neumorph-eyebrow",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "onboarding",
@@ -896,7 +1488,15 @@
       "onboarding",
       "steps",
       "wizard"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/onboarding.tsx",
+      "name": "onboarding",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "organic-button",
@@ -908,7 +1508,15 @@
       "link",
       "svg",
       "cta"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/organic-button.tsx",
+      "name": "organic-button",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "organic-card-small",
@@ -919,7 +1527,15 @@
       "card",
       "svg",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/organic-card-small.tsx",
+      "name": "organic-card-small",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "organic-card",
@@ -947,6 +1563,14 @@
           "transform": "translateY(0)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/organic-card.tsx",
+      "name": "organic-card",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -958,7 +1582,15 @@
       "poll",
       "popover",
       "dialog"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/poll-widget.tsx",
+      "name": "poll-widget",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "popover-form",
@@ -969,7 +1601,15 @@
       "popover",
       "form",
       "feedback"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/popover-form.tsx",
+      "name": "popover-form",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "popover-morph",
@@ -980,7 +1620,15 @@
       "popover",
       "morph",
       "layout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/popover.tsx",
+      "name": "popover",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "prompt-library",
@@ -993,7 +1641,15 @@
       "templates",
       "command"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/prompt-library.tsx",
+      "name": "prompt-library",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "rolling-number",
@@ -1004,7 +1660,15 @@
       "number",
       "counter",
       "odometer"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/rolling-number.tsx",
+      "name": "rolling-number",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "security-checkpoint",
@@ -1015,7 +1679,15 @@
       "security",
       "firewall",
       "svg"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/security-checkpoint.tsx",
+      "name": "security-checkpoint",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "shadow-card",
@@ -1026,7 +1698,15 @@
       "card",
       "shadow",
       "marketing"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/shadow-card.tsx",
+      "name": "shadow-card",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "shift-card",
@@ -1037,7 +1717,15 @@
       "card",
       "hover",
       "reveal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/shift-card.tsx",
+      "name": "shift-card",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "side-panel",
@@ -1048,7 +1736,15 @@
       "panel",
       "sidebar",
       "resize"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/side-panel.tsx",
+      "name": "side-panel",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "sortable-list",
@@ -1059,7 +1755,15 @@
       "sortable",
       "drag",
       "list"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/sortable-list.tsx",
+      "name": "sortable-list",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "speech-bubble",
@@ -1070,7 +1774,15 @@
       "bubble",
       "chat",
       "comic"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/speech-bubble.tsx",
+      "name": "speech-bubble",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "squiggle-arrow",
@@ -1081,7 +1793,15 @@
       "arrow",
       "doodle",
       "svg"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/squiggle-arrow.tsx",
+      "name": "squiggle-arrow",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "stripe-bg-guides",
@@ -1092,7 +1812,15 @@
       "guides",
       "lines",
       "hero"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/stripe-bg-guides.tsx",
+      "name": "stripe-bg-guides",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "svg-bands",
@@ -1103,7 +1831,15 @@
       "svg",
       "divider",
       "section"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/svg-bands.tsx",
+      "name": "svg-bands",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "svg-shapes-animated",
@@ -1114,7 +1850,15 @@
       "svg",
       "scroll",
       "stroke"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/svg-shapes-animated.tsx",
+      "name": "svg-shapes-animated",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "svg-shapes",
@@ -1125,7 +1869,15 @@
       "svg",
       "shapes",
       "hero"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/svg-shapes.tsx",
+      "name": "svg-shapes",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "tabs-illustration",
@@ -1136,7 +1888,15 @@
       "tabs",
       "illustration",
       "features"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/tabs-illustration-vercel.tsx",
+      "name": "tabs-illustration-vercel",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "terminal-animation",
@@ -1162,6 +1922,14 @@
           "opacity": "0"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/terminal-animation.tsx",
+      "name": "terminal-animation",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1173,7 +1941,15 @@
       "text",
       "stagger",
       "letters"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/text-animate.tsx",
+      "name": "text-animate",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-gif",
@@ -1184,7 +1960,15 @@
       "text",
       "image",
       "fill"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/text-gif.tsx",
+      "name": "text-gif",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "texture-button",
@@ -1195,7 +1979,15 @@
       "button",
       "texture",
       "layered"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/texture-button.tsx",
+      "name": "texture-button",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "texture-card",
@@ -1206,7 +1998,15 @@
       "card",
       "texture",
       "layered"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/texture-card.tsx",
+      "name": "texture-card",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "texture-overlay",
@@ -1217,7 +2017,15 @@
       "texture",
       "pattern",
       "css"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/texture-overlay.tsx",
+      "name": "texture-overlay",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "three-d-carousel",
@@ -1228,7 +2036,15 @@
       "carousel",
       "3d",
       "drag"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/three-d-carousel.tsx",
+      "name": "three-d-carousel",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "timer",
@@ -1239,7 +2055,15 @@
       "timer",
       "clock",
       "hook"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/timer.tsx",
+      "name": "timer",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "toolbar-expandable-panel",
@@ -1250,7 +2074,15 @@
       "toolbar",
       "expand",
       "steps"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/toolbar-expandable.tsx",
+      "name": "toolbar-expandable",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "tweet-grid",
@@ -1261,7 +2093,15 @@
       "testimonials",
       "grid",
       "social"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/tweet-grid.tsx",
+      "name": "tweet-grid",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "type-animate",
@@ -1272,7 +2112,15 @@
       "typing",
       "prompt",
       "placeholder"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/type-animate.tsx",
+      "name": "type-animate",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "typewriter",
@@ -1283,7 +2131,15 @@
       "typewriter",
       "typing",
       "cursor"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/typewriter.tsx",
+      "name": "typewriter",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "vote-tally",
@@ -1294,7 +2150,15 @@
       "voting",
       "list",
       "tally"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/vote-tally.tsx",
+      "name": "vote-tally",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "wizard-expandable",
@@ -1305,6 +2169,14 @@
       "wizard",
       "steps",
       "form"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "path": "apps/www/registry/default/ui/wizard-expandable.tsx",
+      "name": "wizard-expandable",
+      "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+      "license": "MIT",
+      "match": "high"
+    }
   }
 ]

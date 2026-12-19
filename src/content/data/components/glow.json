@@ -8,7 +8,15 @@
       "badge",
       "announcement",
       "gradient"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/animated-badge.tsx",
+      "name": "animated-badge",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "animated-frameworks",
@@ -19,7 +27,15 @@
       "logos",
       "3d",
       "integrations"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/animated-frameworks.tsx",
+      "name": "animated-frameworks",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "animated-list-stack",
@@ -30,7 +46,15 @@
       "list",
       "notifications",
       "feed"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/animated-list.tsx",
+      "name": "animated-list",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "animated-shiny-button",
@@ -41,7 +65,15 @@
       "button",
       "shine",
       "border"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/animated-shiny-button.tsx",
+      "name": "animated-shiny-button",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "shiny-text-sweep",
@@ -67,6 +99,14 @@
           "background-position": "calc(100% + var(--shiny-width)) 0"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/animated-shiny-text.tsx",
+      "name": "animated-shiny-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -107,6 +147,14 @@
           "transform": "rotate(-5deg) scale(0.9)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/aurora-text.tsx",
+      "name": "aurora-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -118,7 +166,15 @@
       "blur",
       "fade",
       "reveal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/blur-fade.tsx",
+      "name": "blur-fade",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "blur-in-text",
@@ -129,7 +185,15 @@
       "blur",
       "heading",
       "reveal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/blur-in-text.tsx",
+      "name": "blur-in-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "browser",
@@ -141,7 +205,15 @@
       "tabs",
       "mockup"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/browser.tsx",
+      "name": "browser",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "card-flip-hover",
@@ -152,7 +224,15 @@
       "flip",
       "3d",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/card-flip-hover.tsx",
+      "name": "card-flip-hover",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "otp-verify",
@@ -163,7 +243,15 @@
       "otp",
       "code",
       "verification"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/clerk-otp.tsx",
+      "name": "clerk-otp",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dock-text",
@@ -174,7 +262,15 @@
       "dock",
       "magnify",
       "letters"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/dock-text.tsx",
+      "name": "dock-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "fade-text",
@@ -185,7 +281,15 @@
       "fade",
       "text",
       "direction"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/fade-text.tsx",
+      "name": "fade-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "font-weight-text",
@@ -196,7 +300,15 @@
       "variable-font",
       "hover",
       "weight"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/font-weight-text.tsx",
+      "name": "font-weight-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "inline-code-comments",
@@ -208,7 +320,15 @@
       "diff",
       "comments"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/github-inline-comments.tsx",
+      "name": "github-inline-comments",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "gradual-spacing-text",
@@ -219,7 +339,15 @@
       "letters",
       "spacing",
       "reveal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/gradual-spacing-text.tsx",
+      "name": "gradual-spacing-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "grid",
@@ -230,7 +358,15 @@
       "grid",
       "pattern",
       "lines"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/grid.tsx",
+      "name": "grid",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "hacker-background",
@@ -241,7 +377,15 @@
       "matrix",
       "canvas",
       "code"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/hacker-background.tsx",
+      "name": "hacker-background",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "holographic-card",
@@ -253,7 +397,15 @@
       "tilt",
       "shine"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/holographic-card.tsx",
+      "name": "holographic-card",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "integrations",
@@ -289,6 +441,14 @@
           "transform": "translateY(calc(-100% - var(--gap)))"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/integrations.tsx",
+      "name": "integrations",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -300,7 +460,15 @@
       "tablet",
       "mockup",
       "device"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/ipad.tsx",
+      "name": "ipad",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "phone-frame",
@@ -311,7 +479,15 @@
       "phone",
       "mockup",
       "device"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/iphone-17-pro.tsx",
+      "name": "iphone-17-pro",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "letter-pull-up-text",
@@ -322,7 +498,15 @@
       "letters",
       "pull-up",
       "reveal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/letter-pull-up-text.tsx",
+      "name": "letter-pull-up-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "line-shadow-heading",
@@ -348,6 +532,14 @@
           "background-position": "100% -100%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/line-shadow-text.tsx",
+      "name": "line-shadow-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -359,7 +551,15 @@
       "button",
       "live",
       "pulse"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/live-button.tsx",
+      "name": "live-button",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "logo-timeline",
@@ -370,7 +570,15 @@
       "logos",
       "timeline",
       "scroll"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/logo-timeline.tsx",
+      "name": "logo-timeline",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "laptop-frame",
@@ -381,7 +589,15 @@
       "laptop",
       "mockup",
       "device"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/macbook-pro.tsx",
+      "name": "macbook-pro",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "marquee-scroller",
@@ -416,6 +632,14 @@
           "transform": "translateY(calc(-100% - var(--gap)))"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/marquee.tsx",
+      "name": "marquee",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -427,7 +651,15 @@
       "slide",
       "text",
       "direction"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/multi-direction-slide-text.tsx",
+      "name": "multi-direction-slide-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "orbit-rotation",
@@ -438,7 +670,15 @@
       "orbit",
       "icons",
       "rings"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/orbit-rotation.tsx",
+      "name": "orbit-rotation",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "browser-frame",
@@ -449,7 +689,15 @@
       "browser",
       "mockup",
       "screenshot"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/safari-browser.tsx",
+      "name": "safari-browser",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "scale-letter-text",
@@ -460,7 +708,15 @@
       "scale",
       "letters",
       "reveal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/scale-letter-text.tsx",
+      "name": "scale-letter-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "separate-away-text",
@@ -471,7 +727,15 @@
       "split",
       "slide",
       "heading"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/seperate-away-text.tsx",
+      "name": "seperate-away-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "svg-ripple-effect",
@@ -482,7 +746,15 @@
       "ripple",
       "rings",
       "avatar"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/svg-ripple-effect.tsx",
+      "name": "svg-ripple-effect",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "terminal-typing",
@@ -493,7 +765,15 @@
       "terminal",
       "typing",
       "cli"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/terminal.tsx",
+      "name": "terminal",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "testimonial-slider",
@@ -504,7 +784,15 @@
       "testimonials",
       "slider",
       "quotes"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/testimonal-slider.tsx",
+      "name": "testimonal-slider",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-animate-presets",
@@ -515,7 +803,15 @@
       "text",
       "presets",
       "stagger"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/text-animate.tsx",
+      "name": "text-animate",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-shimmer-sweep",
@@ -527,7 +823,15 @@
       "loading",
       "text"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/text-shimmer.tsx",
+      "name": "text-shimmer",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "wavy-text",
@@ -538,7 +842,15 @@
       "wave",
       "letters",
       "bounce"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/wavy-text.tsx",
+      "name": "wavy-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "word-pull-up-text",
@@ -549,6 +861,14 @@
       "words",
       "pull-up",
       "reveal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/karthikmudunuri/eldoraui",
+      "path": "apps/www/registry/eldoraui/word-pull-up-text.tsx",
+      "name": "word-pull-up-text",
+      "commit": "6bb8fd211ecbdfa983f5780bead27d9f3890f20a",
+      "license": "MIT",
+      "match": "high"
+    }
   }
 ]

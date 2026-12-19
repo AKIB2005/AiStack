@@ -1,4 +1,4 @@
-import type { McpResource, SourceId } from "./types";
+import type { McpResource, Origin, SourceId } from "./types";
 import { PACKS } from "./packs.generated";
 
 const http = (name: string, url: string) => ({
@@ -171,6 +171,7 @@ interface PackMcp {
   args?: string[];
   env?: string[];
   tools?: string[];
+  origin?: Origin;
 }
 
 function packSetup(x: PackMcp) {
@@ -205,6 +206,7 @@ export const MCP_SERVERS: McpResource[] = [
       featured: x.featured,
       added: "2026-12-19",
       url: x.url,
+      origin: x.origin,
       tools: x.tools ?? [],
       ...packSetup(x),
     })),

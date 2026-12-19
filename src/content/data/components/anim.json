@@ -34,6 +34,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/background/animated-beam.tsx",
+      "name": "animated-beam",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -66,6 +74,14 @@
           "transform": "scale(1)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/background/blurry-blob.tsx",
+      "name": "blurry-blob",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -77,7 +93,15 @@
       "canvas",
       "flocking",
       "cursor"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/background/boids-ecosystem.tsx",
+      "name": "boids-ecosystem",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "diagonal-lines-background",
@@ -88,7 +112,15 @@
       "pattern",
       "lines",
       "css"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/background/diagonal-lines.tsx",
+      "name": "diagonal-lines",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dot-background",
@@ -99,7 +131,15 @@
       "pattern",
       "dots",
       "css"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/background/dot.tsx",
+      "name": "dot",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "grid-pattern-background",
@@ -110,7 +150,15 @@
       "pattern",
       "grid",
       "css"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/background/grid.tsx",
+      "name": "grid",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "interactive-grid-background",
@@ -147,6 +195,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/background/interactive-grid.tsx",
+      "name": "interactive-grid",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -173,6 +229,14 @@
           "background-position": "100% 50%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/background/moving-gradient.tsx",
+      "name": "moving-gradient",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -212,6 +276,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/background/shooting-stars.tsx",
+      "name": "shooting-stars",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -223,7 +295,15 @@
       "pattern",
       "zigzag",
       "css"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/background/zigzag.tsx",
+      "name": "zigzag",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bento-grid-three",
@@ -234,7 +314,15 @@
       "bento",
       "grid",
       "layout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/bento-grid/three.tsx",
+      "name": "three",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bento-grid-four",
@@ -245,7 +333,15 @@
       "bento",
       "grid",
       "layout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/bento-grid/four.tsx",
+      "name": "four",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bento-grid-five",
@@ -256,7 +352,15 @@
       "bento",
       "grid",
       "layout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/bento-grid/five.tsx",
+      "name": "five",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bento-grid-six",
@@ -267,7 +371,15 @@
       "bento",
       "grid",
       "layout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/bento-grid/six.tsx",
+      "name": "six",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bento-grid-seven",
@@ -278,7 +390,15 @@
       "bento",
       "grid",
       "layout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/bento-grid/seven.tsx",
+      "name": "seven",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bento-grid-eight",
@@ -304,6 +424,14 @@
           "background-position": "100% 50%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/bento-grid/eight.tsx",
+      "name": "eight",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -315,7 +443,15 @@
       "bento",
       "grid",
       "layout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/bento-grid/nine.tsx",
+      "name": "nine",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bento-grid-ten",
@@ -326,7 +462,15 @@
       "bento",
       "grid",
       "layout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/bento-grid/ten.tsx",
+      "name": "ten",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bento-grid-eleven",
@@ -337,7 +481,15 @@
       "bento",
       "grid",
       "layout"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/bento-grid/eleven.tsx",
+      "name": "eleven",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bento-grid-gradient",
@@ -363,6 +515,14 @@
           "background-position": "100% 50%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/bento-grid/gradient.tsx",
+      "name": "gradient",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -391,6 +551,14 @@
           "scale": "1"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/ai-button.tsx",
+      "name": "ai-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "medium"
     }
   },
   {
@@ -418,6 +586,14 @@
           "box-shadow": "#3c4fe0 0 3px 7px inset"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/algolia-blue-button.tsx",
+      "name": "algolia-blue-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -445,6 +621,14 @@
           "box-shadow": "#d6d6e7 0 3px 7px inset"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/algolia-white-button.tsx",
+      "name": "algolia-white-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -456,7 +640,15 @@
       "follow",
       "toggle",
       "motion"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/animated-follow-button.tsx",
+      "name": "animated-follow-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "chunky-3d-button",
@@ -467,7 +659,15 @@
       "3d",
       "press",
       "playful"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/duolingo.tsx",
+      "name": "duolingo",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "external-link-button",
@@ -478,7 +678,15 @@
       "link",
       "icon",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/external-link-button.tsx",
+      "name": "external-link-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "get-started-button",
@@ -489,7 +697,15 @@
       "cta",
       "arrow",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/get-started-button.tsx",
+      "name": "get-started-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "social-icon-hover-text",
@@ -500,7 +716,15 @@
       "hover",
       "icons",
       "social"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/hover-interaction.tsx",
+      "name": "hover-interaction",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "icon-ripple",
@@ -511,7 +735,15 @@
       "ripple",
       "icon",
       "pulse"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/icon-ripple.tsx",
+      "name": "icon-ripple",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "ripple-button",
@@ -561,6 +793,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/ripple-button.tsx",
+      "name": "ripple-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -572,7 +812,15 @@
       "shine",
       "cta",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/shining-button.tsx",
+      "name": "shining-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "slide-arrow-button",
@@ -583,7 +831,15 @@
       "arrow",
       "slide",
       "cta"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/slide-arrow-button.tsx",
+      "name": "slide-arrow-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "status-button",
@@ -594,7 +850,15 @@
       "loading",
       "success",
       "states"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/status-button.tsx",
+      "name": "status-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "work-button",
@@ -605,7 +869,15 @@
       "minimal",
       "arrow",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/work-button.tsx",
+      "name": "work-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "blur-stack-card",
@@ -616,7 +888,15 @@
       "stack",
       "blur",
       "click"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/blur-stack-card.tsx",
+      "name": "blur-stack-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "comment-skeleton-card",
@@ -627,7 +907,15 @@
       "skeleton",
       "comment",
       "placeholder"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/card-comment.tsx",
+      "name": "card-comment",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "card-spread",
@@ -712,6 +1000,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/card-spread.tsx",
+      "name": "card-spread",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -724,7 +1020,15 @@
       "shuffle",
       "deck"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/card-stack.tsx",
+      "name": "card-stack",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "case-study-card",
@@ -735,7 +1039,15 @@
       "expand",
       "hover",
       "tab"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/case-study-card.tsx",
+      "name": "case-study-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "collab-card",
@@ -847,7 +1159,15 @@
         }
       }
     },
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/collab-card.tsx",
+      "name": "collab-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "comment-reply-card",
@@ -858,7 +1178,15 @@
       "comments",
       "input",
       "list"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/comment-reply-card.tsx",
+      "name": "comment-reply-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "email-feature-card",
@@ -869,7 +1197,15 @@
       "email",
       "send",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/email-feature-card.tsx",
+      "name": "email-feature-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "flip-card",
@@ -880,7 +1216,15 @@
       "flip",
       "3d",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/flip-card.tsx",
+      "name": "flip-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "shiny-spotlight-card",
@@ -891,7 +1235,15 @@
       "spotlight",
       "mouse",
       "glow"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/github-card-shiny.tsx",
+      "name": "github-card-shiny",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "skew-hover-card",
@@ -902,7 +1254,15 @@
       "skew",
       "3d",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/github-card-skew.tsx",
+      "name": "github-card-skew",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "glowing-card",
@@ -913,7 +1273,15 @@
       "glow",
       "gradient",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/glowing-card.tsx",
+      "name": "glowing-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "integration-pills",
@@ -924,7 +1292,15 @@
       "integrations",
       "logos",
       "pills"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/integration-pills.tsx",
+      "name": "integration-pills",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "led-board",
@@ -953,6 +1329,14 @@
           "fill": "currentColor"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/led-board.tsx",
+      "name": "led-board",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -964,7 +1348,15 @@
       "notice",
       "toggle",
       "consent"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/notice-card.tsx",
+      "name": "notice-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "expanding-notification-card",
@@ -975,7 +1367,15 @@
       "notification",
       "expand",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/notification-card.tsx",
+      "name": "notification-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "staggered-link-card",
@@ -986,7 +1386,15 @@
       "links",
       "stagger",
       "menu"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/staggered-card.tsx",
+      "name": "staggered-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "swap-text-card",
@@ -997,7 +1405,15 @@
       "text",
       "swap",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/swap-text-card.tsx",
+      "name": "swap-text-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "webhooks-card",
@@ -1008,7 +1424,15 @@
       "webhooks",
       "lines",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/card/WebHooks-card.tsx",
+      "name": "WebHooks-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "expandable-gallery",
@@ -1049,6 +1473,14 @@
           "filter": "blur(0)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/carousel/expandable.tsx",
+      "name": "expandable",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1075,6 +1507,14 @@
           "opacity": "1"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/carousel/image-carousel.tsx",
+      "name": "image-carousel",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1114,6 +1554,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/cursor/cursor-tracker.tsx",
+      "name": "cursor-tracker",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1125,7 +1573,15 @@
       "cursor",
       "trail",
       "images"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/cursor/trailing-image.tsx",
+      "name": "trailing-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "chat-faq",
@@ -1136,7 +1592,15 @@
       "faq",
       "accordion",
       "chat"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/faq/faq.tsx",
+      "name": "faq",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "confirmation-message",
@@ -1147,7 +1611,15 @@
       "success",
       "check",
       "message"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/features/confirmation-message.tsx",
+      "name": "confirmation-message",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "content-scan",
@@ -1171,6 +1643,14 @@
           "color": "#1f1f1f"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/features/content-scan.tsx",
+      "name": "content-scan",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1182,7 +1662,15 @@
       "notification",
       "user",
       "animated"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/features/notify-user-info.tsx",
+      "name": "notify-user-info",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "product-features",
@@ -1193,7 +1681,15 @@
       "features",
       "hero",
       "tabs"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/features/product-features.tsx",
+      "name": "product-features",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "reminder-scheduler",
@@ -1204,7 +1700,15 @@
       "reminder",
       "schedule",
       "form"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/features/reminder-scheduler.tsx",
+      "name": "reminder-scheduler",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "team-score-card",
@@ -1215,7 +1719,15 @@
       "score",
       "teams",
       "live"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/features/score-card.tsx",
+      "name": "score-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "subscribe-card",
@@ -1226,7 +1738,15 @@
       "subscribe",
       "skew",
       "check"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/features/subscribe-card.tsx",
+      "name": "subscribe-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "survey-card",
@@ -1237,7 +1757,15 @@
       "survey",
       "results",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/features/survey-card.tsx",
+      "name": "survey-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "swap-card",
@@ -1278,6 +1806,14 @@
           "filter": "blur(0)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/features/swap-card.tsx",
+      "name": "swap-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1289,7 +1825,15 @@
       "tilt",
       "hover",
       "3d"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/features/tilted-card.tsx",
+      "name": "tilted-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "mini-bar-chart",
@@ -1300,7 +1844,15 @@
       "chart",
       "bars",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/graphs/bar-chart.tsx",
+      "name": "bar-chart",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "commit-graph",
@@ -1311,7 +1863,15 @@
       "contributions",
       "heatmap",
       "activity"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/graphs/commit-graph.tsx",
+      "name": "commit-graph",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "donut-chart",
@@ -1322,7 +1882,15 @@
       "chart",
       "donut",
       "progress"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/graphs/donut-chart.tsx",
+      "name": "donut-chart",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "gauge-chart",
@@ -1333,7 +1901,15 @@
       "chart",
       "gauge",
       "progress"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/graphs/gauge-chart.tsx",
+      "name": "gauge-chart",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "segmented-progress-graph",
@@ -1344,7 +1920,15 @@
       "progress",
       "chart",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/graphs/progress.tsx",
+      "name": "progress",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "activity-rings",
@@ -1355,7 +1939,15 @@
       "rings",
       "chart",
       "fitness"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/graphs/ring-chart.tsx",
+      "name": "ring-chart",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "widget-hero-section",
@@ -1409,6 +2001,14 @@
           "filter": "blur(0)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/hero/hero-section.tsx",
+      "name": "hero-section",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1420,7 +2020,15 @@
       "hero",
       "hover",
       "images"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/hero/hero-section-text-hover.tsx",
+      "name": "hero-section-text-hover",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "shape-shifter-hero",
@@ -1482,6 +2090,14 @@
           "height": "20px"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/hero/shape-shifter.tsx",
+      "name": "shape-shifter",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1523,6 +2139,14 @@
           "filter": "blur(0)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/hero/slack-intro.tsx",
+      "name": "slack-intro",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1534,7 +2158,15 @@
       "ascii",
       "webgl",
       "shader"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/ascii-image.tsx",
+      "name": "ascii-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "crt-screen",
@@ -1545,7 +2177,15 @@
       "crt",
       "retro",
       "webgl"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/crt-screen.tsx",
+      "name": "crt-screen",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "disclose-image",
@@ -1556,7 +2196,15 @@
       "reveal",
       "image",
       "doors"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/disclose-image.tsx",
+      "name": "disclose-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dither-image",
@@ -1567,7 +2215,15 @@
       "dither",
       "1-bit",
       "webgl"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/dither-image.tsx",
+      "name": "dither-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "glass-bubble",
@@ -1579,7 +2235,15 @@
       "lens",
       "webgl"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/glass-bubble.tsx",
+      "name": "glass-bubble",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "glass-image",
@@ -1590,7 +2254,15 @@
       "glass",
       "refraction",
       "webgl"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/glass-image.tsx",
+      "name": "glass-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "halftone-image",
@@ -1601,7 +2273,15 @@
       "halftone",
       "print",
       "webgl"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/halftone-image.tsx",
+      "name": "halftone-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "image-box-shadow",
@@ -1612,7 +2292,15 @@
       "shadow",
       "hover",
       "image"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/image-box-shadow.tsx",
+      "name": "image-box-shadow",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "images-reveal",
@@ -1623,7 +2311,15 @@
       "reveal",
       "images",
       "stack"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/images-reveal.tsx",
+      "name": "images-reveal",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "photo-booth",
@@ -1634,7 +2330,15 @@
       "photos",
       "hover",
       "stack"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/photo-booth.tsx",
+      "name": "photo-booth",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "riso-print",
@@ -1645,7 +2349,15 @@
       "risograph",
       "print",
       "webgl"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/riso-print.tsx",
+      "name": "riso-print",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "scatter-image",
@@ -1656,7 +2368,15 @@
       "particles",
       "pointer",
       "webgl"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/scatter-image.tsx",
+      "name": "scatter-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "shattered-glass",
@@ -1667,7 +2387,15 @@
       "glass",
       "cracks",
       "webgl"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/shattered-glass.tsx",
+      "name": "shattered-glass",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "skew-image",
@@ -1678,7 +2406,15 @@
       "skew",
       "hover",
       "image"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/skew-image.tsx",
+      "name": "skew-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "smear-image",
@@ -1689,7 +2425,15 @@
       "blur",
       "grain",
       "webgl"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/smear-image.tsx",
+      "name": "smear-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "tilted-cover",
@@ -1700,7 +2444,15 @@
       "tilt",
       "cover",
       "image"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/tilted-cover.tsx",
+      "name": "tilted-cover",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "vhs-tape",
@@ -1711,7 +2463,15 @@
       "vhs",
       "retro",
       "webgl"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/vhs-tape.tsx",
+      "name": "vhs-tape",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "zoom-image",
@@ -1722,7 +2482,15 @@
       "zoom",
       "hover",
       "image"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/image/zoom-image.tsx",
+      "name": "zoom-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "swipe-to-confirm",
@@ -1733,7 +2501,15 @@
       "swipe",
       "confirm",
       "slider"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/inputs/swipe-button.tsx",
+      "name": "swipe-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "toggle-switch",
@@ -1744,7 +2520,15 @@
       "toggle",
       "switch",
       "settings"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/inputs/toggle-switch.tsx",
+      "name": "toggle-switch",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "hover-timeline",
@@ -1755,7 +2539,15 @@
       "timeline",
       "milestones",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/list/animatedtimeline.tsx",
+      "name": "animatedtimeline",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "avatar-list",
@@ -1781,6 +2573,14 @@
           "background-position": "100% 50%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/list/avatar-list.tsx",
+      "name": "avatar-list",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1792,7 +2592,15 @@
       "flip",
       "cards",
       "list"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/list/flipping-cards.tsx",
+      "name": "flipping-cards",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "menu-animation",
@@ -1803,7 +2611,15 @@
       "menu",
       "hover",
       "arrow"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/list/menu-animation.tsx",
+      "name": "menu-animation",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "orbiting-items",
@@ -1829,6 +2645,14 @@
           "transform": "rotate(360deg)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/list/orbiting-items.tsx",
+      "name": "orbiting-items",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1855,6 +2679,14 @@
           "transform": "translateY(-40px)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/list/orbiting-items-3-d.tsx",
+      "name": "orbiting-items-3-d",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -1866,7 +2698,15 @@
       "list",
       "hover",
       "images"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/list/reveal-image.tsx",
+      "name": "reveal-image",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "transaction-list",
@@ -1877,7 +2717,15 @@
       "transactions",
       "list",
       "finance"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/list/transaction-list.tsx",
+      "name": "transaction-list",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "transition-list",
@@ -1888,7 +2736,15 @@
       "list",
       "remove",
       "transition"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/list/transition-list.tsx",
+      "name": "transition-list",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "code-skeleton",
@@ -1899,7 +2755,15 @@
       "skeleton",
       "code",
       "placeholder"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/loading/code.tsx",
+      "name": "code",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "consent-skeleton",
@@ -1910,7 +2774,15 @@
       "skeleton",
       "banner",
       "placeholder"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/loading/cookie-banner.tsx",
+      "name": "cookie-banner",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "list-skeleton",
@@ -1921,7 +2793,15 @@
       "skeleton",
       "list",
       "placeholder"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/loading/list.tsx",
+      "name": "list",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "receipt-skeleton",
@@ -1932,7 +2812,15 @@
       "skeleton",
       "receipt",
       "placeholder"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/loading/receipt.tsx",
+      "name": "receipt",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "report-skeleton",
@@ -1943,7 +2831,15 @@
       "skeleton",
       "report",
       "placeholder"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/loading/report.tsx",
+      "name": "report",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dual-ring-spinner",
@@ -1954,7 +2850,15 @@
       "spinner",
       "loading",
       "ring"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/loading/spinner.tsx",
+      "name": "spinner",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "split-reveal-preloader",
@@ -2007,6 +2911,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/loading/split-reveal/index.tsx",
+      "name": "index",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2018,7 +2930,15 @@
       "preloader",
       "tiles",
       "transition"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/loading/vertical-tiles.tsx",
+      "name": "vertical-tiles",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "wide-card-skeleton",
@@ -2029,7 +2949,15 @@
       "skeleton",
       "card",
       "placeholder"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/loading/wide-card.tsx",
+      "name": "wide-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "border-trail",
@@ -2057,6 +2985,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/motion/animated-border-trail.tsx",
+      "name": "animated-border-trail",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2097,6 +3033,14 @@
           "animation-play-state": "paused"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/motion/announcement-ribbon.tsx",
+      "name": "announcement-ribbon",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2108,7 +3052,15 @@
       "lines",
       "math",
       "pattern"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/motion/fibonacci-lines.tsx",
+      "name": "fibonacci-lines",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "marquee",
@@ -2148,6 +3100,14 @@
           "animation-play-state": "paused"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/motion/marquee.tsx",
+      "name": "marquee",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2159,7 +3119,15 @@
       "dock",
       "glass",
       "icons"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/navigation/animated-dock.tsx",
+      "name": "animated-dock",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "flower-menu",
@@ -2183,6 +3151,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/navigation/flower-menu.tsx",
+      "name": "flower-menu",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2194,7 +3170,15 @@
       "tabs",
       "pill",
       "indicator"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/navigation/fluid-tabs.tsx",
+      "name": "fluid-tabs",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "gooey-tabs",
@@ -2205,7 +3189,15 @@
       "tabs",
       "goo",
       "svg"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/navigation/gooey-tabs.tsx",
+      "name": "gooey-tabs",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "hover-nav-tabs",
@@ -2216,7 +3208,15 @@
       "tabs",
       "hover",
       "underline"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/navigation/nav-tabs.tsx",
+      "name": "nav-tabs",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "shift-tabs",
@@ -2227,7 +3227,15 @@
       "tabs",
       "tilt",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/navigation/shift-tabs.tsx",
+      "name": "shift-tabs",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "sibling-focus-nav",
@@ -2238,7 +3246,15 @@
       "nav",
       "focus",
       "blur"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/navigation/sibling-focus-nav.tsx",
+      "name": "sibling-focus-nav",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "speed-dial",
@@ -2321,6 +3337,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/navigation/speed-dial.tsx",
+      "name": "speed-dial",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2332,7 +3356,15 @@
       "modal",
       "dialog",
       "motion"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/overlay/modal.tsx",
+      "name": "modal",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "pricing-plans",
@@ -2343,7 +3375,15 @@
       "pricing",
       "plans",
       "toggle"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/pricing/pricing.tsx",
+      "name": "pricing",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "aperture-reveal",
@@ -2473,7 +3513,15 @@
         }
       }
     },
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/scroll/aperture-reveal.tsx",
+      "name": "aperture-reveal",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "scroll-reveal-text",
@@ -2484,7 +3532,15 @@
       "scroll",
       "reveal",
       "words"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/scroll/scroll-reveal.tsx",
+      "name": "scroll-reveal",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "stacked-sections",
@@ -2502,6 +3558,14 @@
           "transform-origin": "50% 0%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/scroll/stacked-sections.tsx",
+      "name": "stacked-sections",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2622,6 +3686,14 @@
           "transform": "scale(1.25) rotate(20deg)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/skeleton/category-skeleton.tsx",
+      "name": "category-skeleton",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2648,6 +3720,14 @@
           "background-position": "100% 50%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/animated-gradient-text.tsx",
+      "name": "animated-gradient-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2709,6 +3789,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/blur-out-up.tsx",
+      "name": "blur-out-up",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2720,7 +3808,15 @@
       "bold",
       "hover",
       "headline"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/bold-copy.tsx",
+      "name": "bold-copy",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "bottom-up-letters",
@@ -2781,6 +3877,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/bottom-up-letters.tsx",
+      "name": "bottom-up-letters",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2792,7 +3896,15 @@
       "circle",
       "rotate",
       "badge"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/circular-text.tsx",
+      "name": "circular-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "counter",
@@ -2803,7 +3915,15 @@
       "number",
       "count",
       "animated"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/counter.tsx",
+      "name": "counter",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "cycle-text",
@@ -2814,7 +3934,15 @@
       "cycle",
       "words",
       "swap"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/cycle-text.tsx",
+      "name": "cycle-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "double-underline",
@@ -2825,7 +3953,15 @@
       "underline",
       "hover",
       "link"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/double-underline.tsx",
+      "name": "double-underline",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "fade-through-text",
@@ -2886,6 +4022,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/fade-through.tsx",
+      "name": "fade-through",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2947,6 +4091,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/focus-blur-resolve.tsx",
+      "name": "focus-blur-resolve",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -2958,7 +4110,15 @@
       "scramble",
       "decode",
       "letters"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/gibberish-text.tsx",
+      "name": "gibberish-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "glitch-text",
@@ -3057,6 +4217,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/glitch-text.tsx",
+      "name": "glitch-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3068,7 +4236,15 @@
       "jitter",
       "shake",
       "playful"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/jitter-text.tsx",
+      "name": "jitter-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "jumping-text",
@@ -3079,7 +4255,15 @@
       "bounce",
       "letters",
       "playful"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/jumping-text-instagram.tsx",
+      "name": "jumping-text-instagram",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "kinetic-center-build",
@@ -3140,6 +4324,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/kinetic-center-build.tsx",
+      "name": "kinetic-center-build",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3151,7 +4343,15 @@
       "light",
       "rays",
       "webgl"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/light-burst.tsx",
+      "name": "light-burst",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "line-by-line-slide",
@@ -3212,6 +4412,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/line-by-line-slide.tsx",
+      "name": "line-by-line-slide",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3273,6 +4481,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/mask-reveal-up.tsx",
+      "name": "mask-reveal-up",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3284,7 +4500,15 @@
       "mask",
       "cursor",
       "reveal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/mask-text.tsx",
+      "name": "mask-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "draw-underline-text",
@@ -3325,6 +4549,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/metis-text.tsx",
+      "name": "metis-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3386,6 +4618,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/micro-scale-fade.tsx",
+      "name": "micro-scale-fade",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3397,7 +4637,15 @@
       "mirror",
       "hover",
       "clone"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/mirror-text.tsx",
+      "name": "mirror-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "per-character-rise",
@@ -3458,6 +4706,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/per-character-rise.tsx",
+      "name": "per-character-rise",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3519,6 +4775,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/per-word-crossfade.tsx",
+      "name": "per-word-crossfade",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3605,7 +4869,15 @@
         }
       }
     },
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/roll-text.tsx",
+      "name": "roll-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "scale-down-fade",
@@ -3666,6 +4938,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/scale-down-fade.tsx",
+      "name": "scale-down-fade",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3727,6 +5007,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/shared-axis-y.tsx",
+      "name": "shared-axis-y",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3788,6 +5076,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/shared-axis-z.tsx",
+      "name": "shared-axis-z",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3849,6 +5145,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/shimmer-sweep.tsx",
+      "name": "shimmer-sweep",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3910,6 +5214,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/short-slide-down.tsx",
+      "name": "short-slide-down",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -3971,6 +5283,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/short-slide-right.tsx",
+      "name": "short-slide-right",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -4032,6 +5352,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/soft-blur-in.tsx",
+      "name": "soft-blur-in",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -4043,7 +5371,15 @@
       "split",
       "hover",
       "headline"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/split-text.tsx",
+      "name": "split-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "spring-scale-in",
@@ -4104,6 +5440,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/spring-scale-in.tsx",
+      "name": "spring-scale-in",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -4115,7 +5459,15 @@
       "letters",
       "stagger",
       "drop"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/staggered-letter.tsx",
+      "name": "staggered-letter",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "swap-text",
@@ -4126,7 +5478,15 @@
       "swap",
       "hover",
       "click"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/swap-text.tsx",
+      "name": "swap-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-animator",
@@ -4187,6 +5547,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/text-animator.tsx",
+      "name": "text-animator",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -4198,7 +5566,15 @@
       "underline",
       "border",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/text-border-animation.tsx",
+      "name": "text-border-animation",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-explode",
@@ -4209,7 +5585,15 @@
       "explode",
       "letters",
       "chat"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/text-explode-imessage.tsx",
+      "name": "text-explode-imessage",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "text-flip",
@@ -4253,6 +5637,14 @@
           "transform": "translateY(-400%)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/text-flip.tsx",
+      "name": "text-flip",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -4264,7 +5656,15 @@
       "number",
       "ticker",
       "roll"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/ticker.tsx",
+      "name": "ticker",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "top-down-letters",
@@ -4325,6 +5725,14 @@
           "opacity": "0.74"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/top-down-letters.tsx",
+      "name": "top-down-letters",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -4336,7 +5744,15 @@
       "typing",
       "cursor",
       "terminal"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/typing-text.tsx",
+      "name": "typing-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "underline-hover-text",
@@ -4347,7 +5763,15 @@
       "underline",
       "hover",
       "link"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/underline-hover-text.tsx",
+      "name": "underline-hover-text",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "wave-reveal",
@@ -4388,6 +5812,14 @@
           "filter": "blur(0)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/text/wave-reveal.tsx",
+      "name": "wave-reveal",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -4399,7 +5831,15 @@
       "alarm",
       "toggle",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/alarm-clock.tsx",
+      "name": "alarm-clock",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "battery-level-widget",
@@ -4410,7 +5850,15 @@
       "battery",
       "devices",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/battery-level.tsx",
+      "name": "battery-level",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "battery-widget",
@@ -4421,7 +5869,15 @@
       "battery",
       "percent",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/battery.tsx",
+      "name": "battery",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "calendar-event-widget",
@@ -4432,7 +5888,15 @@
       "calendar",
       "events",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/calendar-event.tsx",
+      "name": "calendar-event",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "calendar-widget",
@@ -4443,7 +5907,15 @@
       "calendar",
       "month",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/calendar-widget.tsx",
+      "name": "calendar-widget",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "calorie-counter-widget",
@@ -4454,7 +5926,15 @@
       "calories",
       "fitness",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/calorie-counter.tsx",
+      "name": "calorie-counter",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "photo-clock-widget",
@@ -4465,7 +5945,15 @@
       "clock",
       "photo",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/clock-with-photo.tsx",
+      "name": "clock-with-photo",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "cycling-widget",
@@ -4476,7 +5964,15 @@
       "fitness",
       "heart-rate",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/cycling.tsx",
+      "name": "cycling",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "delivery-widget",
@@ -4487,7 +5983,15 @@
       "delivery",
       "eta",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/delivery-card.tsx",
+      "name": "delivery-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "direction-widget",
@@ -4498,7 +6002,15 @@
       "directions",
       "map",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/direction-card.tsx",
+      "name": "direction-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "expense-tracker-widget",
@@ -4509,7 +6021,15 @@
       "expenses",
       "chart",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/expense-tracker.tsx",
+      "name": "expense-tracker",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "flight-widget",
@@ -4520,7 +6040,15 @@
       "flight",
       "travel",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/flight-widget.tsx",
+      "name": "flight-widget",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "fund-widget",
@@ -4531,7 +6059,15 @@
       "finance",
       "funds",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/fund-widget.tsx",
+      "name": "fund-widget",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "live-score-widget",
@@ -4542,7 +6078,15 @@
       "score",
       "sports",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/live-score.tsx",
+      "name": "live-score",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "device-status-widget",
@@ -4553,7 +6097,15 @@
       "device",
       "status",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/mobile-detail.tsx",
+      "name": "mobile-detail",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "music-stack-widget",
@@ -4564,7 +6116,15 @@
       "music",
       "stack",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/music-stack-interaction.tsx",
+      "name": "music-stack-interaction",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "music-player-widget",
@@ -4575,7 +6135,15 @@
       "music",
       "player",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/music-widget.tsx",
+      "name": "music-widget",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "notes-widget",
@@ -4586,7 +6154,15 @@
       "notes",
       "list",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/notes.tsx",
+      "name": "notes",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "profile-widget",
@@ -4597,7 +6173,15 @@
       "profile",
       "user",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/profile.tsx",
+      "name": "profile",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "reminder-widget",
@@ -4608,7 +6192,15 @@
       "reminder",
       "tasks",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/reminder-widget.tsx",
+      "name": "reminder-widget",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "task-lists-widget",
@@ -4619,7 +6211,15 @@
       "tasks",
       "lists",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/reminder.tsx",
+      "name": "reminder",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "score-board-widget",
@@ -4630,7 +6230,15 @@
       "score",
       "progress",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/score-board.tsx",
+      "name": "score-board",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "security-alert-widget",
@@ -4658,6 +6266,14 @@
           "box-shadow": "0 0 30px 10px rgba(239, 68, 68, 1)"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/security-alert.tsx",
+      "name": "security-alert",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -4669,7 +6285,15 @@
       "shopping",
       "list",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/shopping-list.tsx",
+      "name": "shopping-list",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "sleep-tracker-widget",
@@ -4680,7 +6304,15 @@
       "sleep",
       "health",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/sleep-tracker.tsx",
+      "name": "sleep-tracker",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "storage-status-widget",
@@ -4691,7 +6323,15 @@
       "storage",
       "files",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/storage-status.tsx",
+      "name": "storage-status",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "storage-widget",
@@ -4738,6 +6378,14 @@
           }
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/storage-widget.tsx",
+      "name": "storage-widget",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -4749,7 +6397,15 @@
       "timer",
       "study",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/study-timer.tsx",
+      "name": "study-timer",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "team-clock-widget",
@@ -4760,7 +6416,15 @@
       "clock",
       "timezones",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/team-clock.tsx",
+      "name": "team-clock",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "video-chat-widget",
@@ -4771,7 +6435,15 @@
       "video",
       "call",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/video-chat.tsx",
+      "name": "video-chat",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "vpn-widget",
@@ -4782,7 +6454,15 @@
       "vpn",
       "connect",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/vpn-widget.tsx",
+      "name": "vpn-widget",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "water-tracker-widget",
@@ -4793,7 +6473,15 @@
       "water",
       "health",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/water-tracker.tsx",
+      "name": "water-tracker",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "weather-widget",
@@ -4804,7 +6492,15 @@
       "weather",
       "temperature",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/weather-card.tsx",
+      "name": "weather-card",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "weekly-progress-widget",
@@ -4815,7 +6511,15 @@
       "progress",
       "week",
       "widget"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/widget/weekly-progress.tsx",
+      "name": "weekly-progress",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "arrow-fill-button",
@@ -4826,6 +6530,14 @@
       "arrow",
       "fill",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/codse/animata",
+      "path": "animata/button/arrow-button.tsx",
+      "name": "arrow-button",
+      "commit": "660e134586ae006371098520065be7d44bcf3293",
+      "license": "MIT",
+      "match": "high"
+    }
   }
 ]

@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Plug } from "lucide-react";
-import { SITE } from "@/lib/utils";
 import { CommandPalette } from "./command-palette";
 import { Logo } from "./logo";
 import { ThemeToggle } from "./theme-toggle";
@@ -16,12 +15,6 @@ export function SiteHeader() {
           <CommandPalette />
         </div>
         <nav className="flex items-center gap-1">
-          <a
-            href={SITE.github}
-            className="hidden rounded-lg px-3 py-2 text-sm font-medium text-dim hover:bg-surface-2 hover:text-fg sm:block"
-          >
-            GitHub
-          </a>
           <ThemeToggle />
           <Link
             href="/connect"

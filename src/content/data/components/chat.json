@@ -9,7 +9,15 @@
       "agent",
       "progress"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/steps.tsx",
+      "name": "steps",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "chain-of-thought",
@@ -20,7 +28,15 @@
       "reasoning",
       "steps",
       "thinking"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/chain-of-thought.tsx",
+      "name": "chain-of-thought",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "chat-code-block",
@@ -31,7 +47,15 @@
       "code",
       "syntax",
       "chat"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/code-block.tsx",
+      "name": "code-block",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "chat-container",
@@ -42,7 +66,15 @@
       "chat",
       "scroll",
       "stream"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/chat-container.tsx",
+      "name": "chat-container",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "chat-loader",
@@ -154,6 +186,14 @@
           "background-position": "-200% 50%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/loader.tsx",
+      "name": "loader",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -166,7 +206,15 @@
       "chat",
       "actions"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/message.tsx",
+      "name": "message",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "feedback-bar",
@@ -177,7 +225,15 @@
       "feedback",
       "rating",
       "chat"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/feedback-bar.tsx",
+      "name": "feedback-bar",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "file-upload",
@@ -188,7 +244,15 @@
       "upload",
       "files",
       "dropzone"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/file-upload.tsx",
+      "name": "file-upload",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "generated-image",
@@ -199,7 +263,15 @@
       "image",
       "generation",
       "base64"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/image.tsx",
+      "name": "image",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "markdown-renderer",
@@ -210,7 +282,15 @@
       "markdown",
       "render",
       "stream"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/markdown.tsx",
+      "name": "markdown",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "prompt-input",
@@ -222,7 +302,15 @@
       "composer",
       "chat"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/prompt-input.tsx",
+      "name": "prompt-input",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "prompt-suggestion",
@@ -233,7 +321,15 @@
       "suggestions",
       "chips",
       "search"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/prompt-suggestion.tsx",
+      "name": "prompt-suggestion",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "reasoning",
@@ -244,7 +340,15 @@
       "reasoning",
       "thinking",
       "collapse"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/reasoning.tsx",
+      "name": "reasoning",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "response-stream",
@@ -255,7 +359,15 @@
       "stream",
       "typewriter",
       "text"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/response-stream.tsx",
+      "name": "response-stream",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "scroll-button",
@@ -266,7 +378,15 @@
       "scroll",
       "button",
       "chat"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/scroll-button.tsx",
+      "name": "scroll-button",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "source-citation",
@@ -277,7 +397,15 @@
       "citation",
       "sources",
       "hover"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/source.tsx",
+      "name": "source",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "system-message",
@@ -288,7 +416,15 @@
       "notice",
       "system",
       "alert"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/system-message.tsx",
+      "name": "system-message",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "thinking-bar",
@@ -309,6 +445,14 @@
           "background-position": "-200% 50%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/thinking-bar.tsx",
+      "name": "thinking-bar",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -330,6 +474,14 @@
           "background-position": "-200% 50%"
         }
       }
+    },
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/text-shimmer.tsx",
+      "name": "text-shimmer",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
     }
   },
   {
@@ -342,6 +494,14 @@
       "agent",
       "trace"
     ],
-    "featured": true
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/ibelick/prompt-kit",
+      "path": "components/prompt-kit/tool.tsx",
+      "name": "tool",
+      "commit": "5a9496635cc0e1bf7679fe2a9e35d9b36b99c08a",
+      "license": "MIT",
+      "match": "high"
+    }
   }
 ]

@@ -71,6 +71,8 @@ Everything hosted here comes from projects whose licenses allow copying and modi
 
 The MCP directory lists third-party servers; their setup lives on each vendor's page.
 
+**Tracking where items came from.** Every imported item has an `origin` field in its pack JSON (`repo`, `path`, upstream `name`, `commit`, `license`, and a `match` confidence). It is never shown on the site. The build also writes `docs/origins.csv` with one row per item, for reviews and license checks. `scripts/maintenance/match-origins.py` rebuilds these records from local clones of the upstream repos.
+
 ## Known gaps
 
 - Categories and summaries of imported prompts, rules and MCP entries were assigned by keyword rules; some will be in the wrong category.

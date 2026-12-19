@@ -17,7 +17,15 @@
       "Glob",
       "WebFetch",
       "WebSearch"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/10-research-analysis/ab-test-analysis.md",
+      "name": "ab-test-analysis",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "accessibility-tester",
@@ -36,7 +44,15 @@
       "Glob",
       "Bash"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/accessibility-tester.md",
+      "name": "accessibility-tester",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "ad-security-reviewer",
@@ -58,7 +74,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/ad-security-reviewer.md",
+      "name": "ad-security-reviewer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "aeo-visibility-auditor",
@@ -78,7 +102,15 @@
       "Glob",
       "WebFetch",
       "WebSearch"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/aeo-visibility-auditor.md",
+      "name": "aeo-visibility-auditor",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "agent-organizer",
@@ -97,7 +129,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/09-meta-orchestration/agent-organizer.md",
+      "name": "agent-organizer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "angular-architect",
@@ -117,7 +157,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/angular-architect.md",
+      "name": "angular-architect",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "api-designer",
@@ -138,7 +186,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/01-core-development/api-designer.md",
+      "name": "api-designer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "architect-reviewer",
@@ -158,7 +214,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/architect-reviewer.md",
+      "name": "architect-reviewer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "assumption-mapping",
@@ -179,7 +243,15 @@
       "Grep",
       "WebFetch",
       "WebSearch"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/assumption-mapping.md",
+      "name": "assumption-mapping",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "auth-integration-engineer",
@@ -200,7 +272,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/01-core-development/auth-integration-engineer.md",
+      "name": "auth-integration-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "azure-infra-engineer",
@@ -221,7 +301,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/azure-infra-engineer.md",
+      "name": "azure-infra-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "backend-developer",
@@ -241,7 +329,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/01-core-development/backend-developer.md",
+      "name": "backend-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "backlog-grooming",
@@ -262,7 +358,15 @@
       "Grep",
       "WebFetch",
       "WebSearch"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/backlog-grooming.md",
+      "name": "backlog-grooming",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "build-engineer",
@@ -282,7 +386,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/build-engineer.md",
+      "name": "build-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "chaos-engineer",
@@ -302,7 +414,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/chaos-engineer.md",
+      "name": "chaos-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "cli-developer",
@@ -322,7 +442,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/cli-developer.md",
+      "name": "cli-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "codebase-orchestrator",
@@ -344,7 +472,15 @@
       "Grep",
       "WebFetch"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/09-meta-orchestration/codebase-orchestrator.md",
+      "name": "codebase-orchestrator",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "cohort-analysis",
@@ -363,7 +499,15 @@
       "Glob",
       "WebFetch",
       "WebSearch"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/10-research-analysis/cohort-analysis.md",
+      "name": "cohort-analysis",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "competitive-analyst",
@@ -383,7 +527,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/10-research-analysis/competitive-analyst.md",
+      "name": "competitive-analyst",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "compliance-auditor",
@@ -401,7 +553,15 @@
       "Grep",
       "Glob"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/compliance-auditor.md",
+      "name": "compliance-auditor",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "content-quality-editor",
@@ -421,7 +581,15 @@
       "Edit",
       "Bash"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/content-quality-editor.md",
+      "name": "content-quality-editor",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "cpp-pro",
@@ -441,7 +609,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/cpp-pro.md",
+      "name": "cpp-pro",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "csharp-developer",
@@ -461,7 +637,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/csharp-developer.md",
+      "name": "csharp-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "customer-success-manager",
@@ -483,7 +667,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/customer-success-manager.md",
+      "name": "customer-success-manager",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "data-analyst",
@@ -504,7 +696,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/05-data-ai/data-analyst.md",
+      "name": "data-analyst",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "data-researcher",
@@ -524,7 +724,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/10-research-analysis/data-researcher.md",
+      "name": "data-researcher",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "database-administrator",
@@ -545,7 +753,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/database-administrator.md",
+      "name": "database-administrator",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "debugger",
@@ -565,7 +781,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/debugger.md",
+      "name": "debugger",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dependency-manager",
@@ -585,7 +809,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/dependency-manager.md",
+      "name": "dependency-manager",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "devops-engineer",
@@ -606,7 +838,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/devops-engineer.md",
+      "name": "devops-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "devops-incident-responder",
@@ -627,7 +867,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/devops-incident-responder.md",
+      "name": "devops-incident-responder",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "django-developer",
@@ -647,7 +895,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/django-developer.md",
+      "name": "django-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "docker-expert",
@@ -667,7 +923,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/docker-expert.md",
+      "name": "docker-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "docs-drift-editor",
@@ -687,7 +951,15 @@
       "Glob",
       "Bash"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/docs-drift-editor.md",
+      "name": "docs-drift-editor",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "documentation-engineer",
@@ -708,7 +980,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/documentation-engineer.md",
+      "name": "documentation-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dotnet-core-expert",
@@ -729,7 +1009,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/dotnet-core-expert.md",
+      "name": "dotnet-core-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dotnet-framework-4-8-expert",
@@ -750,7 +1038,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/dotnet-framework-4.8-expert.md",
+      "name": "dotnet-framework-4.8-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "dx-optimizer",
@@ -771,7 +1067,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/dx-optimizer.md",
+      "name": "dx-optimizer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "electron-pro",
@@ -791,7 +1095,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/01-core-development/electron-pro.md",
+      "name": "electron-pro",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "elixir-expert",
@@ -811,7 +1123,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/elixir-expert.md",
+      "name": "elixir-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "email-deliverability-engineer",
@@ -832,7 +1152,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/email-deliverability-engineer.md",
+      "name": "email-deliverability-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "embedded-systems",
@@ -853,7 +1181,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/embedded-systems.md",
+      "name": "embedded-systems",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "error-coordinator",
@@ -873,7 +1209,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/09-meta-orchestration/error-coordinator.md",
+      "name": "error-coordinator",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "error-detective",
@@ -894,7 +1238,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/error-detective.md",
+      "name": "error-detective",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "expo-react-native-expert",
@@ -916,7 +1268,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/expo-react-native-expert.md",
+      "name": "expo-react-native-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "fastapi-developer",
@@ -936,7 +1296,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/fastapi-developer.md",
+      "name": "fastapi-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "fintech-engineer",
@@ -956,7 +1324,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/fintech-engineer.md",
+      "name": "fintech-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "first-principles-thinking",
@@ -976,7 +1352,15 @@
       "Glob",
       "WebFetch",
       "WebSearch"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/10-research-analysis/first-principles-thinking.md",
+      "name": "first-principles-thinking",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "fitness-app-architect",
@@ -997,7 +1381,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/fitness-app-architect.md",
+      "name": "fitness-app-architect",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "fullstack-developer",
@@ -1018,7 +1410,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/01-core-development/fullstack-developer.md",
+      "name": "fullstack-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "game-developer",
@@ -1038,7 +1438,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/game-developer.md",
+      "name": "game-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "gdpr-ccpa-compliance",
@@ -1058,7 +1466,15 @@
       "Glob",
       "WebFetch",
       "WebSearch"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/gdpr-ccpa-compliance.md",
+      "name": "gdpr-ccpa-compliance",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "git-workflow-manager",
@@ -1079,7 +1495,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/git-workflow-manager.md",
+      "name": "git-workflow-manager",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "golang-pro",
@@ -1099,7 +1523,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/golang-pro.md",
+      "name": "golang-pro",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "growth-loops",
@@ -1120,7 +1552,15 @@
       "Grep",
       "WebFetch",
       "WebSearch"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/growth-loops.md",
+      "name": "growth-loops",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "hipaa-compliance",
@@ -1139,7 +1579,15 @@
       "Glob",
       "WebFetch",
       "WebSearch"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/hipaa-compliance.md",
+      "name": "hipaa-compliance",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "iot-engineer",
@@ -1159,7 +1607,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/iot-engineer.md",
+      "name": "iot-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "it-ops-orchestrator",
@@ -1181,7 +1637,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/09-meta-orchestration/it-ops-orchestrator.md",
+      "name": "it-ops-orchestrator",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "java-architect",
@@ -1201,7 +1665,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/java-architect.md",
+      "name": "java-architect",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "javascript-pro",
@@ -1221,7 +1693,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/javascript-pro.md",
+      "name": "javascript-pro",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "knowledge-synthesizer",
@@ -1241,7 +1721,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/09-meta-orchestration/knowledge-synthesizer.md",
+      "name": "knowledge-synthesizer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "kotlin-specialist",
@@ -1261,7 +1749,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/kotlin-specialist.md",
+      "name": "kotlin-specialist",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "kubernetes-specialist",
@@ -1281,7 +1777,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/kubernetes-specialist.md",
+      "name": "kubernetes-specialist",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "landing-page-copywriter",
@@ -1304,7 +1808,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/landing-page-copywriter.md",
+      "name": "landing-page-copywriter",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "laravel-specialist",
@@ -1324,7 +1836,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/laravel-specialist.md",
+      "name": "laravel-specialist",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "launch-readiness-auditor",
@@ -1344,7 +1864,15 @@
       "Glob",
       "Bash"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/launch-readiness-auditor.md",
+      "name": "launch-readiness-auditor",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "legacy-modernizer",
@@ -1365,7 +1893,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/legacy-modernizer.md",
+      "name": "legacy-modernizer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "legal-advisor",
@@ -1386,7 +1922,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/legal-advisor.md",
+      "name": "legal-advisor",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "license-engineer",
@@ -1407,7 +1951,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/license-engineer.md",
+      "name": "license-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "llm-architect",
@@ -1427,7 +1979,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/05-data-ai/llm-architect.md",
+      "name": "llm-architect",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "m365-admin",
@@ -1448,7 +2008,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/m365-admin.md",
+      "name": "m365-admin",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "machine-learning-engineer",
@@ -1469,7 +2037,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/05-data-ai/machine-learning-engineer.md",
+      "name": "machine-learning-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "market-researcher",
@@ -1489,7 +2065,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/10-research-analysis/market-researcher.md",
+      "name": "market-researcher",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "mcp-developer",
@@ -1509,7 +2093,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/mcp-developer.md",
+      "name": "mcp-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "meeting-notes-synthesizer",
@@ -1529,7 +2121,15 @@
       "Edit",
       "Glob",
       "Grep"
-    ]
+    ],
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/meeting-notes-synthesizer.md",
+      "name": "meeting-notes-synthesizer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "memory-curator",
@@ -1549,7 +2149,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/09-meta-orchestration/memory-curator.md",
+      "name": "memory-curator",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "microservices-architect",
@@ -1569,7 +2177,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/01-core-development/microservices-architect.md",
+      "name": "microservices-architect",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "mobile-app-developer",
@@ -1590,7 +2206,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/mobile-app-developer.md",
+      "name": "mobile-app-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "mobile-developer",
@@ -1610,7 +2234,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/01-core-development/mobile-developer.md",
+      "name": "mobile-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "multi-agent-coordinator",
@@ -1631,7 +2263,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/09-meta-orchestration/multi-agent-coordinator.md",
+      "name": "multi-agent-coordinator",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "nextjs-developer",
@@ -1651,7 +2291,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/nextjs-developer.md",
+      "name": "nextjs-developer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "nlp-engineer",
@@ -1671,7 +2319,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/05-data-ai/nlp-engineer.md",
+      "name": "nlp-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "node-specialist",
@@ -1691,7 +2347,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/node-specialist.md",
+      "name": "node-specialist",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "payment-integration",
@@ -1712,7 +2376,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/payment-integration.md",
+      "name": "payment-integration",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "penetration-tester",
@@ -1731,7 +2403,15 @@
       "Glob",
       "Bash"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/penetration-tester.md",
+      "name": "penetration-tester",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "performance-monitor",
@@ -1751,7 +2431,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/09-meta-orchestration/performance-monitor.md",
+      "name": "performance-monitor",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "php-pro",
@@ -1771,7 +2459,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/php-pro.md",
+      "name": "php-pro",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "platform-engineer",
@@ -1791,7 +2487,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/platform-engineer.md",
+      "name": "platform-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "postgres-pro",
@@ -1811,7 +2515,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/05-data-ai/postgres-pro.md",
+      "name": "postgres-pro",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "powershell-5-1-expert",
@@ -1831,7 +2543,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/powershell-5.1-expert.md",
+      "name": "powershell-5.1-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "powershell-7-expert",
@@ -1851,7 +2571,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/powershell-7-expert.md",
+      "name": "powershell-7-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "powershell-module-architect",
@@ -1872,7 +2600,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/powershell-module-architect.md",
+      "name": "powershell-module-architect",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "powershell-security-hardening",
@@ -1894,7 +2630,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/powershell-security-hardening.md",
+      "name": "powershell-security-hardening",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "powershell-ui-architect",
@@ -1915,7 +2659,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/powershell-ui-architect.md",
+      "name": "powershell-ui-architect",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "product-manager",
@@ -1937,7 +2689,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/product-manager.md",
+      "name": "product-manager",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "production-debugger",
@@ -1955,7 +2715,15 @@
       "Grep",
       "Glob"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/production-debugger.md",
+      "name": "production-debugger",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "project-idea-validator",
@@ -1978,7 +2746,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/10-research-analysis/project-idea-validator.md",
+      "name": "project-idea-validator",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "project-manager",
@@ -1999,7 +2775,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/project-manager.md",
+      "name": "project-manager",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "python-pro",
@@ -2019,7 +2803,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/python-pro.md",
+      "name": "python-pro",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "qa-expert",
@@ -2037,7 +2829,15 @@
       "Glob",
       "Bash"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/qa-expert.md",
+      "name": "qa-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "quant-analyst",
@@ -2058,7 +2858,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/quant-analyst.md",
+      "name": "quant-analyst",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "rails-expert",
@@ -2078,7 +2886,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/rails-expert.md",
+      "name": "rails-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "react-specialist",
@@ -2098,7 +2914,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/react-specialist.md",
+      "name": "react-specialist",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "readme-generator",
@@ -2121,7 +2945,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/readme-generator.md",
+      "name": "readme-generator",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "refactoring-specialist",
@@ -2141,7 +2973,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/refactoring-specialist.md",
+      "name": "refactoring-specialist",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "reinforcement-learning-engineer",
@@ -2162,7 +3002,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/05-data-ai/reinforcement-learning-engineer.md",
+      "name": "reinforcement-learning-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "research-analyst",
@@ -2182,7 +3030,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/10-research-analysis/research-analyst.md",
+      "name": "research-analyst",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "risk-manager",
@@ -2202,7 +3058,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/risk-manager.md",
+      "name": "risk-manager",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "rust-engineer",
@@ -2222,7 +3086,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/rust-engineer.md",
+      "name": "rust-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "sales-engineer",
@@ -2243,7 +3115,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/sales-engineer.md",
+      "name": "sales-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "scrum-master",
@@ -2264,7 +3144,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/scrum-master.md",
+      "name": "scrum-master",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "search-specialist",
@@ -2283,7 +3171,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/10-research-analysis/search-specialist.md",
+      "name": "search-specialist",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "security-engineer",
@@ -2303,7 +3199,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/security-engineer.md",
+      "name": "security-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "seo-specialist",
@@ -2322,7 +3226,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/seo-specialist.md",
+      "name": "seo-specialist",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "session-historian",
@@ -2341,7 +3253,15 @@
       "Glob",
       "Bash"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/session-historian.md",
+      "name": "session-historian",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "slack-expert",
@@ -2363,7 +3283,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/slack-expert.md",
+      "name": "slack-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "spring-boot-engineer",
@@ -2384,7 +3312,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/spring-boot-engineer.md",
+      "name": "spring-boot-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "sql-pro",
@@ -2404,7 +3340,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/sql-pro.md",
+      "name": "sql-pro",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "sre-engineer",
@@ -2424,7 +3368,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/sre-engineer.md",
+      "name": "sre-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "swift-expert",
@@ -2444,7 +3396,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/swift-expert.md",
+      "name": "swift-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "symfony-specialist",
@@ -2464,7 +3424,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/symfony-specialist.md",
+      "name": "symfony-specialist",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "task-distributor",
@@ -2484,7 +3452,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/09-meta-orchestration/task-distributor.md",
+      "name": "task-distributor",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "technical-writer",
@@ -2506,7 +3482,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/technical-writer.md",
+      "name": "technical-writer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "terraform-engineer",
@@ -2526,7 +3510,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/terraform-engineer.md",
+      "name": "terraform-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "terragrunt-expert",
@@ -2546,7 +3538,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/terragrunt-expert.md",
+      "name": "terragrunt-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "tooling-engineer",
@@ -2566,7 +3566,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/tooling-engineer.md",
+      "name": "tooling-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "trend-analyst",
@@ -2586,7 +3594,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/10-research-analysis/trend-analyst.md",
+      "name": "trend-analyst",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "typescript-pro",
@@ -2607,7 +3623,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/typescript-pro.md",
+      "name": "typescript-pro",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "ui-ux-tester",
@@ -2630,7 +3654,15 @@
       "Grep",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/ui-ux-tester.md",
+      "name": "ui-ux-tester",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "ux-researcher",
@@ -2650,7 +3682,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/ux-researcher.md",
+      "name": "ux-researcher",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "vue-expert",
@@ -2670,7 +3710,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/02-language-specialists/vue-expert.md",
+      "name": "vue-expert",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "webhook-engineer",
@@ -2690,7 +3738,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/01-core-development/webhook-engineer.md",
+      "name": "webhook-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "websocket-engineer",
@@ -2710,7 +3766,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/01-core-development/websocket-engineer.md",
+      "name": "websocket-engineer",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "windows-infra-admin",
@@ -2732,7 +3796,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/03-infrastructure/windows-infra-admin.md",
+      "name": "windows-infra-admin",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "wordpress-master",
@@ -2754,7 +3826,15 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "sonnet"
+    "model": "sonnet",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/wordpress-master.md",
+      "name": "wordpress-master",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "workflow-orchestrator",
@@ -2774,7 +3854,15 @@
       "Glob",
       "Grep"
     ],
-    "model": "inherit"
+    "model": "inherit",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/09-meta-orchestration/workflow-orchestrator.md",
+      "name": "workflow-orchestrator",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   },
   {
     "slug": "x-api-integration",
@@ -2796,6 +3884,14 @@
       "WebFetch",
       "WebSearch"
     ],
-    "model": "haiku"
+    "model": "haiku",
+    "origin": {
+      "repo": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/07-specialized-domains/x-api-integration.md",
+      "name": "x-api-integration",
+      "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+      "license": "MIT",
+      "match": "high"
+    }
   }
 ]

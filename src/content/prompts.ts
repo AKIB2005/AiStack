@@ -1,4 +1,4 @@
-import type { PromptResource } from "./types";
+import type { Origin, PromptResource } from "./types";
 import { PACKS } from "./packs.generated";
 
 const AGENTS = ["Claude Code", "Cursor", "Codex", "v0"];
@@ -277,7 +277,7 @@ Keep the visual design the same. Add a test that drives it with the keyboard onl
   }),
 ];
 
-interface PackPrompt { slug: string; title: string; summary: string; category: string; tags: string[]; featured?: boolean; prompt: string }
+interface PackPrompt { slug: string; title: string; summary: string; category: string; tags: string[]; featured?: boolean; prompt: string; origin?: Origin }
 
 const OWN_SLUGS = new Set(OWN.map((x) => x.slug));
 
@@ -286,5 +286,5 @@ export const PROMPTS: PromptResource[] = [
   ...OWN,
   ...(PACKS.prompts as PackPrompt[])
     .filter((x) => !OWN_SLUGS.has(x.slug))
-    .map((x) => p({ slug: x.slug, title: x.title, summary: x.summary, category: x.category, tags: x.tags ?? [], featured: x.featured, added: "2026-12-19", prompt: x.prompt })),
+    .map((x) => p({ slug: x.slug, title: x.title, summary: x.summary, category: x.category, tags: x.tags ?? [], featured: x.featured, added: "2026-12-19", prompt: x.prompt, origin: x.origin })),
 ];

@@ -35,6 +35,26 @@ export interface KindInfo {
   categories: Category[];
 }
 
+/**
+ * Where an imported item came from. Kept for our own records (attribution,
+ * updates, license checks); never shown on the site. Absent for AiStack originals.
+ */
+export interface Origin {
+  /** Upstream repository URL. */
+  repo: string;
+  /** File path inside the upstream repository. */
+  path?: string | null;
+  /** The item's name upstream, before any renaming. */
+  name?: string | null;
+  /** Upstream commit the item was imported from. */
+  commit?: string | null;
+  license: string;
+  /** Upstream page for directory entries (e.g. an MCP server's repo). */
+  url?: string;
+  /** How confidently the import was matched to the upstream file. */
+  match?: "high" | "medium" | "low";
+}
+
 interface Base {
   kind: Kind;
   slug: string;
@@ -48,6 +68,7 @@ interface Base {
   /** ISO date the item was added upstream or here. */
   added: string;
   featured?: boolean;
+  origin?: Origin;
 }
 
 export interface ComponentResource extends Base {

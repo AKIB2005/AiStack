@@ -27,12 +27,12 @@ import { HtmlPreview } from "@/components/html-preview";
 import { agentInstall } from "@/content/agents";
 import { ruleInstall } from "@/content/rules";
 import { PageShell } from "@/components/page-shell";
+import { BackButton } from "@/components/back-button";
 import { CodeBlock } from "@/components/code-block";
 import { CopyButton } from "@/components/copy-button";
 import { ResourceCard } from "@/components/resource-card";
-import { SourceAvatar, Tag } from "@/components/badges";
+import { Tag } from "@/components/badges";
 import { Thumb } from "@/components/thumb";
-import { Icon } from "@/lib/icons";
 
 export function generateStaticParams() {
   return ALL.map((r) => ({ kind: r.kind, slug: r.slug }));
@@ -50,7 +50,6 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
   const r = kind && getResource(kind.id, slug);
   if (!kind || !r) notFound();
   const cat = getCategory(kind.id, r.category);
-  const source = SOURCES[r.source];
   const related = listResources(kind.id, r.category)
     .filter((x) => x.slug !== r.slug)
     .sort((a, b) => Number(!!b.featured) - Number(!!a.featured))
@@ -61,6 +60,7 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
     <PageShell>
       <div className="grid gap-4 xl:grid-cols-[1fr_300px]">
         <article className="min-w-0 space-y-4">
+          <BackButton fallbackHref={`/${kind.id}/category/${r.category}`} />
           <header className="rounded-xl border border-line bg-surface p-5 sm:p-6">
             <nav aria-label="Breadcrumb" className="mb-3 text-sm text-dim">
               <Link href={`/${kind.id}`} className="hover:text-fg">{kind.name}</Link>
@@ -69,6 +69,11 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
             </nav>
             <h1 className="text-3xl font-black tracking-tight sm:text-4xl">{r.title}</h1>
             <p className="mt-2 max-w-2xl text-dim sm:text-lg">{r.summary}</p>
+            {r.kind === "mcp" && r.url?.startsWith("http") && (
+              <a href={r.url} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-brand hover:underline">
+                Official page <ExternalLink className="size-3.5" />
+              </a>
+            )}
             <div className="mt-3 flex flex-wrap gap-0.5">
               {r.tags.map((t) => (
                 <Tag key={t} tag={t} />
@@ -85,39 +90,6 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
         </article>
 
         <aside className="space-y-4">
-          <section className="rounded-xl border border-line bg-surface p-4">
-            <div className="flex items-center gap-3">
-              <SourceAvatar source={r.source} />
-              <div>
-                <div className="font-bold">{source.name}</div>
-                <div className="text-xs text-dim">{source.license}</div>
-              </div>
-            </div>
-            <p className="mt-3 text-sm text-dim">{source.note}</p>
-            <dl className="mt-4 space-y-2 text-sm">
-              <Row label="Type">{kind.singular}</Row>
-              <Row label="Category">
-                <Link href={`/${kind.id}/category/${r.category}`} className="inline-flex items-center gap-1 text-brand hover:underline">
-                  <Icon name={cat?.icon ?? "Square"} className="size-3.5" /> {cat?.name}
-                </Link>
-              </Row>
-              {r.kind === "components" && <Row label="Styling">{r.styling === "inline" ? "Self-contained" : r.styling === "css" ? "CSS" : "Tailwind"}</Row>}
-              {r.kind === "mcp" && r.transport && <Row label="Transport">{r.transport === "http" ? "Remote (HTTP)" : "Local (stdio)"}</Row>}
-              {r.kind === "rules" && <Row label="File">{r.filename}</Row>}
-              {r.kind === "agents" && r.model && <Row label="Model">{r.model}</Row>}
-              {r.kind === "skills" && <Row label="Author">{r.author}</Row>}
-              <Row label="Added">{r.added}</Row>
-            </dl>
-            {r.url && (
-              <a
-                href={r.url}
-                className="mt-4 flex items-center justify-center gap-1.5 rounded-lg border border-line py-2 text-sm font-medium hover:border-subtle"
-                {...(r.url.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})}
-              >
-                {r.url.startsWith("http") ? <>{r.source === "community" ? "Official page" : `View on ${source.name}`} <ExternalLink className="size-3.5" /></> : "Learn more"}
-              </a>
-            )}
-          </section>
           <AgentHint r={r} />
         </aside>
       </div>
@@ -136,14 +108,6 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
   );
 }
 
-function Row({ label, children }: { label: string; children: React.ReactNode }) {
-  return (
-    <div className="flex justify-between gap-3">
-      <dt className="text-dim">{label}</dt>
-      <dd className="text-right font-medium">{children}</dd>
-    </div>
-  );
-}
 
 function Section({ title, children, action }: { title: string; children: React.ReactNode; action?: React.ReactNode }) {
   return (
