@@ -6,6 +6,7 @@ import { toCard } from "@/content/card";
 import { COLLECTIONS, collectionItems } from "@/content/collections";
 import { CopyButton } from "@/components/copy-button";
 import { Greeting } from "@/components/greeting";
+import { GlowPanel } from "@/components/glow-panel";
 import { PageShell } from "@/components/page-shell";
 import { ResourceCard } from "@/components/resource-card";
 import { Icon } from "@/lib/icons";
@@ -24,23 +25,13 @@ export default function HomePage() {
 
   return (
     <PageShell>
-      <section className="relative mb-8 overflow-hidden rounded-2xl border border-line bg-surface p-6 sm:p-8">
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background:
-              "radial-gradient(50% 90% at 100% 0%, color-mix(in oklab, #7c3aed 14%, transparent), transparent 70%), radial-gradient(40% 80% at 0% 100%, color-mix(in oklab, #3b82f6 12%, transparent), transparent 70%)",
-          }}
-        />
-        <div className="relative">
-          <Greeting />
-          <p className="mt-2 max-w-xl text-dim">
-            What are you building today? Pick a collection below, or press{" "}
-            <kbd className="rounded border border-line bg-surface-2 px-1.5 font-mono text-xs">/</kbd> to search everything.
-          </p>
-        </div>
-      </section>
+      <GlowPanel className="mb-8 rounded-2xl border border-line bg-surface p-6 sm:p-8">
+        <Greeting />
+        <p className="mt-2 text-dim lg:whitespace-nowrap">
+          What are you building today? Pick a collection below, or press{" "}
+          <kbd className="rounded border border-line bg-surface-2 px-1.5 font-mono text-xs">/</kbd> to search everything.
+        </p>
+      </GlowPanel>
 
       <div className="space-y-10">
         {COLLECTIONS.map((c) => {
