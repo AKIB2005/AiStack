@@ -11,7 +11,7 @@ import { LivePreview } from "./live-preview";
  */
 export function CardPreview({ slug, preview }: { slug: string; preview: Preview }) {
   if (preview.type === "text") return <TextPreview {...preview} />;
-  return <VisualPreview slug={slug} kind={preview.type} />;
+  return <VisualPreview slug={slug} kind={preview.type} page={preview.type === "html" && preview.page} />;
 }
 
 function useNearViewport<T extends HTMLElement>() {
@@ -43,8 +43,11 @@ function useDarkMode() {
 /** Demos are designed for roughly 640×400; the card shows them scaled down. */
 const STAGE_W = 640;
 const STAGE_H = 400;
+/** Full-width page sections render at desktop width, then scale down like a screenshot. */
+const PAGE_W = 1280;
+const PAGE_H = 800;
 
-function VisualPreview({ slug, kind }: { slug: string; kind: "live" | "html" }) {
+function VisualPreview({ slug, kind, page }: { slug: string; kind: "live" | "html"; page?: boolean }) {
   const [ref, near] = useNearViewport<HTMLDivElement>();
   const [scale, setScale] = useState(0.6);
   const dark = useDarkMode();
@@ -52,10 +55,10 @@ function VisualPreview({ slug, kind }: { slug: string; kind: "live" | "html" }) 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const ro = new ResizeObserver(([entry]) => setScale(Math.min(1, entry.contentRect.width / STAGE_W)));
+    const ro = new ResizeObserver(([entry]) => setScale(Math.min(1, entry.contentRect.width / (page ? PAGE_W : STAGE_W))));
     ro.observe(el);
     return () => ro.disconnect();
-  }, [ref]);
+  }, [ref, page]);
 
   return (
     <div
@@ -64,7 +67,17 @@ function VisualPreview({ slug, kind }: { slug: string; kind: "live" | "html" }) 
       style={{ backgroundImage: "radial-gradient(var(--line) 1px, transparent 1px)", backgroundSize: "16px 16px" }}
     >
       {near &&
-        (kind === "html" ? (
+        (kind === "html" && page ? (
+          <iframe
+            title="Preview"
+            src={`/preview/elements/${slug}/${dark ? "dark" : "light"}`}
+            sandbox=""
+            loading="lazy"
+            tabIndex={-1}
+            className="absolute left-0 top-0 origin-top-left border-0"
+            style={{ width: PAGE_W, height: PAGE_H, transform: `scale(${scale})` }}
+          />
+        ) : kind === "html" ? (
           <iframe
             title="Preview"
             src={`/preview/elements/${slug}/${dark ? "dark" : "light"}`}

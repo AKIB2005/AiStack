@@ -34,7 +34,7 @@ never the upstream name.
   - `@/lib/utils` exports `cn` (clsx + tailwind-merge).
   - shadcn/ui base components exist at `@/components/ui/<name>` (button, card, input, textarea, tooltip, avatar, dialog, dropdown-menu, popover, tabs, badge, scroll-area, collapsible, hover-card, select, separator, skeleton, switch, accordion, ...). Rewrite upstream `@/components/ui/x` or `@/registry/.../ui/x` to these.
   - Another component of the same pack: `@/registry/aistack/<pack>/<slug>`.
-  - Installed npm packages you may use: react, motion (`motion/react`), lucide-react, class-variance-authority, radix-ui and `@radix-ui/react-*` (slot, icons, accordion, dialog, dropdown-menu, tooltip, popover), react-use-measure, canvas-confetti, cobe, rough-notation, use-stick-to-bottom, react-markdown, remark-gfm, remark-breaks, shiki, marked, next-themes, @phosphor-icons/react, @headlessui/react, sonner, vaul, cmdk, embla-carousel-react, recharts, input-otp, react-day-picker, zod, @hugeicons/core-free-icons. **Do not run pnpm/npm install.** Skip a component that needs anything else, and list it in your report.
+  - Installed npm packages you may use: react, motion (`motion/react`), lucide-react, class-variance-authority, radix-ui and `@radix-ui/react-*` (slot, icons, accordion, dialog, dropdown-menu, tooltip, popover), react-use-measure, canvas-confetti, cobe, rough-notation, use-stick-to-bottom, react-markdown, remark-gfm, remark-breaks, shiki, marked, next-themes, @phosphor-icons/react, @headlessui/react, sonner, vaul, cmdk, embla-carousel-react, recharts, input-otp, react-day-picker, zod, @hugeicons/core-free-icons, ai, streamdown (+ @streamdown/code, @streamdown/math, @streamdown/mermaid), @xyflow/react, @radix-ui/react-use-controllable-state, react-jsx-parser, @remixicon/react, tailwind-variants, date-fns, @radix-ui/react-{radio-group,label,toggle-group,tabs,select,switch,checkbox,slider,scroll-area,avatar,hover-card,collapsible}, @tanstack/react-table, @base-ui/react, @dnd-kit/{core,sortable,utilities}. **Do not run pnpm/npm install.** Skip a component that needs anything else, and list it in your report.
   - `next/link` and `next/image` are fine.
 - Tailwind CSS v4 utility classes and the shadcn theme tokens (`bg-background`, `text-foreground`, `text-muted-foreground`, `bg-primary`, `border-border`, ...) are available.
 - Custom keyframes/animation utilities: put them on the item in the pack JSON as `cssVars` and `css` in the shadcn registry-item format, e.g.
@@ -46,10 +46,11 @@ never the upstream name.
 
 ## Item JSON shapes
 
-All kinds: `slug`, `title`, `summary` (one or two plain sentences), `category`, `tags` (2–5 short lowercase words), optional `featured: true` (at most ~5 per pack, the best ones).
+All kinds: `slug`, `title`, `summary` (one or two plain sentences), `category`, `tags` (2–5 short lowercase words), optional `featured: true` (at most ~5 per pack, the best ones), and **`origin`** (required for every imported item, never shown on the site): `{ "repo": "https://github.com/owner/name", "path": "path/of/the/upstream/file", "name": "upstream name before renaming", "commit": "<git rev-parse HEAD of the clone>", "license": "MIT" }`.
 
 - **components**: `+ cssVars?, css?`. For pure HTML/CSS snippets instead: `+ html, cssCode` (no .tsx, no demo file; the page renders them in an iframe).
 - **prompts**: `+ prompt` (full text; placeholders as `{{name}}`).
+- Existing data is in `src/content/data/<kind>/*.json`; read them to avoid duplicating items that are already on the site (same name or same purpose).
 - **rules**: `+ content` (full markdown), `filename` (`CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.github/copilot-instructions.md`, or `.cursor/rules/<x>.mdc`).
 - **agents**: `+ content` (the full agent file, YAML frontmatter with `name` and `description` + body), `tools?` (string[]), `model?`.
 - **skills**: `+ skillMd` (full SKILL.md with frontmatter), `files?` (`[{ "path": "scripts/x.py", "content": "..." }]`, text files only, keep under ~10 files and ~200 KB total).

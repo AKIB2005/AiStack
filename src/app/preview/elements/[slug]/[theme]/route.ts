@@ -18,7 +18,7 @@ export async function GET(_req: Request, { params }: RouteContext<"/preview/elem
   const dark = theme === "dark";
   const doc = `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
 html,body{height:100%;margin:0}
-body{display:flex;align-items:center;justify-content:center;font-family:ui-sans-serif,system-ui,sans-serif;background:${dark ? "#151517" : "#ffffff"};color:${dark ? "#f4f4f5" : "#1c1917"};overflow:hidden}
+body{${el.category === "blocks" ? "display:block;" : "display:flex;align-items:center;justify-content:center;"}font-family:ui-sans-serif,system-ui,sans-serif;background:${dark ? "#151517" : "#ffffff"};color:${dark ? "#f4f4f5" : "#1c1917"};overflow:hidden}
 ${el.cssCode ?? ""}
 </style></head><body>${el.html}</body></html>`;
   return new Response(doc, { headers: { "Content-Type": "text/html; charset=utf-8", ...CDN_CACHE } });

@@ -21,6 +21,7 @@ import {
 import { toCard } from "@/content/card";
 import { COMPONENT_DOCS, REGISTRY_SOURCES } from "@/registry/generated";
 import { Markdown } from "@/components/markdown";
+import { installedName } from "@/lib/install-name";
 import { LivePreview } from "@/components/live-preview";
 import { HtmlPreview } from "@/components/html-preview";
 import { agentInstall } from "@/content/agents";
@@ -176,8 +177,8 @@ function ComponentBody({ r, categoryIcon }: { r: ComponentResource; categoryIcon
     <>
       <Section title="Preview">
         {r.html != null ? (
-          <div className="h-[280px] overflow-hidden rounded-lg border border-line">
-            <HtmlPreview html={r.html} css={r.cssCode ?? ""} className="h-full" />
+          <div className={`${r.category === "blocks" ? "h-[600px]" : "h-[280px]"} overflow-hidden rounded-lg border border-line`}>
+            <HtmlPreview html={r.html} css={r.cssCode ?? ""} className="h-full" page={r.category === "blocks"} />
           </div>
         ) : r.localId ? (
           <div
@@ -232,13 +233,13 @@ function ComponentBody({ r, categoryIcon }: { r: ComponentResource; categoryIcon
       {r.localId && COMPONENT_DOCS[r.localId] && (
         <Section title="Docs">
           {/* The first paragraph repeats the summary shown in the header. */}
-          <Markdown source={COMPONENT_DOCS[r.localId].replace(/^[^#]*?(?=###)/, "")} />
+          <Markdown source={COMPONENT_DOCS[r.localId].replace(/^[^#]*?(?=###)/, "").replaceAll(`@/components/ui/${r.localId}"`, `@/components/ui/${installedName(r.localId)}"`)} />
         </Section>
       )}
 
       {local && (
         <Section title="Code">
-          <CodeBlock code={local.code} title={`components/ui/${local.file}`} maxHeight={520} />
+          <CodeBlock code={local.code} title={`components/ui/${installedName(r.localId!)}${local.file.slice(local.file.lastIndexOf("."))}`} maxHeight={520} />
         </Section>
       )}
     </>
@@ -297,12 +298,21 @@ function SkillBody({ r }: { r: SkillResource }) {
           {r.files && r.files.length > 0 && (
             <div className="mt-4 space-y-2">
               <h3 className="text-sm font-semibold">Other files ({r.files.length})</h3>
-              {r.files.map((f) => (
-                <details key={f.path} className="rounded-lg border border-line">
-                  <summary className="cursor-pointer px-3 py-2 font-mono text-xs text-dim hover:text-fg">{f.path}</summary>
-                  <CodeBlock code={f.content} title={f.path} wrap maxHeight={480} className="m-2" />
-                </details>
-              ))}
+              <ul className="divide-y divide-line rounded-lg border border-line">
+                {r.files.map((f) => (
+                  <li key={f.path}>
+                    <a
+                      href={`/raw/skills/${r.slug}/${f.path}`}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="flex items-center justify-between gap-3 px-3 py-2 font-mono text-xs text-dim hover:text-fg"
+                    >
+                      <span className="truncate">{f.path}</span>
+                      {f.bytes !== undefined && <span className="shrink-0 text-subtle">{(f.bytes / 1024).toFixed(1)} KB</span>}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
           )}
         </Section>

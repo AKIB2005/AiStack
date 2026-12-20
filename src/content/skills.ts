@@ -205,7 +205,7 @@ interface PackSkill {
   tags: string[];
   featured?: boolean;
   skillMd: string;
-  files?: { path: string; content: string }[];
+  files?: { path: string; bytes?: number }[];
   origin?: Origin;
 }
 

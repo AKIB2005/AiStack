@@ -1,0 +1,60 @@
+"use client";
+
+import type { Testimonial } from "@/registry/aistack/smooth/inline-testimonials";
+import InlineTestimonials from "@/registry/aistack/smooth/inline-testimonials";
+import { avatarSrc } from "@/registry/aistack/smooth/scene-art";
+
+const QUOTES = [
+  {
+    quote:
+      "We shipped the new dashboard three weeks early, and nobody had to touch the data layer to do it.",
+    rating: 5,
+  },
+  {
+    quote:
+      "The accessibility defaults meant our audit came back clean on the first try. Rare for a motion-heavy UI.",
+    rating: 5,
+  },
+  {
+    quote:
+      "I reviewed 40 screens in an afternoon. Every transition already behaved the same way.",
+    rating: 4,
+  },
+];
+
+const CAST = [
+  { company: "Northwind", id: "maya", name: "Maya Chen", role: "Head of Product" },
+  { company: "Northwind", id: "tomas", name: "Tomás Rivera", role: "Staff Engineer" },
+  { company: "Brightline", id: "ines", name: "Inès Laurent", role: "Design Lead" },
+];
+
+const TESTIMONIALS: Testimonial[] = CAST.map((person, index) => ({
+  avatar: avatarSrc(person.name),
+  id: person.id,
+  name: person.name,
+  quote: QUOTES[index].quote,
+  rating: QUOTES[index].rating,
+  role: `${person.role}, ${person.company}`,
+}));
+
+const [lead, engineer, reviewer] = CAST;
+
+const STORY = `The brief was small: make the dashboard feel fast. {{${lead.id}}} ruled out a rewrite, so the team replaced the interaction layer instead. {{${engineer.id}}} took the accessibility pass, and by the time {{${reviewer.id}}} reviewed it, only copy tweaks were left.`;
+
+export default function InlineTestimonialsDemo() {
+  return (
+    <div className="flex min-h-[22rem] w-full items-center justify-center py-6">
+      <div className="flex w-full max-w-xl flex-col gap-4">
+        <span className="font-medium text-[11px] text-muted-foreground uppercase tracking-[0.14em]">
+          Case study
+        </span>
+
+        <InlineTestimonials
+          className="text-lg leading-8"
+          testimonials={TESTIMONIALS}
+          text={STORY}
+        />
+      </div>
+    </div>
+  );
+}

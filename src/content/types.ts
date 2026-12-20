@@ -104,7 +104,7 @@ export interface SkillResource extends Base {
   /** Full SKILL.md for skills we publish; omitted for upstream ones we only link to. */
   skillMd?: string;
   /** Other text files in the skill folder. */
-  files?: { path: string; content: string }[];
+  files?: { path: string; bytes?: number }[];
   author: string;
 }
 

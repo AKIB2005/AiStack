@@ -1,0 +1,42 @@
+### When to use
+
+Animated React component that reveals EXIF and image metadata on hover with smooth panel transitions and Tailwind CSS styling.
+
+### Features
+
+- On-hover metadata panel
+- Smooth entrance animations
+- Custom fields and layout
+- Works with static or dynamic data
+
+### Accessibility
+
+#### ARIA Attributes
+
+| Attribute | Element | Purpose |
+|-----------|---------|---------|
+| `aria-label` | Share button | Provides accessible name "Share" |
+| `aria-label` | Open button | Provides accessible name "Open Metadata Preview" |
+| `aria-label` | Close button | Provides accessible name "Close metadata preview" |
+| `aria-hidden="true"` | Icon SVGs (Share, ChevronUp, CircleX) | Hides decorative icons from screen readers |
+
+#### Screen Reader
+
+- All interactive buttons have descriptive `aria-label` attributes.
+- The metadata table uses semantic `<table>`, `<tbody>`, `<tr>`, and `<td>` elements for structured data.
+- Buttons have visible focus rings via `focus-visible:ring-2` and minimum touch target sizes (`min-h-[44px]`, `min-w-[44px]`).
+
+#### Reduced Motion
+
+This component respects the `prefers-reduced-motion` media query via `useReducedMotion` from Motion. When reduced motion is preferred, the image lift animation, metadata panel entrance blur/spring, and the open/close button blur transitions are all disabled.
+
+### Props
+
+| Name | Type | Description |
+| --- | --- | --- |
+| alt | `string` |  |
+| description | `string` |  |
+| filename | `string` |  |
+| imageSrc (required) | `string` |  |
+| metadata (required) | `ImageMetadata` |  |
+| onShare | `() => void;` |  |

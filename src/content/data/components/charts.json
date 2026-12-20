@@ -1,0 +1,1343 @@
+[
+  {
+    "slug": "chart-area-axes",
+    "title": "Area Chart with Axes",
+    "summary": "An area chart that shows both the X and Y axes with tick labels. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "area",
+      "chart",
+      "axes",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-area-axes.tsx",
+      "name": "chart-area-axes",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-area-default",
+    "title": "Area Chart",
+    "summary": "A simple area chart of monthly visitors with a hover tooltip. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "area",
+      "chart",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-area-default.tsx",
+      "name": "chart-area-default",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-area-gradient",
+    "title": "Gradient Area Chart",
+    "summary": "Two stacked areas filled with soft vertical gradients. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "area",
+      "chart",
+      "gradient",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-area-gradient.tsx",
+      "name": "chart-area-gradient",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-area-icons",
+    "title": "Area Chart with Icon Legend",
+    "summary": "A stacked area chart whose legend shows an icon for each series. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "area",
+      "chart",
+      "icons",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-area-icons.tsx",
+      "name": "chart-area-icons",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-area-interactive",
+    "title": "Interactive Area Chart",
+    "summary": "A 90-day area chart with a time-range select for the last 7, 30 or 90 days. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "area",
+      "chart",
+      "interactive",
+      "recharts"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-area-interactive.tsx",
+      "name": "chart-area-interactive",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-area-legend",
+    "title": "Area Chart with Legend",
+    "summary": "A stacked area chart with a legend under the plot. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "area",
+      "chart",
+      "legend",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-area-legend.tsx",
+      "name": "chart-area-legend",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-area-linear",
+    "title": "Linear Area Chart",
+    "summary": "An area chart drawn with straight segments instead of curves. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "area",
+      "chart",
+      "linear",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-area-linear.tsx",
+      "name": "chart-area-linear",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-area-stacked-expand",
+    "title": "Percentage Area Chart",
+    "summary": "Stacked areas expanded to 100% so you compare each series' share over time. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "area",
+      "chart",
+      "stacked",
+      "expand",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-area-stacked-expand.tsx",
+      "name": "chart-area-stacked-expand",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-area-stacked",
+    "title": "Stacked Area Chart",
+    "summary": "Two series stacked on top of each other as smooth areas. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "area",
+      "chart",
+      "stacked",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-area-stacked.tsx",
+      "name": "chart-area-stacked",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-area-step",
+    "title": "Step Area Chart",
+    "summary": "An area chart drawn as steps, good for values that change in jumps. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "area",
+      "chart",
+      "step",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-area-step.tsx",
+      "name": "chart-area-step",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-bar-active",
+    "title": "Bar Chart with Active Bar",
+    "summary": "A bar chart that highlights one bar with a dashed outline. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "bar",
+      "chart",
+      "active",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-bar-active.tsx",
+      "name": "chart-bar-active",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-bar-default",
+    "title": "Bar Chart",
+    "summary": "A simple vertical bar chart of monthly values with a hover tooltip. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "bar",
+      "chart",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-bar-default.tsx",
+      "name": "chart-bar-default",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-bar-horizontal",
+    "title": "Horizontal Bar Chart",
+    "summary": "Bars laid out horizontally, one per month. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "bar",
+      "chart",
+      "horizontal",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-bar-horizontal.tsx",
+      "name": "chart-bar-horizontal",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-bar-interactive",
+    "title": "Interactive Bar Chart",
+    "summary": "A 90-day bar chart with header tabs that switch between two series and show their totals. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "bar",
+      "chart",
+      "interactive",
+      "recharts"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-bar-interactive.tsx",
+      "name": "chart-bar-interactive",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-bar-label-custom",
+    "title": "Bar Chart with Inside Labels",
+    "summary": "Horizontal bars with the category name inside each bar and the value at its end. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "bar",
+      "chart",
+      "custom",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-bar-label-custom.tsx",
+      "name": "chart-bar-label-custom",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-bar-label",
+    "title": "Bar Chart with Labels",
+    "summary": "A bar chart with each value printed above its bar. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "bar",
+      "chart",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-bar-label.tsx",
+      "name": "chart-bar-label",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-bar-mixed",
+    "title": "Multicolor Bar Chart",
+    "summary": "Horizontal bars where every category gets its own color. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "bar",
+      "chart",
+      "mixed",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-bar-mixed.tsx",
+      "name": "chart-bar-mixed",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-bar-multiple",
+    "title": "Grouped Bar Chart",
+    "summary": "Two series shown side by side for each month. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "bar",
+      "chart",
+      "multiple",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-bar-multiple.tsx",
+      "name": "chart-bar-multiple",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-bar-negative",
+    "title": "Bar Chart with Negative Values",
+    "summary": "Bars that go above and below zero, colored by sign. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "bar",
+      "chart",
+      "negative",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-bar-negative.tsx",
+      "name": "chart-bar-negative",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-bar-stacked",
+    "title": "Stacked Bar Chart",
+    "summary": "Two series stacked in each bar, with a legend. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "bar",
+      "chart",
+      "stacked",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-bar-stacked.tsx",
+      "name": "chart-bar-stacked",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-line-default",
+    "title": "Line Chart",
+    "summary": "A simple smooth line chart of monthly values. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "line",
+      "chart",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-line-default.tsx",
+      "name": "chart-line-default",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-line-dots-colors",
+    "title": "Line Chart with Colored Dots",
+    "summary": "A line chart whose dots each take a different color. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "line",
+      "chart",
+      "dots",
+      "colors",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-line-dots-colors.tsx",
+      "name": "chart-line-dots-colors",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-line-dots-custom",
+    "title": "Line Chart with Icon Dots",
+    "summary": "A line chart that draws an icon at every data point. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "line",
+      "chart",
+      "dots",
+      "custom",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-line-dots-custom.tsx",
+      "name": "chart-line-dots-custom",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-line-dots",
+    "title": "Line Chart with Dots",
+    "summary": "A line chart with a dot on every data point. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "line",
+      "chart",
+      "dots",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-line-dots.tsx",
+      "name": "chart-line-dots",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-line-interactive",
+    "title": "Interactive Line Chart",
+    "summary": "A 90-day line chart with header tabs that switch between two series and show their totals. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "line",
+      "chart",
+      "interactive",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-line-interactive.tsx",
+      "name": "chart-line-interactive",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-line-label-custom",
+    "title": "Line Chart with Custom Labels",
+    "summary": "A line chart that labels each point with its category name. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "line",
+      "chart",
+      "custom",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-line-label-custom.tsx",
+      "name": "chart-line-label-custom",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-line-label",
+    "title": "Line Chart with Labels",
+    "summary": "A line chart with each value printed above its point. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "line",
+      "chart",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-line-label.tsx",
+      "name": "chart-line-label",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-line-linear",
+    "title": "Linear Line Chart",
+    "summary": "A line chart drawn with straight segments. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "line",
+      "chart",
+      "linear",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-line-linear.tsx",
+      "name": "chart-line-linear",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-line-multiple",
+    "title": "Multi-Line Chart",
+    "summary": "Two series drawn as separate lines on the same axes. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "line",
+      "chart",
+      "multiple",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-line-multiple.tsx",
+      "name": "chart-line-multiple",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-line-step",
+    "title": "Step Line Chart",
+    "summary": "A line chart drawn as steps. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "line",
+      "chart",
+      "step",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-line-step.tsx",
+      "name": "chart-line-step",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-donut-active",
+    "title": "Donut Chart with Active Slice",
+    "summary": "A donut chart that pulls one slice outward to highlight it. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "donut",
+      "active",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-donut-active.tsx",
+      "name": "chart-pie-donut-active",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-donut-text",
+    "title": "Donut Chart with Center Total",
+    "summary": "A donut chart with the total shown in the middle. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "donut",
+      "text",
+      "recharts"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-donut-text.tsx",
+      "name": "chart-pie-donut-text",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-donut",
+    "title": "Donut Chart",
+    "summary": "A simple donut chart with a hover tooltip. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "donut",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-donut.tsx",
+      "name": "chart-pie-donut",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-interactive",
+    "title": "Interactive Pie Chart",
+    "summary": "A donut chart with a month select that highlights that slice and shows its value in the center. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "interactive",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-interactive.tsx",
+      "name": "chart-pie-interactive",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-label-custom",
+    "title": "Pie Chart with Custom Labels",
+    "summary": "A pie chart with a custom label drawn next to each slice. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "custom",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-label-custom.tsx",
+      "name": "chart-pie-label-custom",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-label-list",
+    "title": "Pie Chart with Inside Labels",
+    "summary": "A pie chart that writes each category name inside its slice. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "list",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-label-list.tsx",
+      "name": "chart-pie-label-list",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-label",
+    "title": "Pie Chart with Labels",
+    "summary": "A pie chart with the value printed beside each slice. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-label.tsx",
+      "name": "chart-pie-label",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-legend",
+    "title": "Pie Chart with Legend",
+    "summary": "A pie chart with a wrapping legend underneath. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "legend",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-legend.tsx",
+      "name": "chart-pie-legend",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-separator-none",
+    "title": "Pie Chart without Separators",
+    "summary": "A pie chart with no gaps or strokes between slices. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "separator",
+      "none",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-separator-none.tsx",
+      "name": "chart-pie-separator-none",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-simple",
+    "title": "Pie Chart",
+    "summary": "A simple pie chart with a hover tooltip. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "simple",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-simple.tsx",
+      "name": "chart-pie-simple",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-pie-stacked",
+    "title": "Stacked Pie Chart",
+    "summary": "Two rings of data, one inside the other, to compare two periods. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "pie",
+      "chart",
+      "stacked",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-pie-stacked.tsx",
+      "name": "chart-pie-stacked",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-default",
+    "title": "Radar Chart",
+    "summary": "A simple radar chart of six monthly values. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-default.tsx",
+      "name": "chart-radar-default",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-dots",
+    "title": "Radar Chart with Dots",
+    "summary": "A radar chart with a dot at each data point. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "dots",
+      "recharts"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-dots.tsx",
+      "name": "chart-radar-dots",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-grid-circle-fill",
+    "title": "Radar Chart with Filled Circle Grid",
+    "summary": "A radar chart on a filled, circular grid. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "grid",
+      "circle",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-grid-circle-fill.tsx",
+      "name": "chart-radar-grid-circle-fill",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-grid-circle-no-lines",
+    "title": "Radar Chart with Circle Grid, No Spokes",
+    "summary": "A radar chart on a circular grid without the radial lines. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "grid",
+      "circle",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-grid-circle-no-lines.tsx",
+      "name": "chart-radar-grid-circle-no-lines",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-grid-circle",
+    "title": "Radar Chart with Circle Grid",
+    "summary": "A radar chart on a circular grid instead of polygons. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "grid",
+      "circle",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-grid-circle.tsx",
+      "name": "chart-radar-grid-circle",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-grid-custom",
+    "title": "Radar Chart with Custom Grid",
+    "summary": "A radar chart with a single custom outer grid ring. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "grid",
+      "custom",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-grid-custom.tsx",
+      "name": "chart-radar-grid-custom",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-grid-fill",
+    "title": "Radar Chart with Filled Grid",
+    "summary": "A radar chart whose polygon grid is filled with color. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "grid",
+      "fill",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-grid-fill.tsx",
+      "name": "chart-radar-grid-fill",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-grid-none",
+    "title": "Radar Chart without Grid",
+    "summary": "A radar chart with the grid hidden, showing only the data shape. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "grid",
+      "none",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-grid-none.tsx",
+      "name": "chart-radar-grid-none",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-icons",
+    "title": "Radar Chart with Icon Legend",
+    "summary": "A two-series radar chart whose legend shows icons. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "icons",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-icons.tsx",
+      "name": "chart-radar-icons",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-label-custom",
+    "title": "Radar Chart with Custom Labels",
+    "summary": "A radar chart whose axis labels show both series' values. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "custom",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-label-custom.tsx",
+      "name": "chart-radar-label-custom",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-legend",
+    "title": "Radar Chart with Legend",
+    "summary": "A two-series radar chart with a legend. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "legend",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-legend.tsx",
+      "name": "chart-radar-legend",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-lines-only",
+    "title": "Outline Radar Chart",
+    "summary": "A radar chart drawn as outlines only, with no fill. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "lines",
+      "only",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-lines-only.tsx",
+      "name": "chart-radar-lines-only",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-multiple",
+    "title": "Multi-Series Radar Chart",
+    "summary": "Two series overlaid on one radar chart. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "multiple",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-multiple.tsx",
+      "name": "chart-radar-multiple",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radar-radius",
+    "title": "Radar Chart with Radius Axis",
+    "summary": "A radar chart that shows a radius axis with its scale. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radar",
+      "chart",
+      "radius",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radar-radius.tsx",
+      "name": "chart-radar-radius",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radial-grid",
+    "title": "Radial Bar Chart with Grid",
+    "summary": "Radial bars over a circular grid. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radial",
+      "chart",
+      "grid",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radial-grid.tsx",
+      "name": "chart-radial-grid",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radial-label",
+    "title": "Radial Bar Chart with Labels",
+    "summary": "Radial bars with the category name written at the start of each bar. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radial",
+      "chart",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radial-label.tsx",
+      "name": "chart-radial-label",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radial-shape",
+    "title": "Radial Progress Chart",
+    "summary": "A single radial bar shaped like a progress ring with the value in the center. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radial",
+      "chart",
+      "shape",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radial-shape.tsx",
+      "name": "chart-radial-shape",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radial-simple",
+    "title": "Radial Bar Chart",
+    "summary": "A simple radial bar chart, one ring per category. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radial",
+      "chart",
+      "simple",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radial-simple.tsx",
+      "name": "chart-radial-simple",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radial-stacked",
+    "title": "Stacked Radial Chart",
+    "summary": "A half-circle gauge with two stacked series and the total in the middle. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radial",
+      "chart",
+      "stacked",
+      "recharts"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radial-stacked.tsx",
+      "name": "chart-radial-stacked",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-radial-text",
+    "title": "Radial Chart with Center Text",
+    "summary": "A radial progress ring with a big number in the middle. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "radial",
+      "chart",
+      "text",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-radial-text.tsx",
+      "name": "chart-radial-text",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-tooltip-advanced",
+    "title": "Chart Tooltip with Totals",
+    "summary": "A stacked bar chart whose tooltip shows each series with units and a total row. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "tooltip",
+      "chart",
+      "advanced",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-tooltip-advanced.tsx",
+      "name": "chart-tooltip-advanced",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-tooltip-default",
+    "title": "Chart Tooltip",
+    "summary": "A stacked bar chart with the default tooltip: label, color dots and values. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "tooltip",
+      "chart",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-tooltip-default.tsx",
+      "name": "chart-tooltip-default",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-tooltip-formatter",
+    "title": "Chart Tooltip with Formatter",
+    "summary": "A stacked bar chart whose tooltip formats values with a custom formatter. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "tooltip",
+      "chart",
+      "formatter",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-tooltip-formatter.tsx",
+      "name": "chart-tooltip-formatter",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-tooltip-icons",
+    "title": "Chart Tooltip with Icons",
+    "summary": "A stacked bar chart whose tooltip shows an icon for each series. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "tooltip",
+      "chart",
+      "icons",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-tooltip-icons.tsx",
+      "name": "chart-tooltip-icons",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-tooltip-indicator-line",
+    "title": "Chart Tooltip with Line Indicator",
+    "summary": "A stacked bar chart whose tooltip marks series with a thin line. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "tooltip",
+      "chart",
+      "indicator",
+      "line",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-tooltip-indicator-line.tsx",
+      "name": "chart-tooltip-indicator-line",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-tooltip-indicator-none",
+    "title": "Chart Tooltip without Indicator",
+    "summary": "A stacked bar chart whose tooltip hides the color indicator. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "tooltip",
+      "chart",
+      "indicator",
+      "none",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-tooltip-indicator-none.tsx",
+      "name": "chart-tooltip-indicator-none",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-tooltip-label-custom",
+    "title": "Chart Tooltip with Custom Label",
+    "summary": "A stacked bar chart whose tooltip uses a custom label from the chart config. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "tooltip",
+      "chart",
+      "custom",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-tooltip-label-custom.tsx",
+      "name": "chart-tooltip-label-custom",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-tooltip-label-formatter",
+    "title": "Chart Tooltip with Date Label",
+    "summary": "A stacked bar chart whose tooltip formats the label as a full date. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "tooltip",
+      "chart",
+      "formatter",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-tooltip-label-formatter.tsx",
+      "name": "chart-tooltip-label-formatter",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chart-tooltip-label-none",
+    "title": "Chart Tooltip without Label",
+    "summary": "A stacked bar chart whose tooltip hides the label row. Colors come from your theme's chart variables.",
+    "category": "data-display",
+    "tags": [
+      "tooltip",
+      "chart",
+      "none",
+      "recharts"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/charts/chart-tooltip-label-none.tsx",
+      "name": "chart-tooltip-label-none",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  }
+]

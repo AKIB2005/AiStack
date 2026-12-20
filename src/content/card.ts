@@ -26,7 +26,7 @@ export interface CardData {
 
 export type CardPreview =
   | { type: "live" }
-  | { type: "html" }
+  | { type: "html"; page?: boolean }
   | { type: "text"; label: string; body: string; mono: boolean };
 
 /** Drop YAML frontmatter and leading blank lines so previews start with real content. */
@@ -39,7 +39,7 @@ const clip = (text: string, n = 260) => (text.length > n ? text.slice(0, n).trim
 function previewFor(r: Resource): CardPreview {
   switch (r.kind) {
     case "components":
-      return r.html != null ? { type: "html" } : { type: "live" };
+      return r.html != null ? { type: "html", page: r.category === "blocks" } : { type: "live" };
     case "prompts":
       return { type: "text", label: "Prompt", body: clip(r.prompt), mono: false };
     case "skills":

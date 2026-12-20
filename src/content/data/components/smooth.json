@@ -1,0 +1,1546 @@
+[
+  {
+    "slug": "agent-avatar",
+    "title": "Agent Avatar",
+    "summary": "A generative pixel avatar drawn on canvas, unique and stable per seed, with slow color shifts. Good for giving each AI agent a face.",
+    "category": "agent-ui",
+    "tags": [
+      "avatar",
+      "pixel",
+      "canvas",
+      "agent"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/agent-avatar/index.tsx",
+      "name": "agent-avatar",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "orb-face",
+    "title": "Orb Face",
+    "summary": "A cartoon orb whose face shows what the AI is doing: eyes follow the cursor, blink, dart while thinking and show a waveform while it talks.",
+    "category": "agent-ui",
+    "tags": [
+      "orb",
+      "mascot",
+      "state",
+      "voice"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/ai-orb-face/index.tsx",
+      "name": "ai-orb-face",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "voice-orb",
+    "title": "Voice Orb",
+    "summary": "A glowing orb made of layered conic gradients that spins and swells with the assistant's state and live microphone loudness.",
+    "category": "agent-ui",
+    "tags": [
+      "orb",
+      "voice",
+      "gradient",
+      "state"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/siri-orb/index.tsx",
+      "name": "siri-orb",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "marble-orb",
+    "title": "Marble Orb",
+    "summary": "A WebGL sphere with colors marbling inside it on a seamless loop, lit like glass. Pick the palette, speed and light.",
+    "category": "backgrounds",
+    "tags": [
+      "orb",
+      "webgl",
+      "shader",
+      "gradient"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/orb/index.tsx",
+      "name": "orb",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "image-generation-panel",
+    "title": "Image Generation Panel",
+    "summary": "A text-to-image console: a prompt bar and settings, then result tiles that resolve from a pixel mosaic to sharp under a scan line.",
+    "category": "ai-chat",
+    "tags": [
+      "image",
+      "generation",
+      "prompt",
+      "loading"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/image-generation-panel/index.tsx",
+      "name": "image-generation-panel",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "depth-parallax-words",
+    "title": "Depth Parallax Words",
+    "summary": "Words rise in one by one with scale, drift and blur, so the heading reads as layers at different depths.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "reveal",
+      "blur",
+      "depth"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/depth-parallax-words/index.tsx",
+      "name": "depth-parallax-words",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "gravity-letters",
+    "title": "Gravity Letters",
+    "summary": "Letters detach, fall and pile up at the bottom of their box, then fly back into the word when you ask.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "physics",
+      "letters",
+      "playful"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/gravity-letters/index.tsx",
+      "name": "gravity-letters",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "kinetic-type-scroll",
+    "title": "Kinetic Type Scroll",
+    "summary": "Editorial type that scales, tracks and changes weight word by word as the section scrolls past.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "scroll",
+      "typography",
+      "editorial"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/kinetic-type-scroll/index.tsx",
+      "name": "kinetic-type-scroll",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "perspective-text-3d",
+    "title": "Perspective Text 3D",
+    "summary": "Text on a tilted 3D plane whose lines or words separate in depth as you scroll or move the pointer.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "3d",
+      "perspective",
+      "scroll"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/perspective-text-3d/index.tsx",
+      "name": "perspective-text-3d",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "ransom-note",
+    "title": "Ransom Note",
+    "summary": "Text set as cut-out magazine letters in mixed fonts, sizes and angles on paper scraps, laid out from a fixed seed.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "collage",
+      "playful",
+      "letters"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/ransom-note/index.tsx",
+      "name": "ransom-note",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shared-axis-x",
+    "title": "Shared Axis X",
+    "summary": "Cycles through phrases with a horizontal shared-axis move: the old phrase slides out left as the new one slides in from the right.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "rotate",
+      "slide",
+      "transition"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shared-axis-x/index.tsx",
+      "name": "shared-axis-x",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "stagger-from-center",
+    "title": "Stagger From Center",
+    "summary": "A per-character reveal that starts in the middle of the word and spreads outward to both ends.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "stagger",
+      "reveal",
+      "letters"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/stagger-from-center/index.tsx",
+      "name": "stagger-from-center",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "stagger-from-edges",
+    "title": "Stagger From Edges",
+    "summary": "A per-character reveal that starts at both ends of the word and meets in the middle.",
+    "category": "text-animations",
+    "tags": [
+      "text",
+      "stagger",
+      "reveal",
+      "letters"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/stagger-from-edges/index.tsx",
+      "name": "stagger-from-edges",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "arcade-pixel",
+    "title": "Arcade Pixel",
+    "summary": "A retro pixel display that renders sprites or text in a 5x7 font with CRT scanlines, phosphor glow and marquee, typing and wipe reveals.",
+    "category": "animations",
+    "tags": [
+      "pixel",
+      "retro",
+      "crt",
+      "text"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/arcade-pixel/index.tsx",
+      "name": "arcade-pixel",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "aurora-curtain",
+    "title": "Aurora Curtain",
+    "summary": "Northern-lights ribbons drifting behind your content, drawn by one WebGL shader with a CSS gradient fallback.",
+    "category": "backgrounds",
+    "tags": [
+      "aurora",
+      "webgl",
+      "shader",
+      "gradient"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/aurora-curtain/index.tsx",
+      "name": "aurora-curtain",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "drawing-cursor",
+    "title": "Drawing Cursor",
+    "summary": "A canvas layer where the pointer leaves a tapered ink stroke that fades away behind it.",
+    "category": "animations",
+    "tags": [
+      "cursor",
+      "draw",
+      "canvas",
+      "trail"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/drawing-cursor/index.tsx",
+      "name": "drawing-cursor",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "emboss-surface",
+    "title": "Emboss Surface",
+    "summary": "Turns text, icons and shapes into embossed, debossed, plaster or stamped-metal material with light and shadow.",
+    "category": "animations",
+    "tags": [
+      "emboss",
+      "material",
+      "texture",
+      "3d"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/emboss-surface/index.tsx",
+      "name": "emboss-surface",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "gooey-filter",
+    "title": "Gooey Filter",
+    "summary": "An SVG goo filter wrapper: separate shapes fuse like liquid when they touch and stretch before they part.",
+    "category": "animations",
+    "tags": [
+      "gooey",
+      "svg",
+      "filter",
+      "blob"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/gooey-filter/index.tsx",
+      "name": "gooey-filter",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "liquid-metal",
+    "title": "Liquid Metal",
+    "summary": "Animated liquid chrome from a domain-warped WebGL shader that flows toward the pointer, as a fill or clipped to text.",
+    "category": "backgrounds",
+    "tags": [
+      "chrome",
+      "metal",
+      "webgl",
+      "shader"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/liquid-metal/index.tsx",
+      "name": "liquid-metal",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "magnetic-field",
+    "title": "Magnetic Field",
+    "summary": "A field of items pulled toward, pushed from or orbiting the pointer, springing back to rest when it leaves.",
+    "category": "interactive",
+    "tags": [
+      "magnetic",
+      "pointer",
+      "spring",
+      "field"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/magnetic-field/index.tsx",
+      "name": "magnetic-field",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "parallax-layers",
+    "title": "Parallax Layers",
+    "summary": "Stacked layers that move at different speeds on scroll, with optional pointer parallax, for depth in hero sections.",
+    "category": "animations",
+    "tags": [
+      "parallax",
+      "scroll",
+      "depth",
+      "hero"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/parallax-layers/index.tsx",
+      "name": "parallax-layers",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "pixel-brush-canvas",
+    "title": "Pixel Brush Canvas",
+    "summary": "A pixel-art drawing board with pencil, eraser, fill, line and rectangle tools that also works fully from the keyboard.",
+    "category": "interactive",
+    "tags": [
+      "pixel",
+      "drawing",
+      "canvas",
+      "editor"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/pixel-brush-canvas/index.tsx",
+      "name": "pixel-brush-canvas",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "scroll-image-reveal",
+    "title": "Scroll Image Reveal",
+    "summary": "An image uncovered by an animated mask as it scrolls into view, with a slight counter-parallax on the picture.",
+    "category": "animations",
+    "tags": [
+      "image",
+      "scroll",
+      "mask",
+      "reveal"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/scroll-image-reveal/index.tsx",
+      "name": "scroll-image-reveal",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "svg-clip-mask",
+    "title": "SVG Clip Mask",
+    "summary": "Shows any content through an SVG shape mask that can morph on a loop, on scroll or on hover.",
+    "category": "animations",
+    "tags": [
+      "mask",
+      "svg",
+      "morph",
+      "image"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/svg-clip-mask/index.tsx",
+      "name": "svg-clip-mask",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "svg-draw-on-scroll",
+    "title": "SVG Draw on Scroll",
+    "summary": "An SVG path that draws itself as you scroll, with an optional marker riding the tip of the line.",
+    "category": "animations",
+    "tags": [
+      "svg",
+      "scroll",
+      "path",
+      "draw"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/svg-draw-on-scroll/index.tsx",
+      "name": "svg-draw-on-scroll",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shader-tint",
+    "title": "Shader Tint",
+    "summary": "A row of marks lit by a two-layer WebGL light that glides to the hovered one, tints it and swells on press.",
+    "category": "interactive",
+    "tags": [
+      "webgl",
+      "light",
+      "hover",
+      "logos"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shader-tint/index.tsx",
+      "name": "shader-tint",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "dither-chart",
+    "title": "Dither Chart",
+    "summary": "Small retro charts drawn on canvas where every fill is an ordered dither dot pattern: bars, area, lines and more.",
+    "category": "data-display",
+    "tags": [
+      "chart",
+      "dither",
+      "canvas",
+      "retro"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/dither-chart/index.tsx",
+      "name": "dither-chart",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "orbital-image-wheel",
+    "title": "Orbital Image Wheel",
+    "summary": "Images arranged in a circle that you spin with drag momentum, auto-rotation or arrow keys; the top item is highlighted.",
+    "category": "interactive",
+    "tags": [
+      "carousel",
+      "wheel",
+      "images",
+      "drag"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/orbital-image-wheel/index.tsx",
+      "name": "orbital-image-wheel",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "fluid-hover-highlight",
+    "title": "Fluid Hover Highlight",
+    "summary": "A highlight that springs between list items as the pointer moves, instead of blinking on and off per item.",
+    "category": "micro-interactions",
+    "tags": [
+      "hover",
+      "highlight",
+      "list",
+      "spring"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/fluid-hover-highlight/index.tsx",
+      "name": "fluid-hover-highlight",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "aperture-blur-transition",
+    "title": "Aperture Blur Transition",
+    "summary": "Swaps content behind a warm aperture bloom with focus blur, drawn by a WebGL shader over the frame.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "blur",
+      "webgl"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/aperture-blur-transition/index.tsx",
+      "name": "aperture-blur-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "chroma-blur-transition",
+    "title": "Chroma Blur Transition",
+    "summary": "Swaps content under a liquid chromatic blur wash drawn by a WebGL shader.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "chromatic",
+      "webgl"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/chroma-blur-transition/index.tsx",
+      "name": "chroma-blur-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "prism-sweep-transition",
+    "title": "Prism Sweep Transition",
+    "summary": "Swaps content under a faceted prism field that sweeps across the frame, rendered in WebGL.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "prism",
+      "webgl"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/prism-sweep-transition/index.tsx",
+      "name": "prism-sweep-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sdf-blob-transition",
+    "title": "SDF Blob Transition",
+    "summary": "Swaps content under soft-merged circles with organic noise; the engine behind the circle, merge and warp variants.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "sdf",
+      "blob",
+      "webgl"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/sdf-blob-transition/index.tsx",
+      "name": "sdf-blob-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "organic-merge-transition",
+    "title": "Organic Merge Transition",
+    "summary": "Two organic shapes grow and melt together to reveal the next frame.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "sdf",
+      "organic",
+      "webgl"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/organic-merge-transition/index.tsx",
+      "name": "organic-merge-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "radial-circles-transition",
+    "title": "Radial Circles Transition",
+    "summary": "A pattern of circles radiates out from the center to reveal the next frame.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "sdf",
+      "circles",
+      "webgl"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/radial-circles-transition/index.tsx",
+      "name": "radial-circles-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sdf-circle-transition",
+    "title": "SDF Circle Transition",
+    "summary": "A clean expanding circle that reveals the next frame, drawn with a signed distance field.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "sdf",
+      "circle",
+      "webgl"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/sdf-circle-transition/index.tsx",
+      "name": "sdf-circle-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "warped-circle-transition",
+    "title": "Warped Circle Transition",
+    "summary": "A circle with a wavy edge that grows to reveal the next frame.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "sdf",
+      "circle",
+      "webgl"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/warped-circle-transition/index.tsx",
+      "name": "warped-circle-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shader-reveal-transition",
+    "title": "Shader Reveal Transition",
+    "summary": "One WebGL transition engine with eight reveal styles (noise, zoom, circle, wipe, luma, planetary, stripes, push) for swapping content.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "reveal",
+      "webgl"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shader-reveal-transition/index.tsx",
+      "name": "shader-reveal-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shader-reveal-circle-transition",
+    "title": "Circle Reveal Transition",
+    "summary": "A noisy circular reveal that grows from the center to show the next frame.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "circle",
+      "reveal"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shader-reveal-circle-transition/index.tsx",
+      "name": "shader-reveal-circle-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shader-reveal-luma-transition",
+    "title": "Luma Reveal Transition",
+    "summary": "A luminance-style ribbon displacement that washes the next frame in.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "luma",
+      "reveal"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shader-reveal-luma-transition/index.tsx",
+      "name": "shader-reveal-luma-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shader-reveal-noise-transition",
+    "title": "Noise Reveal Transition",
+    "summary": "An organic noise threshold that dissolves one frame into the next.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "noise",
+      "reveal"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shader-reveal-noise-transition/index.tsx",
+      "name": "shader-reveal-noise-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shader-reveal-planetary-transition",
+    "title": "Planetary Reveal Transition",
+    "summary": "Rotated displacement with a planetary swirl that twists into the next frame.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "swirl",
+      "reveal"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shader-reveal-planetary-transition/index.tsx",
+      "name": "shader-reveal-planetary-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shader-reveal-push-transition",
+    "title": "Push Reveal Transition",
+    "summary": "Procedural noise pushes and pulls the old frame away to show the next.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "push",
+      "reveal"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shader-reveal-push-transition/index.tsx",
+      "name": "shader-reveal-push-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shader-reveal-stripes-transition",
+    "title": "Stripes Reveal Transition",
+    "summary": "Diagonal stripes slide across with displacement to reveal the next frame.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "stripes",
+      "reveal"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shader-reveal-stripes-transition/index.tsx",
+      "name": "shader-reveal-stripes-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shader-reveal-wipe-transition",
+    "title": "Wipe Reveal Transition",
+    "summary": "A horizontal wipe with a sharp, noise-displaced edge.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "wipe",
+      "reveal"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shader-reveal-wipe-transition/index.tsx",
+      "name": "shader-reveal-wipe-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "shader-reveal-zoom-transition",
+    "title": "Zoom Reveal Transition",
+    "summary": "A vertical zoom wash that pulls the next frame into view.",
+    "category": "animations",
+    "tags": [
+      "transition",
+      "shader",
+      "zoom",
+      "reveal"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/shader-reveal-zoom-transition/index.tsx",
+      "name": "shader-reveal-zoom-transition",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "app-download-stack",
+    "title": "App Download Stack",
+    "summary": "A stack of app icons that fans out into a pick list; choose apps and download them with a shimmer and a checkmark.",
+    "category": "interactive",
+    "tags": [
+      "apps",
+      "download",
+      "stack",
+      "select"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/app-download-stack/index.tsx",
+      "name": "app-download-stack",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "book-3d",
+    "title": "Book 3D",
+    "summary": "A 3D book cover built with CSS perspective that turns toward you on hover, with stripe and solid cover styles.",
+    "category": "cards",
+    "tags": [
+      "book",
+      "3d",
+      "cover",
+      "hover"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/book/index.tsx",
+      "name": "book",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "breakable-vinyl",
+    "title": "Breakable Vinyl",
+    "summary": "Pull a record out of its sleeve, throw it, and it shatters into pieces you can drag around, with optional sound.",
+    "category": "interactive",
+    "tags": [
+      "vinyl",
+      "physics",
+      "drag",
+      "playful"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/breakable-vinyl/index.tsx",
+      "name": "breakable-vinyl",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "peelable-sticker",
+    "title": "Peelable Sticker",
+    "summary": "A two-sided photo sticker you peel, flip and even tear, with a 3D fold and optional paper sounds.",
+    "category": "interactive",
+    "tags": [
+      "sticker",
+      "peel",
+      "drag",
+      "playful"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/peelable-sticker/index.tsx",
+      "name": "peelable-sticker",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "breakpoint-indicator",
+    "title": "Breakpoint Indicator",
+    "summary": "A small dev-only badge showing the active Tailwind breakpoint and viewport size while you build.",
+    "category": "feedback",
+    "tags": [
+      "breakpoint",
+      "dev",
+      "responsive",
+      "tailwind"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/breakpoint-indicator/index.tsx",
+      "name": "breakpoint-indicator",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "clip-corners-button",
+    "title": "Clip Corners Button",
+    "summary": "A button with geometric clipped corners and a sheen that sweeps across on hover.",
+    "category": "buttons",
+    "tags": [
+      "button",
+      "corners",
+      "sheen",
+      "hover"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/clip-corners-button/index.tsx",
+      "name": "clip-corners-button",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "dot-morph-button",
+    "title": "Dot Morph Button",
+    "summary": "A button whose dot morphs between idle, loading and success states.",
+    "category": "buttons",
+    "tags": [
+      "button",
+      "loading",
+      "success",
+      "morph"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/dot-morph-button/index.tsx",
+      "name": "dot-morph-button",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "country-picker",
+    "title": "Country Picker",
+    "summary": "A searchable country and region picker in a dialog, grouped by region, with recent picks and full keyboard control.",
+    "category": "inputs-forms",
+    "tags": [
+      "country",
+      "select",
+      "search",
+      "dialog"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/country-picker/index.tsx",
+      "name": "country-picker",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "digit-roll",
+    "title": "Digit Roll",
+    "summary": "A number field whose digits roll when the value changes; drag sideways to scrub it or step it with the arrow keys.",
+    "category": "inputs-forms",
+    "tags": [
+      "number",
+      "input",
+      "scrub",
+      "digits"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/digit-roll/index.tsx",
+      "name": "digit-roll",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "duration-picker",
+    "title": "Duration Picker",
+    "summary": "An hours, minutes and seconds input where each segment can be typed, scrubbed or stepped from the keyboard.",
+    "category": "inputs-forms",
+    "tags": [
+      "duration",
+      "time",
+      "input",
+      "scrub"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/duration-picker/index.tsx",
+      "name": "duration-picker",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "exposure-slider",
+    "title": "Exposure Slider",
+    "summary": "A camera-style exposure slider with a draggable tick ruler, notch marks and a circular progress ring.",
+    "category": "inputs-forms",
+    "tags": [
+      "slider",
+      "camera",
+      "ruler",
+      "drag"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/exposure-slider/index.tsx",
+      "name": "exposure-slider",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "expandable-navbar",
+    "title": "Expandable Navbar",
+    "summary": "A navbar that grows downward into a mega menu, morphing its height and cross-fading between sections.",
+    "category": "navigation",
+    "tags": [
+      "navbar",
+      "mega-menu",
+      "expand",
+      "menu"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/expandable-navbar/index.tsx",
+      "name": "expandable-navbar",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "floating-navbar",
+    "title": "Floating Navbar",
+    "summary": "A pill navbar that lifts off the top edge, shrinks and blurs on scroll, hides on scroll down and returns on scroll up.",
+    "category": "navigation",
+    "tags": [
+      "navbar",
+      "scroll",
+      "floating",
+      "header"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/floating-navbar/index.tsx",
+      "name": "floating-navbar",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "favicon-search",
+    "title": "Favicon Search",
+    "summary": "A keyboard-first search field whose results show each site's icon, with matched text highlighted and loading skeletons.",
+    "category": "inputs-forms",
+    "tags": [
+      "search",
+      "combobox",
+      "favicon",
+      "keyboard"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/favicon-search/index.tsx",
+      "name": "favicon-search",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "folder-reveal",
+    "title": "Folder Reveal",
+    "summary": "A realistic folder with a tab and front flap that fans its files out on hover or click.",
+    "category": "interactive",
+    "tags": [
+      "folder",
+      "files",
+      "hover",
+      "reveal"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/folder-reveal/index.tsx",
+      "name": "folder-reveal",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "star-count-burst",
+    "title": "Star Count Burst",
+    "summary": "A repository star counter that rolls up to the total while stargazer avatars pop in beside it.",
+    "category": "data-display",
+    "tags": [
+      "stars",
+      "counter",
+      "avatars",
+      "github"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/github-stars-animation/index.tsx",
+      "name": "github-stars-animation",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "grid-loader",
+    "title": "Grid Loader",
+    "summary": "A 3x3 cell loader with dozens of preset patterns, pulse, stagger and sequence modes, and color presets.",
+    "category": "loaders",
+    "tags": [
+      "loader",
+      "grid",
+      "pattern",
+      "pixel"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/grid-loader/index.tsx",
+      "name": "grid-loader",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "motion-loader",
+    "title": "Motion Loader",
+    "summary": "One loader with twelve animations such as orbit, cradle, pendulum and hourglass, all scalable and GPU-friendly.",
+    "category": "loaders",
+    "tags": [
+      "loader",
+      "spinner",
+      "motion",
+      "variants"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/motion-loader/index.tsx",
+      "name": "motion-loader",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "inline-testimonials",
+    "title": "Inline Testimonials",
+    "summary": "A paragraph with customer names woven in; hover or focus a name and their quote opens right there in the text.",
+    "category": "blocks",
+    "tags": [
+      "testimonials",
+      "quotes",
+      "inline",
+      "hover"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/inline-testimonials/index.tsx",
+      "name": "inline-testimonials",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "image-select-grid",
+    "title": "Image Select Grid",
+    "summary": "A grid of images you select with animated rings, then share or delete in bulk, with keyboard support.",
+    "category": "interactive",
+    "tags": [
+      "images",
+      "select",
+      "grid",
+      "gallery"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/interactive-image-selector/index.tsx",
+      "name": "interactive-image-selector",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "image-metadata-preview",
+    "title": "Image Metadata Preview",
+    "summary": "An image card that slides open a panel with its file name, dates, source and description.",
+    "category": "cards",
+    "tags": [
+      "image",
+      "metadata",
+      "exif",
+      "panel"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/image-metadata-preview/index.tsx",
+      "name": "image-metadata-preview",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "job-listing",
+    "title": "Job Listing",
+    "summary": "A list of open roles that expand into a detail card with salary, location and remote tags.",
+    "category": "data-display",
+    "tags": [
+      "jobs",
+      "list",
+      "expand",
+      "careers"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/job-listing-component/index.tsx",
+      "name": "job-listing-component",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "morph-icon",
+    "title": "Morph Icon",
+    "summary": "An SVG icon that morphs between two states, like menu to close or play to pause, by animating its geometry.",
+    "category": "micro-interactions",
+    "tags": [
+      "icon",
+      "morph",
+      "svg",
+      "toggle"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/morph-icon/index.tsx",
+      "name": "morph-icon",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "record-play-toggle",
+    "title": "Record Play Toggle",
+    "summary": "A play/pause control shaped like a spinning record, with a live waveform and a seekable progress ring.",
+    "category": "micro-interactions",
+    "tags": [
+      "music",
+      "play",
+      "toggle",
+      "audio"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/music-toggle/index.tsx",
+      "name": "music-toggle",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "photo-stack",
+    "title": "Photo Stack",
+    "summary": "A deck of photo cards you drag or tap to flick the top one to the back and reveal the next.",
+    "category": "interactive",
+    "tags": [
+      "photos",
+      "stack",
+      "drag",
+      "cards"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/photo-stack/index.tsx",
+      "name": "photo-stack",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "pinned-list",
+    "title": "Pinned List",
+    "summary": "A list where pinned items lift out of the flow and slide into a pinned section at the top.",
+    "category": "data-display",
+    "tags": [
+      "list",
+      "pin",
+      "reorder",
+      "layout"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/pinned-list/index.tsx",
+      "name": "pinned-list",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "scrollable-card-stack",
+    "title": "Scrollable Card Stack",
+    "summary": "Profile cards stacked in depth that you scroll or swipe through with snap and a parallax reveal.",
+    "category": "cards",
+    "tags": [
+      "cards",
+      "stack",
+      "scroll",
+      "profile"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/scrollable-card-stack/index.tsx",
+      "name": "scrollable-card-stack",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "social-selector",
+    "title": "Social Selector",
+    "summary": "Pick which social network to show a handle for; icons toggle with a sliding animation.",
+    "category": "micro-interactions",
+    "tags": [
+      "social",
+      "select",
+      "toggle",
+      "icons"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/social-selector/index.tsx",
+      "name": "social-selector",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "squircle",
+    "title": "Squircle",
+    "summary": "Smooth superellipse corners for any element via clip-path, so the curve looks the same in every browser.",
+    "category": "primitives",
+    "tags": [
+      "squircle",
+      "corners",
+      "shape",
+      "clip-path"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/squircle/index.tsx",
+      "name": "squircle",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "switchboard-card",
+    "title": "Switchboard Card",
+    "summary": "A feature card with a grid of lights that blink in patterns or at random.",
+    "category": "cards",
+    "tags": [
+      "card",
+      "lights",
+      "grid",
+      "feature"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/switchboard-card/index.tsx",
+      "name": "switchboard-card",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "swap-panel",
+    "title": "Swap Panel",
+    "summary": "A token or currency swap form with a flip button, a live quote and an animated output amount.",
+    "category": "inputs-forms",
+    "tags": [
+      "swap",
+      "currency",
+      "form",
+      "finance"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/swap-panel/index.tsx",
+      "name": "swap-panel",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "time-machine-stack",
+    "title": "Time Machine Stack",
+    "summary": "Panels receding into depth with one in focus at the front; move through them with the wheel, drag or keyboard.",
+    "category": "interactive",
+    "tags": [
+      "stack",
+      "3d",
+      "history",
+      "carousel"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/time-machine-stack/index.tsx",
+      "name": "time-machine-stack",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "face-id-unlock",
+    "title": "Face Scan Unlock",
+    "summary": "A face scan glyph that draws in, sweeps a scan line and springs into a checkmark on success.",
+    "category": "feedback",
+    "tags": [
+      "face",
+      "scan",
+      "unlock",
+      "success"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/unlock-face-id/index.tsx",
+      "name": "unlock-face-id",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "wallet-card",
+    "title": "Wallet Card",
+    "summary": "A wallet of realistic payment cards with chip, contactless mark and a pointer-tracked sheen, fanned like cards in a hand.",
+    "category": "cards",
+    "tags": [
+      "wallet",
+      "credit-card",
+      "payment",
+      "3d"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/wallet-card/index.tsx",
+      "name": "wallet-card",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "photo-tabs",
+    "title": "Photo Tabs",
+    "summary": "A photo gallery behind icon tabs that slides between pictures as you switch, with keyboard support.",
+    "category": "navigation",
+    "tags": [
+      "tabs",
+      "photos",
+      "gallery",
+      "slide"
+    ],
+    "origin": {
+      "repo": "https://github.com/educlopez/smoothui",
+      "path": "packages/smoothui/components/phototab/index.tsx",
+      "name": "phototab",
+      "commit": "c3f0c815a544cec5a99938a8e4d9931883ec9fe6",
+      "license": "MIT"
+    }
+  }
+]

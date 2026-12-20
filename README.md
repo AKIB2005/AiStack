@@ -1,16 +1,16 @@
 # AiStack
 
-**The UI stack your AI agent can actually use.** A catalog of 4,400+ items: React components, copy-ready prompts, Claude skills, subagents and agent rules, sorted into clear categories. Every item installs with one command, and agents can search and install everything through AiStack's own MCP server.
+**The UI stack your AI agent can actually use.** A catalog of 7,400+ items: React components, copy-ready prompts, Claude skills, subagents and agent rules, sorted into clear categories. Every item installs with one command, and agents can search and install everything through AiStack's own MCP server.
 
 ## What's inside
 
 | Kind | Items | Notes |
 |---|---|---|
-| Components | 1,336 | 707 React components with live previews, docs and our own shadcn registry; 629 pure HTML/CSS elements |
-| Prompts | 1,681 | Coding prompts plus a large general library (writing, business, education, dev-tool simulators, ...) |
-| Claude Skills | 588 | Hosted in full (SKILL.md + scripts/references), installable with one command |
-| Subagents | 420 | Claude Code agent files for `.claude/agents/` |
-| Agent Rules | 447 | CLAUDE.md / AGENTS.md style rules, Cursor rules and Copilot instructions by stack |
+| Components | 3,273 | 936 React components with live previews, docs and our own shadcn registry (including charts, dashboards, app blocks and AI agent UI); 2,337 pure HTML/CSS elements and page sections |
+| Prompts | 1,955 | Coding prompts, slash commands, reusable thinking patterns and a large general library (writing, business, education, ...) |
+| Claude Skills | 972 | Hosted in full (SKILL.md + scripts/references), installable with one command. Extra files are served from `skill-files/`, generated at build time |
+| Subagents | 570 | Claude Code agent files for `.claude/agents/` |
+| Agent Rules | 704 | CLAUDE.md / AGENTS.md style rules, Cursor rules and Copilot instructions by stack |
 
 Categories for every kind live in `src/content/taxonomy.ts`.
 

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   title: { absolute: "AiStack: the UI stack your AI agent can actually use" },
   description:
-    "4,400+ React components with live previews, copy-ready prompts, Claude skills, subagents and agent rules. Install with one command, or let your agent do it through MCP.",
+    "7,400+ items: React components with live previews, copy-ready prompts, Claude skills, subagents and agent rules. Install with one command, or let your agent do it through MCP.",
 };
 
 const count = (k: Parameters<typeof listResources>[0]) => listResources(k).length;
@@ -241,7 +241,7 @@ export default function LandingPage() {
           <SectionHeading eyebrow="How it works" title="From idea to installed in under a minute." />
           <div className="mt-12 grid gap-4 md:grid-cols-3">
             {[
-              { icon: <Search className="size-5" />, title: "Find", body: "Search 4,400+ items or start from a curated collection like “Build an AI chat interface”." },
+              { icon: <Search className="size-5" />, title: "Find", body: "Search 7,400+ items or start from a curated collection like “Build an AI chat interface”." },
               { icon: <MousePointerClick className="size-5" />, title: "Preview", body: "Every component runs live on its card. Prompts, skills and rules show what is inside before you open them." },
               { icon: <Zap className="size-5" />, title: "Install", body: "Copy one command, or ask your agent. Save favourites and share them with a link that unfurls beautifully." },
             ].map((s, i) => (

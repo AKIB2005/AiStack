@@ -1,0 +1,235 @@
+[
+  {
+    "slug": "area-chart",
+    "title": "Dashboard Area Chart",
+    "summary": "A props-driven area chart: pass data, an index key and categories to get axes, gradient fills, a tooltip and a clickable legend. Supports stacked and percent modes.",
+    "category": "data-display",
+    "tags": [
+      "chart",
+      "area",
+      "dashboard",
+      "analytics"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/AreaChart/AreaChart.tsx",
+      "name": "AreaChart",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "bar-chart",
+    "title": "Dashboard Bar Chart",
+    "summary": "A props-driven bar chart with grouped, stacked or percent bars, vertical or horizontal layout, a scrollable legend and click-to-select bars.",
+    "category": "data-display",
+    "tags": [
+      "chart",
+      "bar",
+      "dashboard",
+      "analytics"
+    ],
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/BarChart/BarChart.tsx",
+      "name": "BarChart",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "line-chart",
+    "title": "Dashboard Line Chart",
+    "summary": "A props-driven line chart for trends over time, with a value formatter, axis labels, a tooltip and legend items you can click to highlight a series.",
+    "category": "data-display",
+    "tags": [
+      "chart",
+      "line",
+      "dashboard",
+      "trend"
+    ],
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/LineChart/LineChart.tsx",
+      "name": "LineChart",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "combo-chart",
+    "title": "Combo Chart",
+    "summary": "Bars and lines on one chart with an optional second Y axis, for comparing a volume metric against a rate such as revenue and conversion.",
+    "category": "data-display",
+    "tags": [
+      "chart",
+      "combo",
+      "dual axis",
+      "dashboard"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/ComboChart/ComboChart.tsx",
+      "name": "ComboChart",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "donut-pie-chart",
+    "title": "Data Donut Chart",
+    "summary": "A donut or pie chart driven by your data, with a center total, a hover tooltip and click-to-select slices that dim the rest.",
+    "category": "data-display",
+    "tags": [
+      "chart",
+      "donut",
+      "pie",
+      "dashboard"
+    ],
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/DonutChart/DonutChart.tsx",
+      "name": "DonutChart",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "bar-list",
+    "title": "Bar List",
+    "summary": "A ranked list of labels with proportional horizontal bars and values, like top pages or referrers. Sorts itself and can make rows clickable.",
+    "category": "data-display",
+    "tags": [
+      "ranking",
+      "list",
+      "analytics",
+      "bars"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/BarList/BarList.tsx",
+      "name": "BarList",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "category-bar",
+    "title": "Category Bar",
+    "summary": "A segmented bar split into colored ranges, with optional range labels and a marker that shows where a value falls.",
+    "category": "data-display",
+    "tags": [
+      "meter",
+      "segments",
+      "score",
+      "range"
+    ],
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/CategoryBar/CategoryBar.tsx",
+      "name": "CategoryBar",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "spark-chart",
+    "title": "Spark Charts",
+    "summary": "Tiny area, line and bar charts with no axes, for showing a trend inline in tables, KPI tiles and lists.",
+    "category": "data-display",
+    "tags": [
+      "sparkline",
+      "chart",
+      "kpi",
+      "inline"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/SparkChart/SparkChart.tsx",
+      "name": "SparkChart",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "progress-bar",
+    "title": "Progress Bar",
+    "summary": "A thin progress bar with default, neutral, warning, error and success colors, an optional label and an animated fill.",
+    "category": "feedback",
+    "tags": [
+      "progress",
+      "meter",
+      "quota",
+      "status"
+    ],
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/ProgressBar/ProgressBar.tsx",
+      "name": "ProgressBar",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "status-tracker",
+    "title": "Status Tracker",
+    "summary": "A row of small colored blocks with hover cards, for uptime history, daily checks or any per-day status.",
+    "category": "data-display",
+    "tags": [
+      "uptime",
+      "status",
+      "history",
+      "monitoring"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/Tracker/Tracker.tsx",
+      "name": "Tracker",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "callout",
+    "title": "Callout",
+    "summary": "A tinted message box with a title, an optional icon and body text, in default, success, warning, error and neutral variants.",
+    "category": "feedback",
+    "tags": [
+      "alert",
+      "notice",
+      "message",
+      "banner"
+    ],
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/Callout/Callout.tsx",
+      "name": "Callout",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "dashboard-table",
+    "title": "Dashboard Table",
+    "summary": "Composable table parts (root, head, body, row, cell, footer, caption) styled for dashboards, with horizontal scroll and tidy borders.",
+    "category": "data-display",
+    "tags": [
+      "table",
+      "data",
+      "rows",
+      "dashboard"
+    ],
+    "origin": {
+      "repo": "https://github.com/tremorlabs/tremor",
+      "path": "src/components/Table/Table.tsx",
+      "name": "Table",
+      "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+      "license": "Apache-2.0"
+    }
+  }
+]

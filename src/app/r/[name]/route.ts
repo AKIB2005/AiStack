@@ -2,6 +2,7 @@ import { buildSample, CDN_CACHE } from "@/lib/cdn";
 import { COMPONENTS } from "@/content/components";
 import { REGISTRY_SOURCES } from "@/registry/generated";
 import { SITE } from "@/lib/utils";
+import { installedName } from "@/lib/install-name";
 
 /**
  * shadcn registry items for every AiStack component:
@@ -31,7 +32,7 @@ export async function GET(_req: Request, { params }: RouteContext<"/r/[name]">) 
   const content = src.code
     .replace(OWN, (_m, q: string, dep: string) => {
       if (dep !== name) registryDependencies.add(`${SITE.url}/r/${dep}.json`);
-      return `${q}@/components/ui/${dep}${q}`;
+      return `${q}@/components/ui/${installedName(dep)}${q}`;
     })
     .replace(BASE_UI, (m, _q: string, dep: string) => {
       registryDependencies.add(dep);
@@ -53,7 +54,7 @@ export async function GET(_req: Request, { params }: RouteContext<"/r/[name]">) 
       registryDependencies: [...registryDependencies],
       ...(meta?.cssVars ? { cssVars: meta.cssVars } : {}),
       ...(meta?.css ? { css: meta.css } : {}),
-      files: [{ path: `registry/aistack/${src.file}`, type: "registry:ui", content }],
+      files: [{ path: `registry/aistack/${installedName(name)}${src.file.slice(src.file.lastIndexOf("."))}`, type: "registry:ui", content }],
     },
     { headers: { "Access-Control-Allow-Origin": "*", ...CDN_CACHE } },
   );

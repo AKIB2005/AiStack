@@ -1,0 +1,501 @@
+[
+  {
+    "slug": "admin-dashboard",
+    "title": "Admin Dashboard",
+    "summary": "An admin dashboard with an inset sidebar, KPI cards, an interactive area chart and a sortable, draggable data table.",
+    "category": "blocks",
+    "tags": [
+      "dashboard",
+      "admin",
+      "table",
+      "chart"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/dashboard-01/page.tsx",
+      "name": "dashboard-01",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-grouped-nav",
+    "title": "Sidebar with Grouped Navigation",
+    "summary": "An app shell with a simple sidebar whose links are grouped by section, plus a version switcher and search.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "navigation",
+      "app shell"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-01/page.tsx",
+      "name": "sidebar-01",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-collapsible-sections",
+    "title": "Sidebar with Collapsible Sections",
+    "summary": "An app shell whose sidebar sections fold open and closed.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "collapsible",
+      "navigation"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-02/page.tsx",
+      "name": "sidebar-02",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-submenus",
+    "title": "Sidebar with Submenus",
+    "summary": "An app shell with a sidebar that lists nested submenus under each section.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "submenu",
+      "navigation"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-03/page.tsx",
+      "name": "sidebar-03",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-floating",
+    "title": "Floating Sidebar",
+    "summary": "An app shell with a floating, rounded sidebar and nested submenus.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "floating",
+      "navigation"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-04/page.tsx",
+      "name": "sidebar-04",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-collapsible-submenus",
+    "title": "Sidebar with Collapsible Submenus",
+    "summary": "An app shell with a searchable sidebar whose submenus expand and collapse.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "collapsible",
+      "search"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-05/page.tsx",
+      "name": "sidebar-05",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-dropdown-submenus",
+    "title": "Sidebar with Dropdown Submenus",
+    "summary": "An app shell with a sidebar that opens submenus as dropdowns and ends with an opt-in card.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "dropdown",
+      "navigation"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-06/page.tsx",
+      "name": "sidebar-06",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-icon-collapse",
+    "title": "Icon-Collapsing Sidebar",
+    "summary": "An app shell with a team switcher, projects and user menu, collapsing to an icon rail.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "collapsible",
+      "icons",
+      "app shell"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-07/page.tsx",
+      "name": "sidebar-07",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-inset-secondary",
+    "title": "Inset Sidebar with Secondary Nav",
+    "summary": "An inset-style app shell with main, project and secondary navigation and a user menu.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "inset",
+      "navigation"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-08/page.tsx",
+      "name": "sidebar-08",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-nested-mail",
+    "title": "Nested Mail Sidebar",
+    "summary": "Two nested sidebars: an icon rail for folders and a list of messages, like a mail client.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "mail",
+      "inbox",
+      "nested"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-09/page.tsx",
+      "name": "sidebar-09",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-workspace-popover",
+    "title": "Workspace Sidebar with Popover",
+    "summary": "A notes-style workspace shell with favorites, workspaces and page actions in a popover.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "workspace",
+      "popover",
+      "notes"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-10/page.tsx",
+      "name": "sidebar-10",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-file-tree",
+    "title": "Sidebar with File Tree",
+    "summary": "An app shell with a sidebar holding a collapsible file tree and a list of changes.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "file tree",
+      "explorer"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-11/page.tsx",
+      "name": "sidebar-11",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-calendar",
+    "title": "Sidebar with Calendar",
+    "summary": "An app shell whose sidebar holds a date picker and a list of calendars.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "calendar",
+      "date picker"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-12/page.tsx",
+      "name": "sidebar-12",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-settings-dialog",
+    "title": "Settings Dialog with Sidebar",
+    "summary": "A settings dialog with a sidebar of sections on the left and scrolling content on the right.",
+    "category": "blocks",
+    "tags": [
+      "settings",
+      "dialog",
+      "sidebar"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-13/page.tsx",
+      "name": "sidebar-13",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-right",
+    "title": "Right-Side Sidebar",
+    "summary": "An app shell with a table-of-contents sidebar on the right.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "right",
+      "table of contents"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-14/page.tsx",
+      "name": "sidebar-14",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-left-right",
+    "title": "Left and Right Sidebars",
+    "summary": "A workspace shell with navigation on the left and a calendar panel on the right.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "two panels",
+      "calendar",
+      "workspace"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-15/page.tsx",
+      "name": "sidebar-15",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "sidebar-sticky-header",
+    "title": "Sidebar with Sticky Header",
+    "summary": "An app shell with a sticky site header and search above an icon-collapsing sidebar.",
+    "category": "blocks",
+    "tags": [
+      "sidebar",
+      "header",
+      "search"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/sidebar-16/page.tsx",
+      "name": "sidebar-16",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "login-card",
+    "title": "Login Card",
+    "summary": "A simple centered login card with email, password and a social sign-in button.",
+    "category": "blocks",
+    "tags": [
+      "login",
+      "auth",
+      "form"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/login-01/page.tsx",
+      "name": "login-01",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "login-split-cover",
+    "title": "Split Login Page",
+    "summary": "A two-column login page with the form on one side and a cover image on the other.",
+    "category": "blocks",
+    "tags": [
+      "login",
+      "auth",
+      "split",
+      "page"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/login-02/page.tsx",
+      "name": "login-02",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "login-muted",
+    "title": "Login on Muted Background",
+    "summary": "A login page with social providers on a muted background.",
+    "category": "blocks",
+    "tags": [
+      "login",
+      "auth",
+      "social"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/login-03/page.tsx",
+      "name": "login-03",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "login-card-image",
+    "title": "Login Card with Image",
+    "summary": "A wide login card that pairs the form with an image panel and social sign-in buttons.",
+    "category": "blocks",
+    "tags": [
+      "login",
+      "auth",
+      "image"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/login-04/page.tsx",
+      "name": "login-04",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "login-email-only",
+    "title": "Email-Only Login",
+    "summary": "A minimal login page that asks only for an email, with social providers below.",
+    "category": "blocks",
+    "tags": [
+      "login",
+      "auth",
+      "email",
+      "passwordless"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/login-05/page.tsx",
+      "name": "login-05",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "signup-card",
+    "title": "Signup Card",
+    "summary": "A simple centered signup card with name, email and password fields.",
+    "category": "blocks",
+    "tags": [
+      "signup",
+      "auth",
+      "form"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/signup-01/page.tsx",
+      "name": "signup-01",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "signup-split-cover",
+    "title": "Split Signup Page",
+    "summary": "A two-column signup page with the form on one side and a cover image on the other.",
+    "category": "blocks",
+    "tags": [
+      "signup",
+      "auth",
+      "split",
+      "page"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/signup-02/page.tsx",
+      "name": "signup-02",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "signup-muted",
+    "title": "Signup on Muted Background",
+    "summary": "A signup page on a muted background with a centered card.",
+    "category": "blocks",
+    "tags": [
+      "signup",
+      "auth",
+      "form"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/signup-03/page.tsx",
+      "name": "signup-03",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "signup-card-image",
+    "title": "Signup Card with Image",
+    "summary": "A wide signup card that pairs the form with an image panel and social sign-up buttons.",
+    "category": "blocks",
+    "tags": [
+      "signup",
+      "auth",
+      "image"
+    ],
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/signup-04/page.tsx",
+      "name": "signup-04",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "signup-social",
+    "title": "Signup with Social Providers",
+    "summary": "A minimal signup page with social providers and an email field.",
+    "category": "blocks",
+    "tags": [
+      "signup",
+      "auth",
+      "social"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/shadcn-ui/ui",
+      "path": "apps/v4/registry/new-york-v4/blocks/signup-05/page.tsx",
+      "name": "signup-05",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "license": "MIT"
+    }
+  }
+]

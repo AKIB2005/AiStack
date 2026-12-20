@@ -13,6 +13,8 @@ const SITE_HEADERS = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Skill extra files are read from disk at request time; ship them with that one route only.
+  outputFileTracingIncludes: { "/raw/skills/[slug]/[...path]": ["./skill-files/**/*"] },
   async headers() {
     return [{ source: "/:path*", headers: SITE_HEADERS }];
   },

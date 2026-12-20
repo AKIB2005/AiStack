@@ -1,0 +1,420 @@
+[
+  {
+    "slug": "agent-card",
+    "title": "Agent Card",
+    "summary": "A card that shows an agent's setup: model, instructions, tools with their input schemas, and the output schema.",
+    "category": "agent-ui",
+    "tags": [
+      "agent",
+      "config",
+      "tools",
+      "schema"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/agent.tsx",
+      "name": "agent",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "artifact-panel",
+    "title": "Artifact Panel",
+    "summary": "A framed panel for something the assistant made, with a title, a row of tooltip actions and a close button.",
+    "category": "ai-chat",
+    "tags": [
+      "artifact",
+      "panel",
+      "actions"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/artifact.tsx",
+      "name": "artifact",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "commit-card",
+    "title": "Commit Card",
+    "summary": "A git commit an agent made: author, message, short hash, relative time and a collapsible list of changed files with line counts.",
+    "category": "agent-ui",
+    "tags": [
+      "git",
+      "commit",
+      "diff",
+      "files"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/commit.tsx",
+      "name": "commit",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "env-vars-panel",
+    "title": "Env Vars Panel",
+    "summary": "A list of environment variables with masked values, a show-values switch, required badges and per-row copy.",
+    "category": "data-display",
+    "tags": [
+      "env",
+      "secrets",
+      "copy",
+      "config"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/environment-variables.tsx",
+      "name": "environment-variables",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "jsx-preview",
+    "title": "JSX Preview",
+    "summary": "Renders a JSX string as live React, closing unfinished tags while it streams so generated UI shows up as it is written.",
+    "category": "agent-ui",
+    "tags": [
+      "jsx",
+      "preview",
+      "streaming",
+      "generative"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/jsx-preview.tsx",
+      "name": "jsx-preview",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "mic-selector",
+    "title": "Mic Selector",
+    "summary": "A searchable microphone picker that asks for permission, lists audio inputs and follows devices as they are plugged in.",
+    "category": "inputs-forms",
+    "tags": [
+      "microphone",
+      "audio",
+      "voice",
+      "select"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/mic-selector.tsx",
+      "name": "mic-selector",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "open-in-chat-menu",
+    "title": "Open in Chat Menu",
+    "summary": "A dropdown that opens the current question in another AI chat app, with each provider's icon and an external link.",
+    "category": "ai-chat",
+    "tags": [
+      "share",
+      "dropdown",
+      "chat",
+      "links"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/open-in-chat.tsx",
+      "name": "open-in-chat",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "package-info-card",
+    "title": "Package Info Card",
+    "summary": "Shows a dependency change an agent proposes: package name, old and new version, change type and its dependencies.",
+    "category": "agent-ui",
+    "tags": [
+      "package",
+      "dependency",
+      "version",
+      "upgrade"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/package-info.tsx",
+      "name": "package-info",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "agent-question",
+    "title": "Agent Question",
+    "summary": "A question the agent asks you mid-task, with single or multiple choice options, a free-text field and a submit button.",
+    "category": "agent-ui",
+    "tags": [
+      "question",
+      "choice",
+      "human-in-the-loop",
+      "form"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/question.tsx",
+      "name": "question",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "sandbox-panel",
+    "title": "Sandbox Panel",
+    "summary": "A collapsible code-run panel with a status badge and Code / Output tabs for scripts an agent executes.",
+    "category": "agent-ui",
+    "tags": [
+      "sandbox",
+      "code",
+      "run",
+      "tabs"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/sandbox.tsx",
+      "name": "sandbox",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "api-schema-display",
+    "title": "API Schema Display",
+    "summary": "Documents an API endpoint: method badge, path with highlighted params, parameters, and nested request and response fields.",
+    "category": "data-display",
+    "tags": [
+      "api",
+      "schema",
+      "endpoint",
+      "docs"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/schema-display.tsx",
+      "name": "schema-display",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "command-snippet",
+    "title": "Command Snippet",
+    "summary": "A one-line, read-only command field with a prefix and a copy button, for install commands and shell snippets.",
+    "category": "data-display",
+    "tags": [
+      "command",
+      "copy",
+      "terminal",
+      "snippet"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/snippet.tsx",
+      "name": "snippet",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "voice-selector",
+    "title": "Voice Selector",
+    "summary": "A searchable dialog for picking a text-to-speech voice, with preview buttons and accent, age and gender tags.",
+    "category": "inputs-forms",
+    "tags": [
+      "voice",
+      "tts",
+      "select",
+      "audio"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/voice-selector.tsx",
+      "name": "voice-selector",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "web-preview",
+    "title": "Web Preview",
+    "summary": "A mini browser for generated apps: back, forward, reload, an editable URL bar, an iframe and a collapsible console.",
+    "category": "agent-ui",
+    "tags": [
+      "browser",
+      "iframe",
+      "preview",
+      "console"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/web-preview.tsx",
+      "name": "web-preview",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "speech-input",
+    "title": "Speech Input",
+    "summary": "A microphone button that turns speech into text with the browser's speech recognition, with a pulsing recording state.",
+    "category": "ai-chat",
+    "tags": [
+      "speech",
+      "voice",
+      "dictation",
+      "microphone"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/speech-input.tsx",
+      "name": "speech-input",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "workflow-canvas",
+    "title": "Workflow Canvas",
+    "summary": "A node-graph canvas for agent workflows with sensible defaults: scroll to pan, drag to select and delete-key support.",
+    "category": "agent-ui",
+    "tags": [
+      "workflow",
+      "canvas",
+      "graph",
+      "nodes"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/canvas.tsx",
+      "name": "canvas",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "workflow-node",
+    "title": "Workflow Node",
+    "summary": "A card-shaped node for workflow canvases with a header, content, footer, optional action and input/output handles.",
+    "category": "agent-ui",
+    "tags": [
+      "workflow",
+      "node",
+      "graph"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/node.tsx",
+      "name": "node",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "workflow-edge",
+    "title": "Workflow Edge",
+    "summary": "Two edge styles for workflow canvases: an animated edge with a moving dot for active paths and a dashed edge for pending ones.",
+    "category": "agent-ui",
+    "tags": [
+      "workflow",
+      "edge",
+      "graph"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/edge.tsx",
+      "name": "edge",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "workflow-connection-line",
+    "title": "Workflow Connection Line",
+    "summary": "The curved line with an end dot that follows the cursor while you drag a new connection between workflow nodes.",
+    "category": "agent-ui",
+    "tags": [
+      "workflow",
+      "connection",
+      "drag",
+      "graph"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/connection.tsx",
+      "name": "connection",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "workflow-controls",
+    "title": "Workflow Controls",
+    "summary": "Zoom in, zoom out and fit-view buttons for a workflow canvas, styled as a compact card.",
+    "category": "agent-ui",
+    "tags": [
+      "workflow",
+      "zoom",
+      "controls"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/controls.tsx",
+      "name": "controls",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "workflow-panel",
+    "title": "Workflow Panel",
+    "summary": "A card pinned to a corner of a workflow canvas for titles, buttons or other overlay UI.",
+    "category": "agent-ui",
+    "tags": [
+      "workflow",
+      "panel",
+      "overlay"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/panel.tsx",
+      "name": "panel",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  },
+  {
+    "slug": "workflow-node-toolbar",
+    "title": "Workflow Node Toolbar",
+    "summary": "A small toolbar that appears under a selected workflow node for actions like run, duplicate and delete.",
+    "category": "agent-ui",
+    "tags": [
+      "workflow",
+      "toolbar",
+      "node",
+      "actions"
+    ],
+    "origin": {
+      "repo": "https://github.com/vercel/ai-elements",
+      "path": "packages/elements/src/toolbar.tsx",
+      "name": "toolbar",
+      "commit": "3f8282d135ca36a51120a3400c9ff5e12bc1dc51",
+      "license": "Apache-2.0"
+    }
+  }
+]

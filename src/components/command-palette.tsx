@@ -222,7 +222,7 @@ export function CommandPalette() {
                 {!index && <p className="p-8 text-center text-sm text-dim">Loading the catalog…</p>}
                 {index && !terms.length && (
                   <div className="p-6 text-center">
-                    <p className="text-sm font-medium">Search 4,400+ components, prompts, skills, subagents and rules</p>
+                    <p className="text-sm font-medium">Search 7,400+ components, prompts, skills, subagents and rules</p>
                     <div className="mt-3 flex flex-wrap justify-center gap-1.5">
                       {["approval card", "marquee", "code review", "next.js", "typescript", "loader"].map((s) => (
                         <button

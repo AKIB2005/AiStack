@@ -1,0 +1,330 @@
+[
+  {
+    "slug": "announcement-badge",
+    "title": "Announcement Badge",
+    "summary": "A rounded pill for product news with a small tag and a title, in a neutral style or tinted with your own colors.",
+    "category": "primitives",
+    "tags": [
+      "announcement",
+      "badge",
+      "pill",
+      "news"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/announcement/index.tsx",
+      "name": "announcement",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "site-banner",
+    "title": "Site Banner",
+    "summary": "A dismissible full-width banner with an icon, a message, an action button and a close button. Works controlled or uncontrolled.",
+    "category": "feedback",
+    "tags": [
+      "banner",
+      "announcement",
+      "dismissible",
+      "notice"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/banner/index.tsx",
+      "name": "banner",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "choicebox",
+    "title": "Choicebox",
+    "summary": "Radio options laid out as selectable cards, each with a title, subtitle and description, for plans, tiers or settings.",
+    "category": "inputs-forms",
+    "tags": [
+      "radio",
+      "cards",
+      "select",
+      "plans"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/choicebox/index.tsx",
+      "name": "choicebox",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "combobox",
+    "title": "Creatable Combobox",
+    "summary": "A searchable select in a popover that can create a new option from what you typed when nothing matches.",
+    "category": "inputs-forms",
+    "tags": [
+      "combobox",
+      "select",
+      "search",
+      "autocomplete"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/combobox/index.tsx",
+      "name": "combobox",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "dialog-stack",
+    "title": "Dialog Stack",
+    "summary": "Dialogs that stack on top of each other, with previous dialogs peeking out behind, and Next and Back controls for multi-step flows.",
+    "category": "overlays",
+    "tags": [
+      "dialog",
+      "modal",
+      "wizard",
+      "steps"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/dialog-stack/index.tsx",
+      "name": "dialog-stack",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "link-preview",
+    "title": "Link Preview",
+    "summary": "A hover card for links that shows a cover image, a title and a description, so readers know where a link goes before clicking.",
+    "category": "overlays",
+    "tags": [
+      "hover card",
+      "link",
+      "preview",
+      "popover"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/glimpse/index.tsx",
+      "name": "glimpse",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "status-list",
+    "title": "Status List",
+    "summary": "A list grouped by status with colored headers where you drag items from one group to another, like a roadmap or issue tracker.",
+    "category": "interactive",
+    "tags": [
+      "drag and drop",
+      "list",
+      "roadmap",
+      "status"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/list/index.tsx",
+      "name": "list",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "mini-calendar",
+    "title": "Mini Calendar",
+    "summary": "A compact horizontal strip of days with previous and next buttons, for picking a day in booking and scheduling screens.",
+    "category": "inputs-forms",
+    "tags": [
+      "calendar",
+      "date",
+      "day picker",
+      "schedule"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/mini-calendar/index.tsx",
+      "name": "mini-calendar",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "pill-badge",
+    "title": "Pill Badges",
+    "summary": "Rounded pills with slots for an avatar, an avatar group, a status, a pulsing indicator, an up or down delta, or an icon.",
+    "category": "primitives",
+    "tags": [
+      "pill",
+      "badge",
+      "status",
+      "delta"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/pill/index.tsx",
+      "name": "pill",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "world-clock",
+    "title": "World Clock",
+    "summary": "A live list of the current time in several time zones with short labels, ticking every second, for distributed teams.",
+    "category": "data-display",
+    "tags": [
+      "time zone",
+      "clock",
+      "time",
+      "team"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/relative-time/index.tsx",
+      "name": "relative-time",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "story-reel",
+    "title": "Story Reel",
+    "summary": "A vertical 9:16 player for image and video stories with progress segments, tap zones, play and mute controls and auto-advance.",
+    "category": "interactive",
+    "tags": [
+      "stories",
+      "reel",
+      "player",
+      "media"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/reel/index.tsx",
+      "name": "reel",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "install-snippet",
+    "title": "Install Snippet",
+    "summary": "A tabbed command block with a copy button, for showing the same install command for npm, pnpm, bun or any other tool.",
+    "category": "data-display",
+    "tags": [
+      "code",
+      "install",
+      "copy",
+      "tabs"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/snippet/index.tsx",
+      "name": "snippet",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "status-indicator",
+    "title": "Status Indicator",
+    "summary": "A small status badge with a pinging dot and a label for online, offline, degraded and maintenance states.",
+    "category": "feedback",
+    "tags": [
+      "status",
+      "indicator",
+      "uptime",
+      "badge"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/status/index.tsx",
+      "name": "status",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "stories-carousel",
+    "title": "Stories Carousel",
+    "summary": "A swipeable row of story cards with an image or video, gradient overlays, a title and the author's avatar and name.",
+    "category": "interactive",
+    "tags": [
+      "carousel",
+      "stories",
+      "cards",
+      "media"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/stories/index.tsx",
+      "name": "stories",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "tag-select",
+    "title": "Tag Select",
+    "summary": "A multi-select for tags: chosen tags show as removable badges and a popover lets you search and toggle more.",
+    "category": "inputs-forms",
+    "tags": [
+      "tags",
+      "multi select",
+      "labels",
+      "combobox"
+    ],
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/tags/index.tsx",
+      "name": "tags",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "theme-switcher",
+    "title": "Theme Switcher",
+    "summary": "A three-way segmented control for light, dark and system themes, with an animated highlight behind the active icon.",
+    "category": "micro-interactions",
+    "tags": [
+      "theme",
+      "dark mode",
+      "toggle",
+      "segmented"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/theme-switcher/index.tsx",
+      "name": "theme-switcher",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  },
+  {
+    "slug": "stock-ticker",
+    "title": "Stock Ticker",
+    "summary": "A compact price row with a symbol, an icon or initials, a localized price and a green or red change, in any currency.",
+    "category": "data-display",
+    "tags": [
+      "stocks",
+      "price",
+      "finance",
+      "ticker"
+    ],
+    "origin": {
+      "repo": "https://github.com/haydenbleasel/kibo",
+      "path": "packages/ticker/index.tsx",
+      "name": "ticker",
+      "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+      "license": "MIT"
+    }
+  }
+]
