@@ -75,7 +75,7 @@ export default async function UserDetail({ params }: PageProps<"/admin/users/[id
           </div>
         </div>
         <div className="flex flex-wrap gap-2">
-          <UserActions id={user.id} email={user.email} role={user.role} banned={user.banned} self={id === admin.id} />
+          <UserActions id={user.id} email={user.email} banned={user.banned} self={id === admin.id || user.role === "admin"} />
         </div>
       </div>
 

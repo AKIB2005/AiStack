@@ -2,21 +2,20 @@
 
 import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
-import { Ban, Download, LogOut, ShieldCheck, ShieldOff, Trash2, Undo2 } from "lucide-react";
+import { Ban, Download, LogOut, Trash2, Undo2 } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { banUser, deleteUser, revokeSession, revokeSessions, setUserRole, unbanUser } from "../../actions";
+import { banUser, deleteUser, revokeSession, revokeSessions, unbanUser } from "../../actions";
 import { Btn, Field, Select, TextInput } from "../../_components/fields";
 import { report } from "../../resources/resource-table";
 
 interface Props {
   id: string;
   email: string;
-  role: string;
   banned: boolean;
   self: boolean;
 }
 
-export function UserActions({ id, email, role, banned, self }: Props) {
+export function UserActions({ id, email, banned, self }: Props) {
   const router = useRouter();
   const [pending, start] = useTransition();
   const [dialog, setDialog] = useState<"ban" | "delete" | null>(null);
@@ -40,15 +39,6 @@ export function UserActions({ id, email, role, banned, self }: Props) {
       </a>
       {!self && (
         <>
-          {role === "admin" ? (
-            <Btn disabled={pending} onClick={() => confirm("Remove admin rights from this user?") && run(() => setUserRole(id, "user"))}>
-              <ShieldOff className="size-4" /> Remove admin
-            </Btn>
-          ) : (
-            <Btn disabled={pending} onClick={() => confirm("Give this user full admin access?") && run(() => setUserRole(id, "admin"))}>
-              <ShieldCheck className="size-4" /> Make admin
-            </Btn>
-          )}
           <Btn disabled={pending} onClick={() => run(() => revokeSessions(id))}>
             <LogOut className="size-4" /> Sign out everywhere
           </Btn>

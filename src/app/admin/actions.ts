@@ -252,18 +252,6 @@ async function emailOf(userId: string) {
   return rows[0].email;
 }
 
-export async function setUserRole(userId: string, role: "admin" | "user"): Promise<ActionResult> {
-  return run(async () => {
-    const admin = await assertAdmin();
-    const id = UserId.parse(userId);
-    notSelf(admin, id, "change the role of");
-    const email = await emailOf(id);
-    await auth.api.setRole({ body: { userId: id, role }, headers: await headers() });
-    await audit(admin, role === "admin" ? "user.make-admin" : "user.remove-admin", email);
-    return role === "admin" ? "Now an admin." : "Admin rights removed.";
-  });
-}
-
 export async function banUser(userId: string, reason: string, days: number | null): Promise<ActionResult> {
   return run(async () => {
     const admin = await assertAdmin();

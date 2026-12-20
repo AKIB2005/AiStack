@@ -1,6 +1,6 @@
 "use client";
 
-import { Bookmark, LogOut, Plug, ShieldCheck } from "lucide-react";
+import { Bookmark, ChevronRight, LogOut, Plug } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -12,6 +12,20 @@ export function UserMenu() {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const router = useRouter();
+  // Extra links for this account (if any) come from the server, never from this bundle.
+  const [links, setLinks] = useState<{ href: string; label: string }[]>([]);
+  const signedIn = Boolean(data);
+  useEffect(() => {
+    if (!signedIn) return;
+    let live = true;
+    fetch("/api/me", { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((me: { links?: { href: string; label: string }[] } | null) => live && setLinks(me?.links ?? []))
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [signedIn]);
 
   useEffect(() => {
     if (!open) return;
@@ -55,11 +69,11 @@ export function UserMenu() {
             <div className="truncate text-sm font-semibold">{user.name}</div>
             <div className="truncate text-xs text-dim">{user.email}</div>
           </div>
-          {(user as { role?: string | null }).role === "admin" && (
-            <Link role="menuitem" href="/admin" onClick={() => setOpen(false)} className="mt-1 flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-semibold text-brand hover:bg-surface-2">
-              <ShieldCheck className="size-4" /> Admin panel
+          {links.map((l) => (
+            <Link key={l.href} role="menuitem" href={l.href} onClick={() => setOpen(false)} className="mt-1 flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-semibold text-brand hover:bg-surface-2">
+              <ChevronRight className="size-4" /> {l.label}
             </Link>
-          )}
+          ))}
           <Link role="menuitem" href="/saved" onClick={() => setOpen(false)} className="mt-1 flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm hover:bg-surface-2">
             <Bookmark className="size-4" /> Saved
           </Link>

@@ -29,7 +29,7 @@ Categories for every kind live in `src/content/taxonomy.ts`.
 | Overview | Users, weekly active people, item views and copies, a 30-day trend chart, top items, newest users |
 | Resources | Every item as the same card visitors see, with its live preview. Filter (live, hidden, edited, added, featured), hide, show or delete from the card or in bulk, quick-edit title, summary, category, tags and featured flag, see where an item was imported from |
 | Add resource | Publish a prompt, skill, subagent, rule set or HTML/CSS element (with live preview) without a deploy, or save it as a draft |
-| Users | Search, filter (active, admins, banned, Google or GitHub) and sort users; make or remove admins, ban with reason and length, sign out everywhere, end one session, delete an account, export a person's data as JSON |
+| Users | Search, filter (active, admins, banned, Google or GitHub) and sort users; ban with reason and length, sign out everywhere, end one session, delete an account, export a person's data as JSON |
 | Activity | Feed of views, copies, likes, saves and sign-ups for 24h, 7d, 30d or 90d, with top items |
 | Data | Table sizes, CSV exports (users, resources, likes, saves, activity, audit log), deleting old activity, cleaning up expired sessions |
 | Audit log | Every change made in the panel, with who made it |
@@ -45,7 +45,7 @@ How it works:
 update "user" set "role" = 'admin' where id = '<user id>';
 ```
 
-After that, admins can promote others from the Users page.
+There is one admin account; the panel has no way to promote others. After signing in, the panel also asks for a PIN (env `ADMIN_PIN`, set on Vercel as a sensitive variable). A correct PIN unlocks it for 12 hours on that browser; five wrong tries lock it for 15 minutes. The panel stays locked when `ADMIN_PIN` is not set.
 
 ## Run it
 

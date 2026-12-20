@@ -4,11 +4,14 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { createPortal } from "react-dom";
-import { Activity, ArrowUpRight, Boxes, Database, Home, LayoutDashboard, Menu, Plus, ScrollText, Users, X } from "lucide-react";
+import { Activity, ArrowUpRight, Boxes, Database, Home, LayoutDashboard, Lock, Menu, Plus, ScrollText, Users, X } from "lucide-react";
 import { LogoMark } from "@/components/logo";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { UserMenu } from "@/components/user-menu";
 import { cn } from "@/lib/utils";
+import { lockAdmin } from "../pin-actions";
+
+const UNLOCK = "/admin/unlock";
 
 const LINKS = [
   { href: "/admin", label: "Overview", icon: LayoutDashboard },
@@ -52,6 +55,8 @@ function Links({ onNavigate }: { onNavigate?: () => void }) {
 }
 
 export function AdminRail({ className }: { className?: string }) {
+  const pathname = usePathname();
+  if (pathname === UNLOCK) return <div className={className} />;
   return (
     <nav aria-label="Admin" className={cn("space-y-6 text-[15px]", className)}>
       <Links />
@@ -77,11 +82,12 @@ export function AdminRail({ className }: { className?: string }) {
 /** The site header (components/site-header.tsx) with an Admin badge and admin menu on mobile. */
 export function AdminHeader() {
   const [open, setOpen] = useState(false);
+  const locked = usePathname() === UNLOCK;
   return (
     <header className="sticky top-0 z-40 h-16 border-b border-line bg-surface/85 backdrop-blur">
       <div className="mx-auto flex h-full max-w-[1320px] items-center justify-between gap-3 px-3 sm:px-4">
         <div className="flex items-center gap-2">
-          <button type="button" onClick={() => setOpen(true)} aria-label="Open admin menu" className="flex size-9 items-center justify-center rounded-lg hover:bg-surface-2 lg:hidden">
+          <button type="button" onClick={() => setOpen(true)} aria-label="Open admin menu" className={cn("flex size-9 items-center justify-center rounded-lg hover:bg-surface-2 lg:hidden", locked && "hidden")}>
             <Menu className="size-5" />
           </button>
           <Link href="/admin" className="flex items-center gap-2" aria-label="AiStack admin">
@@ -100,6 +106,17 @@ export function AdminHeader() {
           >
             View site <ArrowUpRight className="size-4" />
           </Link>
+          {!locked && (
+            <form action={lockAdmin}>
+              <button
+                type="submit"
+                title="Lock the admin panel on this browser"
+                className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-line px-3 text-sm font-semibold text-fg transition hover:border-brand hover:text-brand"
+              >
+                <Lock className="size-4" /> <span className="hidden sm:inline">Lock</span>
+              </button>
+            </form>
+          )}
           <UserMenu />
         </nav>
       </div>

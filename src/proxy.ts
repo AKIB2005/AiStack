@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getSessionCookie } from "better-auth/cookies";
+import { auth } from "@/lib/auth";
 
 /**
  * Access rules for the whole site.
@@ -37,9 +38,34 @@ function limited(key: string, perMinute: number) {
   return recent.length > perMinute;
 }
 
-export function proxy(request: NextRequest) {
+/**
+ * The admin panel is invisible to everyone but the admin: any /admin request
+ * from someone else is answered exactly like a page that does not exist
+ * (rewritten to an unknown path), before any admin page, layout or data is sent.
+ */
+async function isAdmin(request: NextRequest) {
+  if (!getSessionCookie(request)) return false;
+  try {
+    const session = await auth.api.getSession({ headers: request.headers });
+    return (session?.user as { role?: string | null } | undefined)?.role === "admin";
+  } catch {
+    return false;
+  }
+}
+
+const NOT_FOUND_PATH = "/this-page-does-not-exist";
+
+export async function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
   const signedIn = Boolean(getSessionCookie(request));
+
+  if (pathname === "/admin" || pathname.startsWith("/admin/")) {
+    if (signedIn) {
+      if (await isAdmin(request)) return NextResponse.next({ headers: { "X-Robots-Tag": "noindex, nofollow", "Cache-Control": "private, no-store" } });
+      return NextResponse.rewrite(new URL(NOT_FOUND_PATH, request.url));
+    }
+    // Signed out: falls through to the same sign-in redirect as any other page.
+  }
   const ip = request.headers.get("x-real-ip") ?? request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
 
   if (pathname === "/login" && signedIn) return NextResponse.redirect(new URL("/home", request.url));

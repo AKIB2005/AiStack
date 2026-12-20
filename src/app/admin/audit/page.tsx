@@ -25,6 +25,8 @@ const LABEL: Record<string, string> = {
   "data.purge-events": "deleted old activity",
   "data.purge-sessions": "cleaned up expired sessions",
   "data.refresh-catalog": "refreshed the catalog",
+  "admin.pin-ok": "unlocked the admin panel",
+  "admin.pin-failed": "entered a wrong admin PIN",
 };
 
 export default async function AuditPage({ searchParams }: PageProps<"/admin/audit">) {
