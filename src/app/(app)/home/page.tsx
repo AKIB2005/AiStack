@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Check, Plug, Search } from "lucide-react";
+import { ArrowRight, Check, Plug } from "lucide-react";
 import { latest } from "@/content";
 import { toCard } from "@/content/card";
 import { COLLECTIONS, collectionItems } from "@/content/collections";
@@ -13,16 +13,6 @@ import { SITE } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "Home" };
 
-const INTENTS = [
-  { label: "AI chat UI", q: "chat" },
-  { label: "Approval flow", q: "approval" },
-  { label: "Animated hero", q: "text" },
-  { label: "Pricing section", q: "pricing" },
-  { label: "Code review", q: "code review" },
-  { label: "Next.js rules", q: "next.js" },
-  { label: "Testing", q: "test" },
-  { label: "Loader", q: "loader" },
-];
 
 /**
  * Home is a launchpad, not a second sidebar: say what you are building,
@@ -46,20 +36,9 @@ export default function HomePage() {
         <div className="relative">
           <Greeting />
           <p className="mt-2 max-w-xl text-dim">
-            What are you building today? Pick a starting point, or press{" "}
+            What are you building today? Pick a collection below, or press{" "}
             <kbd className="rounded border border-line bg-surface-2 px-1.5 font-mono text-xs">/</kbd> to search everything.
           </p>
-          <div className="mt-5 flex flex-wrap gap-2">
-            {INTENTS.map((i) => (
-              <Link
-                key={i.label}
-                href={`/search?q=${encodeURIComponent(i.q)}`}
-                className="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-3.5 py-1.5 text-sm font-medium transition hover:border-brand hover:text-brand"
-              >
-                <Search className="size-3.5 opacity-60" /> {i.label}
-              </Link>
-            ))}
-          </div>
         </div>
       </section>
 
