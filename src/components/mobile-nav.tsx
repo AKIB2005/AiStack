@@ -12,6 +12,7 @@ const LINKS = [
   ["/skills", "Claude Skills"],
   ["/agents", "Subagents"],
   ["/rules", "Agent Rules"],
+  ["/templates", "Templates"],
   ["/saved", "Saved"],
   ["/connect", "Connect your agent"],
 ] as const;

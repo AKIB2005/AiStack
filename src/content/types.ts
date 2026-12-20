@@ -1,4 +1,4 @@
-export type Kind = "components" | "prompts" | "skills" | "agents" | "rules";
+export type Kind = "components" | "prompts" | "skills" | "agents" | "rules" | "templates";
 
 export type SourceId =
   | "aistack"
@@ -127,4 +127,23 @@ export interface RuleResource extends Base {
   filename: string;
 }
 
-export type Resource = ComponentResource | PromptResource | SkillResource | AgentResource | RuleResource;
+/** The design language of a template, exported for AI tools (same shapes as common design-export formats). */
+export interface DesignExport {
+  /** design.md: a written spec an AI can follow (structure, colours, type, layout, depth, shapes, components). */
+  prompt: string;
+  /** :root { --x: ... } block. */
+  cssVars: string;
+  /** Design tokens as JSON text. */
+  tokens: string;
+  /** Tailwind theme extension (JS/TS config text). */
+  tailwind: string;
+}
+
+export interface TemplateResource extends Base {
+  kind: "templates";
+  /** The page itself lives in template-files/<slug>.html (served by /preview/templates and /raw/templates). */
+  bytes?: number;
+  design?: DesignExport;
+}
+
+export type Resource = ComponentResource | PromptResource | SkillResource | AgentResource | RuleResource | TemplateResource;

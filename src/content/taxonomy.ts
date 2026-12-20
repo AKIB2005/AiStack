@@ -120,6 +120,22 @@ export const KINDS: KindInfo[] = [
     ],
   },
 
+  {
+    id: "templates",
+    name: "Templates",
+    singular: "Template",
+    description:
+      "Complete website templates with a live preview and an AI-ready design export: design.md, CSS variables, tokens and a Tailwind config.",
+    icon: "LayoutTemplate",
+    categories: [
+      { id: "saas", name: "SaaS & Startup", icon: "Rocket", description: "Landing pages for software products, launches and startups." },
+      { id: "agency", name: "Agency & Business", icon: "Briefcase", description: "Studios, agencies, consultancies and company sites." },
+      { id: "portfolio", name: "Portfolio & Personal", icon: "Palette", description: "Portfolios, resumes and personal sites." },
+      { id: "app", name: "App & Product", icon: "Smartphone", description: "Mobile app promos and product showcase pages." },
+      { id: "dashboard", name: "Dashboards & Admin", icon: "ChartBar", description: "Admin panels, analytics and back-office screens." },
+      { id: "blog", name: "Blog, Docs & Events", icon: "BookOpen", description: "Blogs, documentation, events and coming-soon pages." },
+    ],
+  },
 ];
 
 export const SOURCES: Record<SourceId, Source> = {

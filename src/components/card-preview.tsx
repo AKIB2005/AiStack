@@ -11,6 +11,8 @@ import { LivePreview } from "./live-preview";
  */
 export function CardPreview({ slug, preview, htmlBase = "/preview/elements" }: { slug: string; preview: Preview; htmlBase?: string }) {
   if (preview.type === "text") return <TextPreview {...preview} />;
+  // Whole-site templates render at desktop width and scale down, like a screenshot.
+  if (preview.type === "template") return <VisualPreview slug={slug} kind="html" page htmlBase="/preview/templates" />;
   if (preview.type === "video") return <VideoPreview src={preview.src} />;
   return <VisualPreview slug={slug} kind={preview.type} page={preview.type === "html" && preview.page} htmlBase={htmlBase} />;
 }

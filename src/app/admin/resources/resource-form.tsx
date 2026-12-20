@@ -39,6 +39,7 @@ const KIND_HELP: Record<Kind, string> = {
   skills: "A Claude skill installed as .claude/skills/<slug>/SKILL.md.",
   agents: "A Claude Code subagent installed as .claude/agents/<slug>.md.",
   rules: "Project rules like AGENTS.md, CLAUDE.md or .cursorrules.",
+  templates: "Website templates are added through the repo, with their HTML and design export.",
 };
 
 function templates(kind: Kind, slug: string, title: string, summary: string): Record<string, string> {
@@ -52,6 +53,8 @@ function templates(kind: Kind, slug: string, title: string, summary: string): Re
       return { content: `# ${title || "Project rules"}\n\n## Code style\n\n- ...\n\n## Testing\n\n- ...\n` };
     case "prompts":
       return { prompt: `You are helping with {{task}}.\n\n1. ...\n2. ...\n` };
+    case "templates":
+      return {};
     case "components":
       return { html: `<button class="btn">Click me</button>`, cssCode: `.btn {\n  padding: 0.75rem 1.5rem;\n  border: 0;\n  border-radius: 0.75rem;\n  background: linear-gradient(135deg, #3b82f6, #7c3aed);\n  color: white;\n  font-weight: 600;\n  cursor: pointer;\n}` };
   }
@@ -111,7 +114,7 @@ export function ResourceForm({ mode, initial }: { mode: "create" | "update"; ini
             {mode === "create" && (
               <Field label="Kind" hint={KIND_HELP[v.kind]}>
                 <div className="flex flex-wrap gap-1.5">
-                  {KINDS.map((k) => (
+                  {KINDS.filter((k) => k.id !== "templates").map((k) => (
                     <button
                       key={k.id}
                       type="button"

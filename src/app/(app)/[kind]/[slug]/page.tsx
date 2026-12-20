@@ -15,6 +15,7 @@ import {
   type PromptResource,
   type Resource,
   type SkillResource,
+  type TemplateResource,
   type AgentResource,
   type RuleResource,
 } from "@/content";
@@ -36,6 +37,8 @@ import { CopyButton } from "@/components/copy-button";
 import { ResourceCard } from "@/components/resource-card";
 import { Tag } from "@/components/badges";
 import { Thumb } from "@/components/thumb";
+import { TemplateFrame } from "@/components/template-frame";
+import { DesignTabs } from "@/components/design-tabs";
 import { ItemTracker } from "@/components/item-tracker";
 
 /**
@@ -108,6 +111,7 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
           {r.kind === "skills" && <SkillBody r={r} />}
           {r.kind === "agents" && <AgentBody r={r} />}
           {r.kind === "rules" && <RuleBody r={r} />}
+          {r.kind === "templates" && <TemplateBody r={r} />}
         </article>
 
         <aside className="space-y-4">
@@ -155,6 +159,8 @@ function agentPrompt(r: Resource): string {
       return `Use the AiStack MCP to install the "${r.title}" subagent into .claude/agents, then use it for <task>.`;
     case "rules":
       return `Use the AiStack MCP to get the "${r.title}" rules and adapt them into this project's ${r.filename}.`;
+    case "templates":
+      return `Use the AiStack MCP to get the design prompt of the "${r.title}" template and apply its design language to <my product>.`;
   }
 }
 
@@ -389,6 +395,50 @@ function RuleBody({ r }: { r: RuleResource }) {
       </Section>
       <Section title="Rules" action={<a href={`/raw/rules/${r.slug}`} className="text-xs font-medium text-brand hover:underline">Raw file</a>}>
         <CodeBlock code={r.content} title={r.filename} wrap maxHeight={640} />
+      </Section>
+    </>
+  );
+}
+
+function TemplateBody({ r }: { r: TemplateResource }) {
+  const preview = `/preview/templates/${r.slug}/light`;
+  return (
+    <>
+      <section className="overflow-hidden rounded-xl border border-line bg-surface">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-4 py-2.5">
+          <div className="flex items-center gap-2">
+            <span className="flex gap-1.5" aria-hidden>
+              <span className="size-2.5 rounded-full bg-[#ff5f57]" />
+              <span className="size-2.5 rounded-full bg-[#febc2e]" />
+              <span className="size-2.5 rounded-full bg-[#28c840]" />
+            </span>
+            <span className="ml-1 font-mono text-xs text-dim">Live preview · desktop 1280px</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <a href={preview} target="_blank" rel="noreferrer" className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-line px-3 text-xs font-semibold hover:border-brand hover:text-brand">
+              Open full preview <ExternalLink className="size-3.5" />
+            </a>
+            <a href={`/raw/templates/${r.slug}`} download className="inline-flex h-8 items-center rounded-lg bg-fg px-3 text-xs font-semibold text-bg hover:opacity-90">
+              Download HTML{r.bytes ? ` · ${Math.round(r.bytes / 1024)} KB` : ""}
+            </a>
+          </div>
+        </div>
+        <TemplateFrame src={preview} title={`${r.title} preview`} />
+      </section>
+      {r.design ? (
+        <Section title="Design export">
+          <p className="-mt-1 mb-4 text-sm text-dim">
+            This template&apos;s design language, measured from its own CSS. Give the design prompt to an AI to build your product in this style, or drop
+            the tokens into your codebase.
+          </p>
+          <DesignTabs design={{ ...r.design, prompt: withSite(r.design.prompt) }} title={r.title} />
+        </Section>
+      ) : null}
+      <Section title="What you get">
+        <ul className="list-disc space-y-1 pl-5 text-sm text-dim">
+          <li>One self-contained <code className="font-mono">index.html</code>: styles inlined, no external requests, placeholder art you can swap.</li>
+          <li>Responsive layout, ready to adapt to your brand or to hand to your AI as a starting point.</li>
+        </ul>
       </Section>
     </>
   );

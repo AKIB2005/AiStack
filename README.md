@@ -11,6 +11,7 @@
 | Claude Skills | 1,069 | Hosted in full (SKILL.md + scripts/references), installable with one command. Extra files are served from `skill-files/`, generated at build time |
 | Subagents | 570 | Claude Code agent files for `.claude/agents/` |
 | Agent Rules | 704 | CLAUDE.md / AGENTS.md style rules, Cursor rules and Copilot instructions by stack |
+| Templates | 31 | Full website templates (SaaS, agency, portfolio, app, dashboard, blog/docs) with live previews, one-file HTML downloads and an AI-ready design export: design.md, CSS variables, tokens JSON and Tailwind config |
 
 Categories for every kind live in `src/content/taxonomy.ts`.
 

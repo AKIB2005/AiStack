@@ -17,7 +17,11 @@ const nextConfig: NextConfig = {
   // the optimizer has a monthly quota on the free plan that previews would use up.
   images: { unoptimized: true },
   // Skill extra files are read from disk at request time; ship them with that one route only.
-  outputFileTracingIncludes: { "/raw/skills/[slug]/[...path]": ["./skill-files/**/*"] },
+  outputFileTracingIncludes: {
+    "/raw/skills/[slug]/[...path]": ["./skill-files/**/*"],
+    "/raw/templates/[slug]": ["./template-files/**/*"],
+    "/preview/templates/[slug]/[theme]": ["./template-files/**/*"],
+  },
   async headers() {
     return [{ source: "/:path*", headers: SITE_HEADERS }];
   },

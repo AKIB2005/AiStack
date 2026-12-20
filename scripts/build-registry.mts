@@ -57,7 +57,7 @@ for (const path of walk(join(src, "content/docs"), ".md")) docs[basename(path, "
 
 /* ---------- pack data ---------- */
 
-const KINDS = ["components", "prompts", "skills", "agents", "rules"];
+const KINDS = ["components", "prompts", "skills", "agents", "rules", "templates"];
 const packImports: string[] = [];
 const packExports: string[] = [];
 const skillFilesDir = join(root, "skill-files");
@@ -65,6 +65,12 @@ const slimDir = join(src, "content/generated/skills");
 rmSync(skillFilesDir, { recursive: true, force: true });
 rmSync(slimDir, { recursive: true, force: true });
 mkdirSync(slimDir, { recursive: true });
+const templateFilesDir = join(root, "template-files");
+const slimTemplatesDir = join(src, "content/generated/templates");
+rmSync(templateFilesDir, { recursive: true, force: true });
+rmSync(slimTemplatesDir, { recursive: true, force: true });
+mkdirSync(templateFilesDir, { recursive: true });
+mkdirSync(slimTemplatesDir, { recursive: true });
 const componentItems: { slug: string; cssVars?: Record<string, Record<string, string>>; css?: Record<string, unknown> }[] = [];
 for (const kind of KINDS) {
   const files = walk(join(src, "content/data", kind), ".json");
@@ -86,6 +92,18 @@ for (const kind of KINDS) {
         });
       }
       importPath = join(slimDir, basename(path));
+      writeFileSync(importPath, JSON.stringify(data));
+    }
+    if (kind === "templates") {
+      // Template pages are large: write each to template-files/<slug>.html and keep only metadata in the bundle.
+      for (const t of data) {
+        if (typeof t.html !== "string") throw new Error(`template ${t.slug} has no html`);
+        if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(t.slug)) throw new Error(`bad template slug: ${t.slug}`);
+        writeFileSync(join(templateFilesDir, `${t.slug}.html`), t.html);
+        t.bytes = Buffer.byteLength(t.html);
+        delete t.html;
+      }
+      importPath = join(slimTemplatesDir, basename(path));
       writeFileSync(importPath, JSON.stringify(data));
     }
     packImports.push(`import ${id} from "@/${relative(src, importPath)}";`);

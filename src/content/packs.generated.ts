@@ -47,6 +47,9 @@ import rules_0 from "@/content/data/rules/cursor.json";
 import rules_1 from "@/content/data/rules/instructions.json";
 import rules_2 from "@/content/data/rules/mdc-rules.json";
 import rules_3 from "@/content/data/rules/playbook.json";
+import templates_0 from "@/content/generated/templates/classic.json";
+import templates_1 from "@/content/generated/templates/dashboards.json";
+import templates_2 from "@/content/generated/templates/modern.json";
 
 export const PACKS = {
   components: [...(components_0 as unknown[]), ...(components_1 as unknown[]), ...(components_2 as unknown[]), ...(components_3 as unknown[]), ...(components_4 as unknown[]), ...(components_5 as unknown[]), ...(components_6 as unknown[]), ...(components_7 as unknown[]), ...(components_8 as unknown[]), ...(components_9 as unknown[]), ...(components_10 as unknown[]), ...(components_11 as unknown[]), ...(components_12 as unknown[]), ...(components_13 as unknown[]), ...(components_14 as unknown[]), ...(components_15 as unknown[])],
@@ -54,4 +57,5 @@ export const PACKS = {
   skills: [...(skills_0 as unknown[]), ...(skills_1 as unknown[]), ...(skills_2 as unknown[]), ...(skills_3 as unknown[]), ...(skills_4 as unknown[]), ...(skills_5 as unknown[]), ...(skills_6 as unknown[]), ...(skills_7 as unknown[]), ...(skills_8 as unknown[]), ...(skills_9 as unknown[]), ...(skills_10 as unknown[]), ...(skills_11 as unknown[]), ...(skills_12 as unknown[]), ...(skills_13 as unknown[]), ...(skills_14 as unknown[]), ...(skills_15 as unknown[]), ...(skills_16 as unknown[]), ...(skills_17 as unknown[])],
   agents: [...(agents_0 as unknown[]), ...(agents_1 as unknown[]), ...(agents_2 as unknown[]), ...(agents_3 as unknown[]), ...(agents_4 as unknown[]), ...(agents_5 as unknown[]), ...(agents_6 as unknown[])],
   rules: [...(rules_0 as unknown[]), ...(rules_1 as unknown[]), ...(rules_2 as unknown[]), ...(rules_3 as unknown[])],
+  templates: [...(templates_0 as unknown[]), ...(templates_1 as unknown[]), ...(templates_2 as unknown[])],
 };

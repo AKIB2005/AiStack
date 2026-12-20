@@ -27,6 +27,7 @@ export interface CardData {
 export type CardPreview =
   | { type: "live" }
   | { type: "html"; page?: boolean }
+  | { type: "template" }
   | { type: "video"; src: string }
   | { type: "text"; label: string; body: string; mono: boolean };
 
@@ -52,6 +53,8 @@ function previewFor(r: Resource): CardPreview {
       return { type: "text", label: `${r.slug}.md`, body: clip(stripFrontmatter(r.content)), mono: true };
     case "rules":
       return { type: "text", label: r.filename.split("/").pop() ?? r.filename, body: clip(stripFrontmatter(r.content)), mono: true };
+    case "templates":
+      return { type: "template" };
   }
 }
 
