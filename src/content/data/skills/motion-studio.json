@@ -16,8 +16,7 @@
       "name": "motion-brief-writer",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/motion-brief-writer.webm"
+    }
   },
   {
     "slug": "motion-prompt-writer",
@@ -36,8 +35,7 @@
       "name": "motion-prompt-writer",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/motion-prompt-writer.webm"
+    }
   },
   {
     "slug": "brand-intake",
@@ -56,8 +54,7 @@
       "name": "brand-intake",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/brand-intake.webm"
+    }
   },
   {
     "slug": "reference-to-motion",
@@ -76,8 +73,7 @@
       "name": "reference-to-motion",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/reference-to-motion.webm"
+    }
   },
   {
     "slug": "newsletter-promo",
@@ -96,8 +92,7 @@
       "name": "newsletter-promo",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/newsletter-promo.webm"
+    }
   },
   {
     "slug": "model-showdown",
@@ -116,8 +111,7 @@
       "name": "model-showdown",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/model-showdown.webm"
+    }
   },
   {
     "slug": "apple-launch-film",
@@ -136,8 +130,7 @@
       "name": "apple-launch-film",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/apple-launch-film.webm"
+    }
   },
   {
     "slug": "reel-export",
@@ -156,8 +149,7 @@
       "name": "reel-export",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/reel-export.webm"
+    }
   },
   {
     "slug": "vox-explainer",
@@ -176,7 +168,6 @@
       "name": "vox-explainer",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/vox-explainer.webm"
+    }
   }
 ]

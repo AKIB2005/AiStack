@@ -17,8 +17,7 @@
       "name": "shadertoy",
       "commit": "68d57b8bad690a5fc26245d7bcd670bc535503be",
       "license": "MIT"
-    },
-    "video": "/skill-videos/shadertoy-glsl-effects.webm"
+    }
   },
   {
     "slug": "pts-generative-geometry",
@@ -38,8 +37,7 @@
       "name": "pts",
       "commit": "c9f3d9ba08ea1a2285e178f0d0a4d8b159b8e2c2",
       "license": "Apache-2.0"
-    },
-    "video": "/skill-videos/pts-generative-geometry.webm"
+    }
   },
   {
     "slug": "immediate-mode-canvas-sketch",
@@ -59,8 +57,7 @@
       "name": "klint",
       "commit": "1f9af8586661fe9c3f8c03e5d9b78534727954d4",
       "license": "MIT"
-    },
-    "video": "/skill-videos/immediate-mode-canvas-sketch.webm"
+    }
   },
   {
     "slug": "gpu-vertex-displacement",
@@ -80,8 +77,7 @@
       "name": "td-glsl-vertex",
       "commit": "8616953f90933cd25205c77b40f5db0a94b46f74",
       "license": "MIT"
-    },
-    "video": "/skill-videos/gpu-vertex-displacement.webm"
+    }
   },
   {
     "slug": "gpu-particle-compute",
@@ -101,8 +97,7 @@
       "name": "td-pops",
       "commit": "8616953f90933cd25205c77b40f5db0a94b46f74",
       "license": "MIT"
-    },
-    "video": "/skill-videos/gpu-particle-compute.webm"
+    }
   },
   {
     "slug": "procedural-terrain-3d",
@@ -122,8 +117,7 @@
       "name": "THREE.Terrain",
       "commit": "c26841268bec85115040fde1a310a277dd9368bf",
       "license": "MIT"
-    },
-    "video": "/skill-videos/procedural-terrain-3d.webm"
+    }
   },
   {
     "slug": "declarative-3d-react-scenes",
@@ -143,8 +137,7 @@
       "name": "react-three-fiber",
       "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
       "license": "MIT"
-    },
-    "video": "/skill-videos/declarative-3d-react-scenes.webm"
+    }
   },
   {
     "slug": "lightweight-3d-decor",
@@ -164,8 +157,7 @@
       "name": "lightweight-3d-effects",
       "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
       "license": "MIT"
-    },
-    "video": "/skill-videos/lightweight-3d-decor.webm"
+    }
   },
   {
     "slug": "shader-backgrounds-video",
@@ -185,8 +177,7 @@
       "name": "paper-shaders",
       "commit": "75f4575491fefad0afcc718e1d042ea3c2af160c",
       "license": "MIT"
-    },
-    "video": "/skill-videos/shader-backgrounds-video.webm"
+    }
   },
   {
     "slug": "glsl-custom-materials",
@@ -206,8 +197,7 @@
       "name": "glsl-shaders",
       "commit": "6993d88a66ec2145c13aab2c83b72ce090fd3927",
       "license": "MIT"
-    },
-    "video": "/skill-videos/glsl-custom-materials.webm"
+    }
   },
   {
     "slug": "node-shader-materials",
@@ -227,7 +217,6 @@
       "name": "tsl",
       "commit": "5a92e0d56d9a8227394d14f8ea6801a56021b5e6",
       "license": "MIT"
-    },
-    "video": "/skill-videos/node-shader-materials.webm"
+    }
   }
 ]

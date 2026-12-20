@@ -17,8 +17,7 @@
       "name": "gsap",
       "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
       "license": "Apache-2.0"
-    },
-    "video": "/skill-videos/timeline-tweens-stagger.webm"
+    }
   },
   {
     "slug": "react-spring-layout",
@@ -38,8 +37,7 @@
       "name": "framer-motion",
       "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
       "license": "Apache-2.0"
-    },
-    "video": "/skill-videos/react-spring-layout.webm"
+    }
   },
   {
     "slug": "vector-logo-animation",
@@ -59,8 +57,7 @@
       "name": "lottie",
       "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
       "license": "Apache-2.0"
-    },
-    "video": "/skill-videos/vector-logo-animation.webm"
+    }
   },
   {
     "slug": "3d-scene-webgl",
@@ -80,8 +77,7 @@
       "name": "three-js",
       "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
       "license": "Apache-2.0"
-    },
-    "video": "/skill-videos/3d-scene-webgl.webm"
+    }
   },
   {
     "slug": "staggered-grid-animation",
@@ -101,8 +97,7 @@
       "name": "anime-js",
       "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
       "license": "Apache-2.0"
-    },
-    "video": "/skill-videos/staggered-grid-animation.webm"
+    }
   },
   {
     "slug": "code-drawn-animation",
@@ -122,8 +117,7 @@
       "name": "javascript-animation",
       "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
       "license": "MIT"
-    },
-    "video": "/skill-videos/code-drawn-animation.webm"
+    }
   },
   {
     "slug": "data-chart-race",
@@ -143,8 +137,7 @@
       "name": "chart-animation",
       "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
       "license": "MIT"
-    },
-    "video": "/skill-videos/data-chart-race.webm"
+    }
   },
   {
     "slug": "animated-infographic-explainer",
@@ -164,8 +157,7 @@
       "name": "animated-infographic",
       "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
       "license": "MIT"
-    },
-    "video": "/skill-videos/animated-infographic-explainer.webm"
+    }
   },
   {
     "slug": "particle-milestone-reveal",
@@ -185,8 +177,7 @@
       "name": "milestone-reveal",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/particle-milestone-reveal.webm"
+    }
   },
   {
     "slug": "cinematic-3d-titles",
@@ -206,8 +197,7 @@
       "name": "title-sequence-3d",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/cinematic-3d-titles.webm"
+    }
   },
   {
     "slug": "premium-motion-effects",
@@ -227,7 +217,6 @@
       "name": "motion-effects",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/premium-motion-effects.webm"
+    }
   }
 ]

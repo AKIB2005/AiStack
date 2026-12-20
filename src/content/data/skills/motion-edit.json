@@ -18,8 +18,7 @@
       "name": "ffmpeg-usage",
       "commit": "b88cb5ce08337ab55c66c67674100b8de29cf232",
       "license": "MIT"
-    },
-    "video": "/skill-videos/ffmpeg-media-recipes.webm"
+    }
   },
   {
     "slug": "burned-in-subtitles",
@@ -40,8 +39,7 @@
       "name": "ffmpeg-subtitles",
       "commit": "5014c1e8b23fd3e18d49926d9aa147d15a3aa08e",
       "license": "MIT"
-    },
-    "video": "/skill-videos/burned-in-subtitles.webm"
+    }
   },
   {
     "slug": "gif-contact-sheet",
@@ -62,8 +60,7 @@
       "name": "ffmpeg-frames-images",
       "commit": "5014c1e8b23fd3e18d49926d9aa147d15a3aa08e",
       "license": "MIT"
-    },
-    "video": "/skill-videos/gif-contact-sheet.webm"
+    }
   },
   {
     "slug": "speed-ramp-remap",
@@ -84,8 +81,7 @@
       "name": "ffmpeg-speed-time",
       "commit": "5014c1e8b23fd3e18d49926d9aa147d15a3aa08e",
       "license": "MIT"
-    },
-    "video": "/skill-videos/speed-ramp-remap.webm"
+    }
   },
   {
     "slug": "podcast-to-video",
@@ -106,8 +102,7 @@
       "name": "workflow-podcast-pipeline",
       "commit": "5014c1e8b23fd3e18d49926d9aa147d15a3aa08e",
       "license": "MIT"
-    },
-    "video": "/skill-videos/podcast-to-video.webm"
+    }
   },
   {
     "slug": "shorts-clip-cutter",
@@ -128,8 +123,7 @@
       "name": "shorts-cutter",
       "commit": "e6bec9a01ee7d520eaad5dfa6ba08c9acca1375a",
       "license": "MIT"
-    },
-    "video": "/skill-videos/shorts-clip-cutter.webm"
+    }
   },
   {
     "slug": "shorts-script-writer",
@@ -150,8 +144,7 @@
       "name": "youtube-shorts",
       "commit": "e7613660a16a709c833ca7f69aa52283d2c9a9a8",
       "license": "MIT"
-    },
-    "video": "/skill-videos/shorts-script-writer.webm"
+    }
   },
   {
     "slug": "youtube-thumbnail-designer",
@@ -172,8 +165,7 @@
       "name": "youtube-thumbnails",
       "commit": "73432d297a50d8a953859de2e71cdf5a96918454",
       "license": "MIT"
-    },
-    "video": "/skill-videos/youtube-thumbnail-designer.webm"
+    }
   },
   {
     "slug": "video-prompt-craft",
@@ -194,8 +186,7 @@
       "name": "video-prompt-craft",
       "commit": "b754ac289af13165f14d9e30a772dcb78050bf3e",
       "license": "MIT"
-    },
-    "video": "/skill-videos/video-prompt-craft.webm"
+    }
   },
   {
     "slug": "reel-storyboard",
@@ -216,8 +207,7 @@
       "name": "storyboard",
       "commit": "f6d76a089bd606766e0149beb710399de4a329cb",
       "license": "MIT"
-    },
-    "video": "/skill-videos/reel-storyboard.webm"
+    }
   },
   {
     "slug": "natural-language-video-edit",
@@ -238,7 +228,6 @@
       "name": "video-editing-skill",
       "commit": "7dc6e1da66f43eff44c3692d4b84e06aef6590b6",
       "license": "MIT"
-    },
-    "video": "/skill-videos/natural-language-video-edit.webm"
+    }
   }
 ]

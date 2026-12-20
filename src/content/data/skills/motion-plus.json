@@ -17,8 +17,7 @@
       "name": "remotion-video",
       "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
       "license": "MIT"
-    },
-    "video": "/skill-videos/remotion-composition-video.webm"
+    }
   },
   {
     "slug": "step-by-step-explainer",
@@ -38,8 +37,7 @@
       "name": "explainer-video",
       "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
       "license": "MIT"
-    },
-    "video": "/skill-videos/step-by-step-explainer.webm"
+    }
   },
   {
     "slug": "motion-art-direction-board",
@@ -59,8 +57,7 @@
       "name": "motion-art-direction",
       "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
       "license": "MIT"
-    },
-    "video": "/skill-videos/motion-art-direction-board.webm"
+    }
   },
   {
     "slug": "presenter-b-roll-cut",
@@ -80,8 +77,7 @@
       "name": "talking-head-b-roll",
       "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
       "license": "MIT"
-    },
-    "video": "/skill-videos/presenter-b-roll-cut.webm"
+    }
   },
   {
     "slug": "repo-launch-reel",
@@ -101,7 +97,6 @@
       "name": "repo-launch-video",
       "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
       "license": "MIT"
-    },
-    "video": "/skill-videos/repo-launch-reel.webm"
+    }
   }
 ]

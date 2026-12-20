@@ -18,7 +18,6 @@
       "name": "motion",
       "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
       "license": "Apache-2.0"
-    },
-    "video": "/skill-videos/motion-one-vanilla.webm"
+    }
   }
 ]

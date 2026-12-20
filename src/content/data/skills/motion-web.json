@@ -18,8 +18,7 @@
       "name": "21-animation-fundamentals",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/motion-fundamentals.webm"
+    }
   },
   {
     "slug": "timeline-sequencing",
@@ -40,8 +39,7 @@
       "name": "22-gsap",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/timeline-sequencing.webm"
+    }
   },
   {
     "slug": "react-motion-layout",
@@ -62,8 +60,7 @@
       "name": "25-framer-motion",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/react-motion-layout.webm"
+    }
   },
   {
     "slug": "canvas-particles",
@@ -83,8 +80,7 @@
       "name": "30-canvas-animation",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/canvas-particles.webm"
+    }
   },
   {
     "slug": "svg-path-animation",
@@ -104,8 +100,7 @@
       "name": "31-svg-animation",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/svg-path-animation.webm"
+    }
   },
   {
     "slug": "kinetic-typography",
@@ -126,8 +121,7 @@
       "name": "32-text-animation",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/kinetic-typography.webm"
+    }
   },
   {
     "slug": "parallax-depth",
@@ -147,8 +141,7 @@
       "name": "33-parallax",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/parallax-depth.webm"
+    }
   },
   {
     "slug": "horizontal-scroll-story",
@@ -168,8 +161,7 @@
       "name": "34-horizontal-scroll",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/horizontal-scroll-story.webm"
+    }
   },
   {
     "slug": "micro-interactions-polish",
@@ -190,8 +182,7 @@
       "name": "37-micro-interactions",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/micro-interactions-polish.webm"
+    }
   },
   {
     "slug": "page-view-transitions",
@@ -211,8 +202,7 @@
       "name": "38-page-transitions",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/page-view-transitions.webm"
+    }
   },
   {
     "slug": "loading-skeletons",
@@ -232,8 +222,7 @@
       "name": "39-loading-experiences",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/loading-skeletons.webm"
+    }
   },
   {
     "slug": "custom-cursor-effects",
@@ -253,8 +242,7 @@
       "name": "40-cursor-effects",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/custom-cursor-effects.webm"
+    }
   },
   {
     "slug": "lottie-vector-animation",
@@ -274,7 +262,6 @@
       "name": "46-lottie",
       "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
       "license": "MIT"
-    },
-    "video": "/skill-videos/lottie-vector-animation.webm"
+    }
   }
 ]

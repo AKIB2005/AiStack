@@ -68,7 +68,7 @@ export const KINDS: KindInfo[] = [
       "Folders of instructions, scripts and references that Claude loads when a task needs them.",
     icon: "GraduationCap",
     categories: [
-      { id: "motion", name: "Motion & Video", icon: "Clapperboard", description: "Animation, motion design and video made with code. Each one has a sample video." },
+      { id: "motion", name: "Motion & Video", icon: "Clapperboard", description: "Animation, motion design and video made with code." },
       { id: "frontend-design", name: "Frontend & Design", icon: "PenTool", description: "Visual design, UI building and component libraries." },
       { id: "development", name: "Development", icon: "Code", description: "Coding workflows, APIs, MCP servers and conventions." },
       { id: "testing-qa", name: "Testing & QA", icon: "ShieldCheck", description: "Browser testing, audits and review checklists." },

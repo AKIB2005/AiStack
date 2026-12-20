@@ -18,8 +18,7 @@
       "name": "phaser-core",
       "commit": "1e619cac4bf25e9974e128e8a4c583716ad26ed8",
       "license": "MIT"
-    },
-    "video": "/skill-videos/phaser-game-scene-setup.webm"
+    }
   },
   {
     "slug": "godot-animation-player-tracks",
@@ -40,8 +39,7 @@
       "name": "godot-animation",
       "commit": "1e619cac4bf25e9974e128e8a4c583716ad26ed8",
       "license": "MIT"
-    },
-    "video": "/skill-videos/godot-animation-player-tracks.webm"
+    }
   },
   {
     "slug": "explainer-video-scene-planner",
@@ -62,8 +60,7 @@
       "name": "manim-composer",
       "commit": "1e619cac4bf25e9974e128e8a4c583716ad26ed8",
       "license": "MIT"
-    },
-    "video": "/skill-videos/explainer-video-scene-planner.webm"
+    }
   },
   {
     "slug": "flutter-declarative-cue-motion",
@@ -84,8 +81,7 @@
       "name": "cue-animations",
       "commit": "93422db69d850fa033736df21912dc635a45c409",
       "license": "MIT"
-    },
-    "video": "/skill-videos/flutter-declarative-cue-motion.webm"
+    }
   },
   {
     "slug": "whiteboard-draw-on-explainer",
@@ -106,8 +102,7 @@
       "name": "whiteboard-animation",
       "commit": "9daaea4699611882d85b250ac75a9ae28ffc399e",
       "license": "MIT"
-    },
-    "video": "/skill-videos/whiteboard-draw-on-explainer.webm"
+    }
   },
   {
     "slug": "isometric-stack-build",
@@ -128,8 +123,7 @@
       "name": "isometric-animation",
       "commit": "9daaea4699611882d85b250ac75a9ae28ffc399e",
       "license": "MIT"
-    },
-    "video": "/skill-videos/isometric-stack-build.webm"
+    }
   },
   {
     "slug": "css-utility-animation-classes",
@@ -150,8 +144,7 @@
       "name": "tailwind-animations",
       "commit": "57ae165aaa55b10fbf9a8bd8169b09ed7607f85e",
       "license": "MIT"
-    },
-    "video": "/skill-videos/css-utility-animation-classes.webm"
+    }
   },
   {
     "slug": "html-slide-deck-presentation",
@@ -172,8 +165,7 @@
       "name": "revealjs",
       "commit": "54326f48f652a2c541132fbe7403151a2b96bbc7",
       "license": "MIT"
-    },
-    "video": "/skill-videos/html-slide-deck-presentation.webm"
+    }
   },
   {
     "slug": "data-story-chart-video",
@@ -194,7 +186,6 @@
       "name": "plotbeat",
       "commit": "5031401885aa0ee99aca36fd6a22f83905036cbf",
       "license": "MIT"
-    },
-    "video": "/skill-videos/data-story-chart-video.webm"
+    }
   }
 ]

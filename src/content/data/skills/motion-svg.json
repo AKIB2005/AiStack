@@ -18,8 +18,7 @@
       "name": "compose-animation",
       "commit": "bb5b81ed474a40e5aad0d8a1115044af963a0ea9",
       "license": "MIT"
-    },
-    "video": "/skill-videos/jetpack-compose-motion.webm"
+    }
   },
   {
     "slug": "flutter-motion-patterns",
@@ -40,8 +39,7 @@
       "name": "flutter-animate",
       "commit": "f74c0745ffb1c564ad54bcb736b673c471f6041f",
       "license": "Apache-2.0"
-    },
-    "video": "/skill-videos/flutter-motion-patterns.webm"
+    }
   },
   {
     "slug": "react-native-motion-decisions",
@@ -62,8 +60,7 @@
       "name": "animate-expo",
       "commit": "1e619cac4bf25e9974e128e8a4c583716ad26ed8",
       "license": "MIT"
-    },
-    "video": "/skill-videos/react-native-motion-decisions.webm"
+    }
   },
   {
     "slug": "apple-motion-haptics",
@@ -84,8 +81,7 @@
       "name": "gas-design-apple-motion-haptics",
       "commit": "1e619cac4bf25e9974e128e8a4c583716ad26ed8",
       "license": "MIT"
-    },
-    "video": "/skill-videos/apple-motion-haptics.webm"
+    }
   },
   {
     "slug": "motion-timing-tokens",
@@ -106,8 +102,7 @@
       "name": "gas-design-ix-motion-timing",
       "commit": "1e619cac4bf25e9974e128e8a4c583716ad26ed8",
       "license": "MIT"
-    },
-    "video": "/skill-videos/motion-timing-tokens.webm"
+    }
   },
   {
     "slug": "svg-craft-animation",
@@ -128,8 +123,7 @@
       "name": "svg-craft",
       "commit": "97d3ace2258cc451bee72e2511694a0acd2be9f9",
       "license": "Apache-2.0"
-    },
-    "video": "/skill-videos/svg-craft-animation.webm"
+    }
   },
   {
     "slug": "skeletal-2d-rigging",
@@ -150,8 +144,7 @@
       "name": "spine-skeletal",
       "commit": "cdd133e8fd71b45fb519c49cd3532b1bed3ec83c",
       "license": "MIT"
-    },
-    "video": "/skill-videos/skeletal-2d-rigging.webm"
+    }
   },
   {
     "slug": "unity-animator-controllers",
@@ -172,8 +165,7 @@
       "name": "unity-animation",
       "commit": "1e619cac4bf25e9974e128e8a4c583716ad26ed8",
       "license": "Apache-2.0"
-    },
-    "video": "/skill-videos/unity-animator-controllers.webm"
+    }
   },
   {
     "slug": "blender-keyframe-animation",
@@ -194,8 +186,7 @@
       "name": "blender-animation",
       "commit": "1e619cac4bf25e9974e128e8a4c583716ad26ed8",
       "license": "MIT"
-    },
-    "video": "/skill-videos/blender-keyframe-animation.webm"
+    }
   },
   {
     "slug": "blender-character-rigging",
@@ -216,7 +207,6 @@
       "name": "scenario-blender-rigging",
       "commit": "1e619cac4bf25e9974e128e8a4c583716ad26ed8",
       "license": "MIT"
-    },
-    "video": "/skill-videos/blender-character-rigging.webm"
+    }
   }
 ]

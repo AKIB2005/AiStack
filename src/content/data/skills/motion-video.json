@@ -32,7 +32,6 @@
       "commit": "f76b998b8835f4f5a89e2485b531497dffc0c407",
       "license": "MIT"
     },
-    "video": "/skill-videos/react-motion-graphics-video.mp4",
     "featured": true
   },
   {
@@ -72,7 +71,6 @@
       "commit": "a0048d9e265499038f34a9aa58ff16d306b5034c",
       "license": "MIT"
     },
-    "video": "/skill-videos/math-animation-video.gif",
     "featured": true
   },
   {
@@ -116,7 +114,6 @@
       "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
       "license": "MIT"
     },
-    "video": "/skill-videos/html-motion-design-video.gif",
     "featured": true
   },
   {
@@ -138,7 +135,6 @@
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
     },
-    "video": "/skill-videos/launch-video-motion.gif",
     "featured": true
   },
   {
@@ -160,7 +156,6 @@
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
     },
-    "video": "/skill-videos/animated-chart-video.webm",
     "featured": true
   },
   {
@@ -181,8 +176,7 @@
       "name": "loop-cover",
       "commit": "229022ebca76972e119e36ada23a1648d51665ab",
       "license": "MIT"
-    },
-    "video": "/skill-videos/loop-cover-animation.webm"
+    }
   },
   {
     "slug": "lower-thirds-overlay",
@@ -216,8 +210,7 @@
       "name": "lower-thirds",
       "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
       "license": "MIT"
-    },
-    "video": "/skill-videos/lower-thirds-overlay.webm"
+    }
   },
   {
     "slug": "animation-principles-motion",
@@ -267,7 +260,6 @@
       "name": "animation-principles",
       "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
       "license": "MIT"
-    },
-    "video": "/skill-videos/animation-principles-motion.webm"
+    }
   }
 ]
