@@ -8,7 +8,7 @@
 |---|---|---|
 | Components | 3,273 | 936 React components with live previews, docs and our own shadcn registry (including charts, dashboards, app blocks and AI agent UI); 2,337 pure HTML/CSS elements and page sections |
 | Prompts | 1,955 | Coding prompts, slash commands, reusable thinking patterns and a large general library (writing, business, education, ...) |
-| Claude Skills | 1,053 | Hosted in full (SKILL.md + scripts/references), installable with one command. Extra files are served from `skill-files/`, generated at build time |
+| Claude Skills | 1,060 | Hosted in full (SKILL.md + scripts/references), installable with one command. Extra files are served from `skill-files/`, generated at build time |
 | Subagents | 570 | Claude Code agent files for `.claude/agents/` |
 | Agent Rules | 704 | CLAUDE.md / AGENTS.md style rules, Cursor rules and Copilot instructions by stack |
 
