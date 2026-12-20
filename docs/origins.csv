@@ -5321,6 +5321,8 @@ kind,pack,slug,upstream_name,repo,path,commit,license
 "skills","examples","web-artifacts-builder","web-artifacts-builder","https://github.com/anthropics/skills","skills/web-artifacts-builder/SKILL.md","c82f95bc9d46711013adb11f692bcd915f559ce0","Apache-2.0"
 "skills","examples","webapp-testing","webapp-testing","https://github.com/anthropics/skills","skills/webapp-testing/SKILL.md","c82f95bc9d46711013adb11f692bcd915f559ce0","Apache-2.0"
 "skills","examples","xlsx","xlsx","https://github.com/anthropics/skills","skills/xlsx/SKILL.md","c82f95bc9d46711013adb11f692bcd915f559ce0","Apache-2.0"
+"skills","motion-extra","css-animation-transitions","css","https://github.com/Mindrally/skills","css/SKILL.md","7682ca77710e0971eab4e0ae5dddfa281aea0ba5","Apache-2.0"
+"skills","motion-extra","pixi-2d-webgl-sprites","pixi-js","https://github.com/Mindrally/skills","pixi-js/SKILL.md","7682ca77710e0971eab4e0ae5dddfa281aea0ba5","Apache-2.0"
 "skills","motion-lab","motion-one-vanilla","motion","https://github.com/Mindrally/skills","motion/SKILL.md","7682ca77710e0971eab4e0ae5dddfa281aea0ba5","Apache-2.0"
 "skills","motion-more","timeline-tweens-stagger","gsap","https://github.com/Mindrally/skills","gsap/SKILL.md","7682ca77710e0971eab4e0ae5dddfa281aea0ba5","Apache-2.0"
 "skills","motion-more","react-spring-layout","framer-motion","https://github.com/Mindrally/skills","framer-motion/SKILL.md","7682ca77710e0971eab4e0ae5dddfa281aea0ba5","Apache-2.0"
