@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Suspense } from "react";
 import { Check } from "lucide-react";
 import { Logo, LogoMark } from "@/components/logo";
@@ -45,7 +46,9 @@ export default function LoginPage() {
             </Suspense>
           </div>
           <p className="mt-8 text-xs leading-relaxed text-subtle">
-            By continuing you agree to use AiStack responsibly. We only read your name, email and avatar from your account, and never post on your behalf.
+            By continuing you agree to the{" "}
+            <Link href="/terms" className="underline hover:text-fg">Terms of Use</Link>. We only read your name, email and avatar from your account, and never post on your
+            behalf.
           </p>
         </div>
       </main>

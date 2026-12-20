@@ -38,7 +38,7 @@ Stack: Next.js 16 (App Router, Cache Components), React 19, TypeScript (strict),
   claude mcp add --transport http aistack https://<your-domain>/api/mcp
   ```
 - **shadcn registry** for AiStack components: `npx shadcn@latest add https://<your-domain>/r/<name>.json`
-- **llms.txt**: `/llms.txt` lists the whole catalog with install commands.
+- **llms.txt**: `/llms.txt` states the usage policy for AI systems (no scraping, no training) and how agents may connect.
 - **Raw skills**: `/raw/skills/<slug>` serves each AiStack SKILL.md.
 
 ## Project structure
@@ -70,10 +70,14 @@ docs/IMPORT_SPEC.md      how to import a new pack
 - **Single prompt or skill by hand:** add an entry in `src/content/prompts.ts` or `src/content/skills.ts`.
 - **New category:** add it to `KINDS` in `src/content/taxonomy.ts` first.
 
-## Sources and licenses
+## License and content protection
 
-Everything hosted here comes from projects whose licenses allow copying and modifying (MIT, Apache-2.0, CC0, CC-BY). Their notices are kept, as those licenses require, in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (generated from `third-party/`) and in a short header in each copied source file. AiStack's own items are MIT. Visitors see everything under the AiStack name.
-
+- **Code:** MIT ([LICENSE](LICENSE)).
+- **Name, logo, catalog and site content:** reserved ([NOTICE](NOTICE), and the live site's `/terms`).
+- **Third-party code:** keeps its own license ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), generated from `third-party/`); a short header in each copied file.
+- **Anti-scraping:** the site requires sign-in; signed-out visitors and bots only get a public teaser per item (`/p/...`, no code). Install endpoints and the MCP server are rate limited per IP in `src/proxy.ts`, the MCP server caps bulk listing, and `llms.txt` is a usage policy rather than a catalog dump.
+- **AI training opt-out:** `robots.txt` blocks known AI crawlers, plus `ai.txt`, `/.well-known/tdmrep.json`, `X-Robots-Tag: noai` and `tdm-reservation` headers, and the Terms of Use.
+- **Security:** see [SECURITY.md](SECURITY.md).
 
 **Tracking where items came from.** Every imported item has an `origin` field in its pack JSON (`repo`, `path`, upstream `name`, `commit`, `license`, and a `match` confidence). It is never shown on the site. The build also writes `docs/origins.csv` with one row per item, for reviews and license checks. `scripts/maintenance/match-origins.py` rebuilds these records from local clones of the upstream repos.
 

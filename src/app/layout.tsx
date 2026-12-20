@@ -12,6 +12,13 @@ export const metadata: Metadata = {
   title: { default: `${SITE.name}: the UI stack for AI agents`, template: `%s · ${SITE.name}` },
   description: `${SITE.tagline} Install anything with one command, or let your agent do it through MCP.`,
   applicationName: SITE.name,
+  keywords: ["React components", "shadcn", "AI agents", "Claude skills", "subagents", "Cursor rules", "CLAUDE.md", "prompts", "MCP", "UI library", "Tailwind"],
+  authors: [{ name: "AiStack" }],
+  creator: "AiStack",
+  publisher: "AiStack",
+  category: "technology",
+  robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  other: { robots: "noai, noimageai", "tdm-reservation": "1" },
   openGraph: {
     siteName: SITE.name,
     type: "website",

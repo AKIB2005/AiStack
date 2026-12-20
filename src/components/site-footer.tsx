@@ -12,7 +12,7 @@ export function SiteFooter() {
         </p>
         <nav className="flex gap-4">
           <Link href="/connect" className="hover:text-fg">Connect your agent</Link>
-          <Link href="/llms.txt" className="hover:text-fg">llms.txt</Link>
+          <Link href="/terms" className="hover:text-fg">Terms</Link>
         </nav>
       </div>
     </footer>

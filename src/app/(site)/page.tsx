@@ -7,8 +7,11 @@ import { NavAuth } from "@/components/landing/nav-auth";
 import { Stage } from "@/components/landing/stage";
 import { TerminalDemo } from "@/components/landing/terminal-demo";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { jsonLd, ORGANIZATION } from "@/lib/seo";
+import { SITE } from "@/lib/utils";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: { absolute: "AiStack: the UI stack your AI agent can actually use" },
   description:
     "4,400+ React components with live previews, copy-ready prompts, Claude skills, subagents and agent rules. Install with one command, or let your agent do it through MCP.",
@@ -34,8 +37,31 @@ export default function LandingPage() {
     { n: count("rules"), label: "Agent rules", sub: "CLAUDE.md, Cursor, Copilot" },
   ];
 
+  const structured = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { ...ORGANIZATION, "@id": `${SITE.url}#org` },
+      { "@type": "WebSite", "@id": `${SITE.url}#site`, name: "AiStack", url: SITE.url, publisher: { "@id": `${SITE.url}#org` }, inLanguage: "en" },
+      {
+        "@type": "SoftwareApplication",
+        name: "AiStack",
+        applicationCategory: "DeveloperApplication",
+        operatingSystem: "Web",
+        url: SITE.url,
+        description: metadata.description,
+        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+        publisher: { "@id": `${SITE.url}#org` },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: FAQ.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+      },
+    ],
+  };
+
   return (
     <div className="relative overflow-x-clip bg-bg">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
       {/* ---------- nav ---------- */}
       <header className="sticky top-0 z-40 border-b border-transparent bg-bg/70 backdrop-blur-md supports-[backdrop-filter]:bg-bg/60">
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-4">
@@ -297,6 +323,7 @@ export default function LandingPage() {
           <nav className="flex gap-5">
             <a href="#product" className="hover:text-fg">Product</a>
             <a href="#faq" className="hover:text-fg">FAQ</a>
+            <Link href="/terms" className="hover:text-fg">Terms</Link>
             <Link href="/login" className="hover:text-fg">Sign in</Link>
           </nav>
         </div>

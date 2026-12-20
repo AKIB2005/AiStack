@@ -1,7 +1,21 @@
 import type { NextConfig } from "next";
 
+/** Sent with every response: security basics plus machine-readable "no AI training" signals. */
+const SITE_HEADERS = [
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  { key: "X-Frame-Options", value: "SAMEORIGIN" },
+  { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), interest-cohort=()" },
+  { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
+  { key: "X-Robots-Tag", value: "noai, noimageai" },
+  { key: "tdm-reservation", value: "1" },
+];
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  poweredByHeader: false,
+  async headers() {
+    return [{ source: "/:path*", headers: SITE_HEADERS }];
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

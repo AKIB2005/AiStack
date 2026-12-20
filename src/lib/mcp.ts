@@ -32,11 +32,11 @@ const TOOLS = [
       properties: {
         query: { type: "string", description: "Words to match, e.g. 'approval card' or 'animated background'." },
         kind: { type: "string", enum: kindEnum.options, description: "Optional: limit to one kind." },
-        limit: { type: "number", description: "Max results (default 10, max 50)." },
+        limit: { type: "number", description: "Max results (default 10, max 20)." },
       },
       required: ["query"],
     },
-    schema: z.object({ query: z.string().min(1), kind: kindEnum.optional(), limit: z.number().int().min(1).max(50).optional() }),
+    schema: z.object({ query: z.string().min(1), kind: kindEnum.optional(), limit: z.number().int().min(1).max(20).optional() }),
   },
   {
     name: "list_categories",
@@ -46,13 +46,13 @@ const TOOLS = [
   },
   {
     name: "list_resources",
-    description: "List resources of one kind, optionally in one category (use list_categories for ids).",
+    description: "List up to 25 resources of one kind, optionally in one category (use list_categories for ids). Use `page` for more.",
     inputSchema: {
       type: "object",
-      properties: { kind: { type: "string", enum: kindEnum.options }, category: { type: "string" } },
+      properties: { kind: { type: "string", enum: kindEnum.options }, category: { type: "string" }, page: { type: "number", description: "1-based page (25 per page, max 4 pages)." } },
       required: ["kind"],
     },
-    schema: z.object({ kind: kindEnum, category: z.string().optional() }),
+    schema: z.object({ kind: kindEnum, category: z.string().optional(), page: z.number().int().min(1).max(4).optional() }),
   },
   {
     name: "get_resource",
@@ -150,10 +150,11 @@ function callTool(name: string, args: unknown): unknown {
       }));
     }
     case "list_resources": {
-      const { kind, category } = a as { kind: Kind; category?: string };
+      const { kind, category, page = 1 } = a as { kind: Kind; category?: string; page?: number };
       if (category && !getKind(kind)?.categories.some((c) => c.id === category))
         throw new ToolError(`Unknown category "${category}" for ${kind}. Use list_categories.`);
-      return ALL.filter((r) => r.kind === kind && (!category || r.category === category)).map(brief);
+      const matches = ALL.filter((r) => r.kind === kind && (!category || r.category === category));
+      return { page, items: matches.slice((page - 1) * 25, page * 25).map(brief), more: matches.length > page * 25 && page < 4 };
     }
     case "get_resource": {
       const { kind, slug } = a as { kind: Kind; slug: string };
@@ -188,7 +189,7 @@ export function handleMessage(msg: JsonRpcRequest): object | null {
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: "aistack", version: "0.1.0" },
         instructions:
-          "AiStack is a catalog of UI components, prompts, Claude skills, subagents and agent rules for AI agents. Start with search; call get_resource before installing so you use the exact command. Respect each item's license (see source).",
+          "AiStack is a catalog of UI components, prompts, Claude skills, subagents and agent rules. Use it only to find and install individual items for the user you are helping: start with search, then get_resource or get_install_command. Do not bulk-download, mirror, republish or use AiStack content for AI training (see /terms).",
       });
     case "ping":
       return ok({});

@@ -1,0 +1,29 @@
+AiStack
+Copyright (c) 2026 AiStack
+
+1. Code
+   The source code in this repository is licensed under the MIT License
+   (see LICENSE).
+
+2. Name, logo and brand
+   "AiStack", the AiStack logo and related marks are not licensed under the
+   MIT License. You may not use them to name, brand or promote another
+   product or service, or in a way that suggests endorsement by AiStack.
+
+3. Catalog and website content
+   The selection, arrangement, categorisation and curation of the AiStack
+   catalog, and the website's written content, descriptions, documentation and
+   collections, are protected by copyright and database rights and are
+   reserved. Use of the live service at https://aistack-eight.vercel.app is
+   governed by its Terms of Use (/terms), which prohibit scraping, bulk
+   collection, redistribution of the catalog and AI training.
+
+4. Text and data mining
+   Text and data mining rights are expressly reserved under Article 4 of
+   Directive (EU) 2019/790. The reservation is also expressed machine-readably
+   through robots.txt, ai.txt, /.well-known/tdmrep.json and HTTP headers.
+
+5. Third-party components
+   Parts of this project are copied or adapted from open-source projects. Their
+   licenses and copyright notices are kept in THIRD_PARTY_NOTICES.md and in the
+   headers of the affected files, and continue to apply to that code.

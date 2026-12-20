@@ -20,5 +20,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Third-party items listed in the catalog are not covered by this license; see
-README.md "Sources and licenses".
+Scope: this license covers the source code of this repository. It does not
+grant rights to the AiStack name, logo or brand, nor to the curated catalog
+and website content as a collection (see NOTICE). Code from third parties
+keeps its own license (see THIRD_PARTY_NOTICES.md).
