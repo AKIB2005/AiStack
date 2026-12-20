@@ -23,7 +23,7 @@ export async function POST(req: Request) {
   const user = await getSessionUser();
   if (!user) return unauthorized();
   const parsed = Item.safeParse(await req.json().catch(() => null));
-  if (!parsed.success || !getResource(parsed.data.kind, parsed.data.slug)) {
+  if (!parsed.success || !(await getResource(parsed.data.kind, parsed.data.slug))) {
     return Response.json({ error: "Unknown item." }, { status: 400 });
   }
   await getDb()

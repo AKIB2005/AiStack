@@ -5,10 +5,9 @@ import { cn } from "@/lib/utils";
 import { ResourceBrowser } from "./resource-browser";
 
 /** Listing for one kind, optionally narrowed to one category. */
-export function KindListing({ kind, category }: { kind: KindInfo; category?: string }) {
-  const items = listResources(kind.id, category);
-  const total = listResources(kind.id).length;
-  const counts = countByCategory(kind.id);
+export async function KindListing({ kind, category }: { kind: KindInfo; category?: string }) {
+  const [items, all, counts] = await Promise.all([listResources(kind.id, category), listResources(kind.id), countByCategory(kind.id)]);
+  const total = all.length;
   const cat = kind.categories.find((c) => c.id === category);
   const sourceIds = [...new Set(items.map((i) => i.source))];
   const categories = kind.categories.filter((c) => counts[c.id] || c.id === category);

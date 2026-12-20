@@ -1,5 +1,6 @@
 import { betterAuth } from "better-auth";
 import { nextCookies } from "better-auth/next-js";
+import { admin } from "better-auth/plugins";
 import { pool } from "./db-pool";
 
 /**
@@ -28,7 +29,9 @@ export const auth = betterAuth({
     cookieCache: { enabled: true, maxAge: 5 * 60 },
   },
   trustedOrigins: process.env.VERCEL_URL ? [`https://${process.env.VERCEL_URL}`] : [],
-  plugins: [nextCookies()],
+  // Admin plugin: user roles, bans, session revocation and impersonation for /admin.
+  // Grant the first admin with: update "user" set "role" = 'admin' where id = '<user id>';
+  plugins: [admin({ defaultRole: "user", adminRoles: ["admin"], impersonationSessionDuration: 60 * 60 }), nextCookies()],
 });
 
 export type Session = typeof auth.$Infer.Session;

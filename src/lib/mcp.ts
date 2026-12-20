@@ -1,6 +1,6 @@
 import { z } from "zod";
 import {
-  ALL,
+  allResources,
   KINDS,
   getKind,
   getResource,
@@ -116,15 +116,15 @@ function detail(r: Resource) {
   }
 }
 
-function must(kind: Kind, slug: string): Resource {
-  const r = getResource(kind, slug);
+async function must(kind: Kind, slug: string): Promise<Resource> {
+  const r = await getResource(kind, slug);
   if (!r) throw new ToolError(`No ${kind} item with slug "${slug}". Use search to find the right slug.`);
   return r;
 }
 
 class ToolError extends Error {}
 
-function callTool(name: string, args: unknown): unknown {
+async function callTool(name: string, args: unknown): Promise<unknown> {
   const tool = TOOLS.find((t) => t.name === name);
   if (!tool) throw new ToolError(`Unknown tool: ${name}`);
   const parsed = tool.schema.safeParse(args ?? {});
@@ -134,10 +134,11 @@ function callTool(name: string, args: unknown): unknown {
   switch (name) {
     case "search": {
       const { query, kind, limit } = a as { query: string; kind?: Kind; limit?: number };
-      return search(query, kind, limit ?? 10).map(brief);
+      return (await search(query, kind, limit ?? 10)).map(brief);
     }
     case "list_categories": {
       const { kind } = a as { kind?: Kind };
+      const all = await allResources();
       return KINDS.filter((k) => !kind || k.id === kind).map((k) => ({
         kind: k.id,
         name: k.name,
@@ -145,7 +146,7 @@ function callTool(name: string, args: unknown): unknown {
           id: c.id,
           name: c.name,
           description: c.description,
-          count: ALL.filter((r) => r.kind === k.id && r.category === c.id).length,
+          count: all.filter((r) => r.kind === k.id && r.category === c.id).length,
         })),
       }));
     }
@@ -153,19 +154,19 @@ function callTool(name: string, args: unknown): unknown {
       const { kind, category, page = 1 } = a as { kind: Kind; category?: string; page?: number };
       if (category && !getKind(kind)?.categories.some((c) => c.id === category))
         throw new ToolError(`Unknown category "${category}" for ${kind}. Use list_categories.`);
-      const matches = ALL.filter((r) => r.kind === kind && (!category || r.category === category));
+      const matches = (await allResources()).filter((r) => r.kind === kind && (!category || r.category === category));
       return { page, items: matches.slice((page - 1) * 25, page * 25).map(brief), more: matches.length > page * 25 && page < 4 };
     }
     case "get_resource": {
       const { kind, slug } = a as { kind: Kind; slug: string };
-      return detail(must(kind, slug));
+      return detail(await must(kind, slug));
     }
     case "get_install_command": {
       const { kind, slug } = a as { kind: Kind; slug: string };
-      return { command: primaryAction(must(kind, slug)).value };
+      return { command: primaryAction(await must(kind, slug)).value };
     }
     case "get_prompt": {
-      const r = must("prompts", (a as { slug: string }).slug);
+      const r = await must("prompts", (a as { slug: string }).slug);
       return r.kind === "prompts" ? { title: r.title, prompt: r.prompt, variables: r.variables } : null;
     }
   }
@@ -175,7 +176,7 @@ function callTool(name: string, args: unknown): unknown {
 type JsonRpcRequest = { jsonrpc: "2.0"; id?: string | number | null; method: string; params?: Record<string, unknown> };
 
 /** Handles one JSON-RPC message. Returns null for notifications. */
-export function handleMessage(msg: JsonRpcRequest): object | null {
+export async function handleMessage(msg: JsonRpcRequest): Promise<object | null> {
   const id = msg.id ?? null;
   const ok = (result: unknown) => ({ jsonrpc: "2.0", id, result });
   const fail = (code: number, message: string) => ({ jsonrpc: "2.0", id, error: { code, message } });
@@ -198,7 +199,7 @@ export function handleMessage(msg: JsonRpcRequest): object | null {
     case "tools/call": {
       const name = String(msg.params?.name ?? "");
       try {
-        const data = callTool(name, msg.params?.arguments);
+        const data = await callTool(name, msg.params?.arguments);
         return ok({ content: [{ type: "text", text: JSON.stringify(data, null, 2) }], structuredContent: { result: data } });
       } catch (e) {
         if (e instanceof ToolError) return ok({ content: [{ type: "text", text: e.message }], isError: true });

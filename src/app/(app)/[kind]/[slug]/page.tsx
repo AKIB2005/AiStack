@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "lucide-react";
 import {
-  ALL,
+  allResources,
   SOURCES,
   getCategory,
   getKind,
@@ -36,19 +36,20 @@ import { CopyButton } from "@/components/copy-button";
 import { ResourceCard } from "@/components/resource-card";
 import { Tag } from "@/components/badges";
 import { Thumb } from "@/components/thumb";
+import { ItemTracker } from "@/components/item-tracker";
 
 /**
  * Only featured items are built ahead of time; every other item page is
  * rendered on its first visit and then served from the cache.
  */
-export function generateStaticParams() {
-  return ALL.filter((r) => r.featured).map((r) => ({ kind: r.kind, slug: r.slug }));
+export async function generateStaticParams() {
+  return (await allResources()).filter((r) => r.featured).map((r) => ({ kind: r.kind, slug: r.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/[kind]/[slug]">): Promise<Metadata> {
   const { kind, slug } = await params;
   const k = getKind(kind);
-  const r = k && getResource(kind as Kind, slug);
+  const r = k && (await getResource(kind as Kind, slug));
   if (!k || !r) return {};
   const title = `${r.title} · ${k.singular}`;
   const description = `${r.summary} Free on AiStack, the UI stack for AI agents.`;
@@ -65,10 +66,10 @@ export async function generateMetadata({ params }: PageProps<"/[kind]/[slug]">):
 export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]">) {
   const { kind: kindId, slug } = await params;
   const kind = getKind(kindId);
-  const r = kind && getResource(kind.id, slug);
+  const r = kind && (await getResource(kind.id, slug));
   if (!kind || !r) notFound();
   const cat = getCategory(kind.id, r.category);
-  const related = listResources(kind.id, r.category)
+  const related = (await listResources(kind.id, r.category))
     .filter((x) => x.slug !== r.slug)
     .sort((a, b) => Number(!!b.featured) - Number(!!a.featured))
     .slice(0, 4)
@@ -76,6 +77,7 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
 
   return (
     <PageShell>
+      <ItemTracker kind={r.kind} slug={r.slug} />
       <div className="grid gap-4 xl:grid-cols-[1fr_300px]">
         <article className="min-w-0 space-y-4">
           <BackButton fallbackHref={`/${kind.id}/category/${r.category}`} />

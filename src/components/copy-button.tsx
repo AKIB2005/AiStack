@@ -15,6 +15,8 @@ export function CopyButton({ value, src, label, className }: { value?: string; s
         let text = value ?? "";
         if (value === undefined && src) text = await (await fetch(src)).text();
         await navigator.clipboard.writeText(text);
+        // Picked up by ItemTracker on item pages (counts copies in the admin panel).
+        window.dispatchEvent(new Event("aistack:copy"));
         setCopied(true);
         setTimeout(() => setCopied(false), 1400);
       }}

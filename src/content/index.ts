@@ -1,10 +1,8 @@
 import { SITE } from "@/lib/utils";
-import { COMPONENTS } from "./components";
-import { PROMPTS } from "./prompts";
-import { SKILLS } from "./skills";
-import { AGENTS, agentInstall } from "./agents";
-import { RULES, ruleInstall } from "./rules";
-import { KINDS, SOURCES, getKind } from "./taxonomy";
+import { agentInstall } from "./agents";
+import { ruleInstall } from "./rules";
+import { getCatalog } from "./catalog";
+import { KINDS, getKind } from "./taxonomy";
 import type { Kind, Resource } from "./types";
 
 export * from "./types";
@@ -15,34 +13,35 @@ export function withSite(text: string): string {
   return text.replaceAll("{{SITE}}", SITE.url);
 }
 
-const BY_KIND: Record<Kind, Resource[]> = {
-  components: COMPONENTS,
-  prompts: PROMPTS,
-  skills: SKILLS,
-  agents: AGENTS,
-  rules: RULES,
-};
+/** Every item visitors can see (repo items plus admin changes). */
+export async function allResources(): Promise<Resource[]> {
+  return (await getCatalog()).all;
+}
 
-export const ALL: Resource[] = [...COMPONENTS, ...PROMPTS, ...SKILLS, ...AGENTS, ...RULES];
-
-export function listResources(kind: Kind, category?: string): Resource[] {
-  const items = BY_KIND[kind];
+export async function listResources(kind: Kind, category?: string): Promise<Resource[]> {
+  const items = (await getCatalog()).byKind[kind];
   return category ? items.filter((r) => r.category === category) : items;
 }
 
-export function getResource(kind: Kind, slug: string): Resource | undefined {
-  return BY_KIND[kind].find((r) => r.slug === slug);
+export async function getResource(kind: Kind, slug: string): Promise<Resource | undefined> {
+  return (await getCatalog()).get(kind, slug);
 }
 
-export function countByCategory(kind: Kind): Record<string, number> {
+export async function countByCategory(kind: Kind): Promise<Record<string, number>> {
   const out: Record<string, number> = {};
-  for (const r of BY_KIND[kind]) out[r.category] = (out[r.category] ?? 0) + 1;
+  for (const r of (await getCatalog()).byKind[kind]) out[r.category] = (out[r.category] ?? 0) + 1;
   return out;
 }
 
-export function featured(limit = 12): Resource[] {
+export async function kindCounts(): Promise<Record<Kind, number>> {
+  const { byKind } = await getCatalog();
+  return Object.fromEntries(KINDS.map((k) => [k.id, byKind[k.id].length])) as Record<Kind, number>;
+}
+
+export async function featured(limit = 12): Promise<Resource[]> {
+  const { byKind } = await getCatalog();
   // Interleave kinds so the home feed is not just components.
-  const buckets = KINDS.map((k) => BY_KIND[k.id].filter((r) => r.featured));
+  const buckets = KINDS.map((k) => byKind[k.id].filter((r) => r.featured));
   const out: Resource[] = [];
   for (let i = 0; out.length < limit && buckets.some((b) => b[i]); i++) {
     for (const b of buckets) if (b[i] && out.length < limit) out.push(b[i]);
@@ -50,34 +49,20 @@ export function featured(limit = 12): Resource[] {
   return out;
 }
 
-export function latest(limit = 12): Resource[] {
-  return [...ALL].sort((a, b) => b.added.localeCompare(a.added)).slice(0, limit);
+export async function latest(limit = 12): Promise<Resource[]> {
+  return [...(await getCatalog()).all].sort((a, b) => b.added.localeCompare(a.added)).slice(0, limit);
 }
 
-export function popularTags(limit = 16): { tag: string; count: number }[] {
-  const counts = new Map<string, number>();
-  for (const r of ALL) for (const t of r.tags) counts.set(t, (counts.get(t) ?? 0) + 1);
-  return [...counts.entries()]
-    .map(([tag, count]) => ({ tag, count }))
-    .sort((a, b) => b.count - a.count)
-    .slice(0, limit);
-}
-
-export function sourceCounts() {
-  return Object.values(SOURCES)
-    .map((s) => ({ source: s, count: ALL.filter((r) => r.source === s.id).length }))
-    .filter((x) => x.count > 0);
-}
-
-/** Simple ranked search used by the MCP server and llms.txt; the UI filters on the client. */
-export function search(query: string, kind?: Kind, limit = 20): Resource[] {
+/** Simple ranked search used by the MCP server and the search page. */
+export async function search(query: string, kind?: Kind, limit = 20): Promise<Resource[]> {
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   if (!terms.length) return [];
-  const pool = kind ? BY_KIND[kind] : ALL;
+  const catalog = await getCatalog();
+  const pool = kind ? catalog.byKind[kind] : catalog.all;
   return pool
     .map((r) => {
       const title = r.title.toLowerCase();
-      const hay = `${title} ${r.summary} ${r.tags.join(" ")} ${r.category} ${r.source}`.toLowerCase();
+      const hay = `${title} ${r.summary} ${r.tags.join(" ")} ${r.category}`.toLowerCase();
       let score = 0;
       for (const t of terms) {
         if (!hay.includes(t)) return { r, score: -1 };
@@ -123,8 +108,8 @@ export interface SearchEntry {
   c: string;
 }
 
-export function searchIndex(): SearchEntry[] {
-  return ALL.map((r) => ({
+export async function searchIndex(): Promise<SearchEntry[]> {
+  return (await getCatalog()).all.map((r) => ({
     k: r.kind,
     s: r.slug,
     t: r.title,

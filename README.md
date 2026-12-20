@@ -20,6 +20,33 @@ Categories for every kind live in `src/content/taxonomy.ts`.
 - **Database:** Neon Postgres. Tables are in `db/schema.sql` (Better Auth tables, `saved_item`, `item_like`). Saves and likes use Orchid ORM (`src/lib/db.ts`) through `/api/saves` and `/api/likes`; `/api/me` returns the user's own, `/api/engagement` the real totals shown on cards (hidden while zero).
 - **Environment:** see `.env.example`. On Vercel: `DATABASE_URL`, `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, `GOOGLE_CLIENT_ID/SECRET`, `GITHUB_CLIENT_ID/SECRET`.
 
+## Admin panel
+
+`/admin` is a separate dashboard for running the site. Only accounts with the `admin` role can open it; everyone else gets a 404.
+
+| Page | What it does |
+|---|---|
+| Overview | Users, weekly active people, item views and copies, a 30-day trend chart, top items, newest users, recent admin changes |
+| Resources | Search and filter all items (live, hidden, edited, added, featured). Hide or show in bulk, quick-edit title, summary, category, tags and featured flag, see who used an item and where it was imported from |
+| Add resource | Publish a prompt, skill, subagent, rule set or HTML/CSS element (with live preview) without a deploy, or save it as a draft |
+| Users | Search, filter (active, admins, banned, Google or GitHub) and sort users; per-user activity, sessions and devices; make or remove admins, ban with reason and length, sign out everywhere, end one session, delete an account, export a person's data as JSON |
+| Activity | Feed of views, copies, likes, saves and sign-ups for 24h, 7d, 30d or 90d, with top items |
+| Data | Table sizes, CSV exports (users, resources, likes, saves, activity, audit log), deleting old activity, cleaning up expired sessions |
+| Audit log | Every change made in the panel, with who made it |
+
+How it works:
+
+- Repo content stays the source of truth. Admin changes live in Postgres (`resource_override` for hide, feature and re-word; `custom_resource` for added items) and are merged in `src/content/catalog.ts`. That data is cached under the `catalog` tag, and each admin action calls `updateTag("catalog")` and then reloads the affected pages, so changes reach every page, search, the MCP server and the install URLs within seconds.
+- React components still ship through the repo's registry, since they need a build. Added components are HTML/CSS elements.
+- Item views and copies by signed-in people are recorded in `item_event` (one per person, item and type every 30 minutes) by `src/components/item-tracker.tsx` and `/api/track`.
+- Roles, bans and sessions use the Better Auth admin plugin. To make the first admin, run this once in the database (the user id is in the `user` table):
+
+```sql
+update "user" set "role" = 'admin' where id = '<user id>';
+```
+
+After that, admins can promote others from the Users page.
+
 ## Run it
 
 ```bash

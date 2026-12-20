@@ -24,7 +24,7 @@ async function Results({ searchParams }: Pick<PageProps<"/search">, "searchParam
   const q = typeof sp.q === "string" ? sp.q.trim() : "";
   const kindParam = typeof sp.kind === "string" ? sp.kind : "";
   const kind = KINDS.some((k) => k.id === kindParam) ? (kindParam as Kind) : undefined;
-  const all = q ? search(q, undefined, 600) : [];
+  const all = q ? await search(q, undefined, 600) : [];
   const shown = kind ? all.filter((r) => r.kind === kind) : all;
   const counts = Object.fromEntries(KINDS.map((k) => [k.id, all.filter((r) => r.kind === k.id).length]));
 

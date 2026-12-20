@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Check, Plug } from "lucide-react";
-import { latest } from "@/content";
+import { allResources, latest } from "@/content";
 import { toCard } from "@/content/card";
 import { COLLECTIONS, collectionItems } from "@/content/collections";
 import { CopyButton } from "@/components/copy-button";
@@ -19,8 +19,9 @@ export const metadata: Metadata = { title: "Home" };
  * Home is a launchpad, not a second sidebar: say what you are building,
  * pick up a curated bundle, see what is new, and get your agent connected.
  */
-export default function HomePage() {
-  const fresh = latest(6).map((r) => toCard(r));
+export default async function HomePage() {
+  const all = await allResources();
+  const fresh = (await latest(6)).map((r) => toCard(r));
   const mcpCommand = `claude mcp add --transport http aistack ${SITE.url}/api/mcp`;
 
   return (
@@ -35,7 +36,7 @@ export default function HomePage() {
 
       <div className="space-y-10">
         {COLLECTIONS.map((c) => {
-          const items = collectionItems(c, 6).map((r) => toCard(r));
+          const items = collectionItems(all, c, 6).map((r) => toCard(r));
           return (
             <section key={c.id} aria-labelledby={`c-${c.id}`}>
               <div className="mb-3 flex items-end justify-between gap-4">

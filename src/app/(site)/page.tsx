@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Blocks, Bot, Check, GraduationCap, MousePointerClick, ScrollText, Search, Sparkles, Terminal, Zap } from "lucide-react";
-import { KINDS, listResources } from "@/content";
+import { KINDS, kindCounts } from "@/content";
 import { Logo, LogoMark } from "@/components/logo";
 import { NavAuth } from "@/components/landing/nav-auth";
 import { Stage } from "@/components/landing/stage";
@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     "7,400+ items: React components with live previews, copy-ready prompts, Claude skills, subagents and agent rules. Install with one command, or let your agent do it through MCP.",
 };
 
-const count = (k: Parameters<typeof listResources>[0]) => listResources(k).length;
 const fmt = (n: number) => n.toLocaleString("en-US");
 
 const FAQ = [
@@ -28,7 +27,9 @@ const FAQ = [
   ["What are skills, subagents and rules?", "Skills are folders of instructions Claude loads when a task needs them. Subagents are specialist agents you delegate work to. Rules are project instructions like CLAUDE.md or Cursor rules."],
 ];
 
-export default function LandingPage() {
+export default async function LandingPage() {
+  const totals = await kindCounts();
+  const count = (k: keyof typeof totals) => totals[k];
   const stats = [
     { n: count("components"), label: "Components", sub: "with live previews" },
     { n: count("prompts"), label: "Prompts", sub: "ready to copy" },

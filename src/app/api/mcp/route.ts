@@ -14,9 +14,13 @@ export async function POST(req: Request) {
     return Response.json({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }, { status: 400, headers: CORS });
   }
   const messages = Array.isArray(body) ? body : [body];
-  const replies = messages
-    .map((m) => (m && typeof m === "object" && "method" in m ? handleMessage(m as never) : { jsonrpc: "2.0", id: null, error: { code: -32600, message: "Invalid Request" } }))
-    .filter((r): r is object => r !== null);
+  const replies = (
+    await Promise.all(
+      messages.map((m) =>
+        m && typeof m === "object" && "method" in m ? handleMessage(m as never) : { jsonrpc: "2.0", id: null, error: { code: -32600, message: "Invalid Request" } },
+      ),
+    )
+  ).filter((r): r is object => r !== null);
 
   if (replies.length === 0) return new Response(null, { status: 202, headers: CORS });
   return Response.json(Array.isArray(body) ? replies : replies[0], {

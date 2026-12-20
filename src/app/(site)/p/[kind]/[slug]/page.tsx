@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, Lock } from "lucide-react";
-import { ALL, getCategory, getKind, getResource, listResources, type Kind } from "@/content";
+import { allResources, getCategory, getKind, getResource, listResources, type Kind } from "@/content";
 import { Logo } from "@/components/logo";
 import { absolute, jsonLd, ORGANIZATION } from "@/lib/seo";
 
@@ -11,14 +11,14 @@ import { absolute, jsonLd, ORGANIZATION } from "@/lib/seo";
  * search engines and link-preview bots alike) in place of the full page.
  * Shows what the item is, never its code or content.
  */
-export function generateStaticParams() {
-  return ALL.filter((r) => r.featured).map((r) => ({ kind: r.kind, slug: r.slug }));
+export async function generateStaticParams() {
+  return (await allResources()).filter((r) => r.featured).map((r) => ({ kind: r.kind, slug: r.slug }));
 }
 
 async function load(params: PageProps<"/p/[kind]/[slug]">["params"]) {
   const { kind, slug } = await params;
   const k = getKind(kind);
-  const r = k && getResource(kind as Kind, slug);
+  const r = k && (await getResource(kind as Kind, slug));
   return k && r ? { k, r, cat: getCategory(k.id, r.category) } : null;
 }
 
@@ -44,7 +44,7 @@ export default async function TeaserPage({ params }: PageProps<"/p/[kind]/[slug]
   if (!found) notFound();
   const { k, r, cat } = found;
   const path = `/${r.kind}/${r.slug}`;
-  const more = listResources(k.id, r.category)
+  const more = (await listResources(k.id, r.category))
     .filter((x) => x.slug !== r.slug)
     .sort((a, b) => Number(!!b.featured) - Number(!!a.featured))
     .slice(0, 6);

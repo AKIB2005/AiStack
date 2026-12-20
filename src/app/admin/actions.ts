@@ -1,0 +1,360 @@
+"use server";
+
+import { headers } from "next/headers";
+import { after } from "next/server";
+import { updateTag } from "next/cache";
+import { z } from "zod";
+import { auth } from "@/lib/auth";
+import { pool } from "@/lib/db-pool";
+import { assertAdmin, audit } from "@/lib/admin";
+import { CATALOG_TAG, STATIC_BY_KIND } from "@/content/catalog";
+import { getKind, KIND_IDS, type Kind } from "@/content";
+
+export type ActionResult = { ok: true; message?: string } | { ok: false; error: string };
+
+const KindSchema = z.enum(KIND_IDS as [Kind, ...Kind[]]);
+const Ref = z.object({ kind: KindSchema, slug: z.string().min(1).max(200) });
+
+async function run(fn: () => Promise<string | void>): Promise<ActionResult> {
+  try {
+    const message = await fn();
+    return { ok: true, message: message ?? undefined };
+  } catch (e) {
+    return { ok: false, error: e instanceof Error ? e.message : "Something went wrong." };
+  }
+}
+
+/**
+ * After a catalog change, request the affected pages once in the background.
+ * A page whose cache was just invalidated is rebuilt by its next request, and
+ * that request may still get the old copy; doing it here means visitors don't.
+ */
+async function warm(items: { kind: Kind; slug: string; category?: string }[]) {
+  const h = await headers();
+  const host = h.get("host");
+  if (!host) return;
+  const origin = `${h.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https")}://${host}`;
+  const cookie = h.get("cookie") ?? "";
+  const paths = new Set<string>(["/home", "/"]);
+  for (const i of items.slice(0, 20)) {
+    paths.add(`/${i.kind}/${i.slug}`);
+    paths.add(`/p/${i.kind}/${i.slug}`);
+    paths.add(`/${i.kind}`);
+    const category = i.category ?? STATIC_BY_KIND[i.kind].find((r) => r.slug === i.slug)?.category;
+    if (category) paths.add(`/${i.kind}/category/${category}`);
+  }
+  after(async () => {
+    for (const path of paths) {
+      await fetch(origin + path, { headers: { cookie }, cache: "no-store", redirect: "manual" }).catch(() => {});
+    }
+  });
+}
+
+const repoItem = (kind: Kind, slug: string) => STATIC_BY_KIND[kind].find((r) => r.slug === slug);
+
+async function customExists(kind: Kind, slug: string) {
+  const { rowCount } = await pool.query(`select 1 from custom_resource where kind = $1 and slug = $2`, [kind, slug]);
+  return Boolean(rowCount);
+}
+
+/* ---------- Resources ---------- */
+
+/** Hide or show items (repo or admin-added). Hidden items disappear from every page, search, MCP and install URL. */
+export async function setHidden(items: { kind: Kind; slug: string }[], hidden: boolean): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const refs = z.array(Ref).min(1).max(500).parse(items);
+    for (const { kind, slug } of refs) {
+      if (await customExists(kind, slug)) {
+        await pool.query(`update custom_resource set published = $3, updated_at = now() where kind = $1 and slug = $2`, [kind, slug, !hidden]);
+      } else if (repoItem(kind, slug)) {
+        await pool.query(
+          `insert into resource_override (kind, slug, hidden, updated_by) values ($1, $2, $3, $4)
+           on conflict (kind, slug) do update set hidden = excluded.hidden, updated_by = excluded.updated_by, updated_at = now()`,
+          [kind, slug, hidden, admin.id],
+        );
+      }
+    }
+    await audit(admin, hidden ? "resource.hide" : "resource.show", refs.length === 1 ? `${refs[0].kind}/${refs[0].slug}` : `${refs.length} items`, {
+      items: refs.slice(0, 50).map((r) => `${r.kind}/${r.slug}`),
+    });
+    updateTag(CATALOG_TAG);
+    await warm(refs);
+    return `${refs.length} item${refs.length === 1 ? "" : "s"} ${hidden ? "hidden" : "visible again"}.`;
+  });
+}
+
+const Details = z.object({
+  kind: KindSchema,
+  slug: z.string().min(1).max(200),
+  title: z.string().trim().min(2).max(120),
+  summary: z.string().trim().min(10).max(400),
+  category: z.string().min(1),
+  tags: z.array(z.string().trim().toLowerCase().min(1).max(40)).max(12),
+  featured: z.boolean(),
+});
+
+function checkCategory(kind: Kind, category: string) {
+  if (!getKind(kind)?.categories.some((c) => c.id === category)) throw new Error(`"${category}" is not a ${kind} category.`);
+}
+
+/** Edit the title, summary, category, tags or featured flag of a repo item. Values equal to the repo's are not stored. */
+export async function saveOverride(input: z.input<typeof Details>): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const d = Details.parse(input);
+    checkCategory(d.kind, d.category);
+    const base = repoItem(d.kind, d.slug);
+    if (!base) throw new Error("That item is not in the repo catalog.");
+    const same = <T,>(a: T, b: T) => JSON.stringify(a) === JSON.stringify(b);
+    await pool.query(
+      `insert into resource_override (kind, slug, title, summary, category, tags, featured, updated_by)
+       values ($1, $2, $3, $4, $5, $6, $7, $8)
+       on conflict (kind, slug) do update set title = excluded.title, summary = excluded.summary, category = excluded.category,
+         tags = excluded.tags, featured = excluded.featured, updated_by = excluded.updated_by, updated_at = now()`,
+      [
+        d.kind,
+        d.slug,
+        same(d.title, base.title) ? null : d.title,
+        same(d.summary, base.summary) ? null : d.summary,
+        same(d.category, base.category) ? null : d.category,
+        same(d.tags, base.tags) ? null : d.tags,
+        d.featured === Boolean(base.featured) ? null : d.featured,
+        admin.id,
+      ],
+    );
+    await audit(admin, "resource.edit", `${d.kind}/${d.slug}`, { title: d.title, category: d.category, featured: d.featured });
+    updateTag(CATALOG_TAG);
+    await warm([{ kind: d.kind, slug: d.slug }, { kind: d.kind, slug: d.slug, category: d.category }]);
+    return "Changes saved. They are live now.";
+  });
+}
+
+/** Drop every admin change to a repo item, back to what the repo ships. */
+export async function resetOverride(kind: Kind, slug: string): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const ref = Ref.parse({ kind, slug });
+    await pool.query(`delete from resource_override where kind = $1 and slug = $2`, [ref.kind, ref.slug]);
+    await audit(admin, "resource.reset", `${ref.kind}/${ref.slug}`);
+    updateTag(CATALOG_TAG);
+    await warm([ref]);
+    return "Restored the original item.";
+  });
+}
+
+const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+const Custom = Details.extend({
+  slug: z.string().min(2).max(80).regex(SLUG, "Use lowercase letters, numbers and single dashes."),
+  published: z.boolean(),
+  data: z.object({
+    prompt: z.string().max(40_000).optional(),
+    worksWith: z.array(z.string().max(40)).max(10).optional(),
+    skillMd: z.string().max(100_000).optional(),
+    content: z.string().max(100_000).optional(),
+    tools: z.array(z.string().max(60)).max(30).optional(),
+    model: z.string().max(40).optional(),
+    filename: z.string().max(120).optional(),
+    html: z.string().max(60_000).optional(),
+    cssCode: z.string().max(60_000).optional(),
+  }),
+});
+export type CustomInput = z.input<typeof Custom>;
+
+function checkData(d: z.output<typeof Custom>) {
+  const need = (v: string | undefined, what: string) => {
+    if (!v?.trim()) throw new Error(`${what} is required.`);
+  };
+  switch (d.kind) {
+    case "components":
+      need(d.data.html, "HTML");
+      if (/<script\b/i.test(d.data.html ?? "")) throw new Error("Scripts are not allowed in HTML elements.");
+      break;
+    case "prompts":
+      need(d.data.prompt, "The prompt text");
+      break;
+    case "skills":
+      need(d.data.skillMd, "SKILL.md");
+      break;
+    case "agents":
+      need(d.data.content, "The agent file");
+      break;
+    case "rules":
+      need(d.data.content, "The rules text");
+      need(d.data.filename, "The file name");
+      break;
+  }
+}
+
+/** Add a new item from the admin panel, or update one added earlier. */
+export async function saveCustom(input: CustomInput, mode: "create" | "update"): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const d = Custom.parse(input);
+    checkCategory(d.kind, d.category);
+    checkData(d);
+    const exists = await customExists(d.kind, d.slug);
+    if (mode === "create" && (exists || repoItem(d.kind, d.slug))) throw new Error(`The slug "${d.slug}" is already used by another ${d.kind} item.`);
+    if (mode === "update" && !exists) throw new Error("That item no longer exists.");
+    await pool.query(
+      `insert into custom_resource (kind, slug, title, summary, category, tags, data, published, featured, created_by)
+       values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10)
+       on conflict (kind, slug) do update set title = excluded.title, summary = excluded.summary, category = excluded.category,
+         tags = excluded.tags, data = excluded.data, published = excluded.published, featured = excluded.featured, updated_at = now()`,
+      [d.kind, d.slug, d.title, d.summary, d.category, d.tags, JSON.stringify(d.data), d.published, d.featured, admin.id],
+    );
+    await audit(admin, mode === "create" ? "resource.create" : "resource.update", `${d.kind}/${d.slug}`, { title: d.title, published: d.published });
+    updateTag(CATALOG_TAG);
+    await warm([{ kind: d.kind, slug: d.slug, category: d.category }]);
+    return mode === "create" ? (d.published ? "Item added and live." : "Item saved as a draft.") : "Item updated.";
+  });
+}
+
+/** Delete an item added from the admin panel, with its likes, saves and activity. */
+export async function deleteCustom(kind: Kind, slug: string): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const ref = Ref.parse({ kind, slug });
+    if (!(await customExists(ref.kind, ref.slug))) throw new Error("Only items added in the admin panel can be deleted. Hide repo items instead.");
+    const client = await pool.connect();
+    try {
+      await client.query("begin");
+      await client.query(`delete from custom_resource where kind = $1 and slug = $2`, [ref.kind, ref.slug]);
+      for (const t of ["item_like", "saved_item", "item_event", "resource_override"]) {
+        await client.query(`delete from ${t} where kind = $1 and slug = $2`, [ref.kind, ref.slug]);
+      }
+      await client.query("commit");
+    } catch (e) {
+      await client.query("rollback");
+      throw e;
+    } finally {
+      client.release();
+    }
+    await audit(admin, "resource.delete", `${ref.kind}/${ref.slug}`);
+    updateTag(CATALOG_TAG);
+    await warm([ref]);
+    return "Item deleted.";
+  });
+}
+
+/* ---------- Users ---------- */
+
+const UserId = z.string().min(1).max(100);
+
+function notSelf(admin: { id: string }, userId: string, what: string) {
+  if (admin.id === userId) throw new Error(`You can't ${what} your own account.`);
+}
+
+async function emailOf(userId: string) {
+  const { rows } = await pool.query<{ email: string }>(`select email from "user" where id = $1`, [userId]);
+  if (!rows[0]) throw new Error("User not found.");
+  return rows[0].email;
+}
+
+export async function setUserRole(userId: string, role: "admin" | "user"): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const id = UserId.parse(userId);
+    notSelf(admin, id, "change the role of");
+    const email = await emailOf(id);
+    await auth.api.setRole({ body: { userId: id, role }, headers: await headers() });
+    await audit(admin, role === "admin" ? "user.make-admin" : "user.remove-admin", email);
+    return role === "admin" ? "Now an admin." : "Admin rights removed.";
+  });
+}
+
+export async function banUser(userId: string, reason: string, days: number | null): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const id = UserId.parse(userId);
+    notSelf(admin, id, "ban");
+    const email = await emailOf(id);
+    const banReason = z.string().trim().max(300).parse(reason) || "Banned by an admin";
+    const banExpiresIn = days ? z.number().int().min(1).max(3650).parse(days) * 86_400 : undefined;
+    await auth.api.banUser({ body: { userId: id, banReason, banExpiresIn }, headers: await headers() });
+    await audit(admin, "user.ban", email, { reason: banReason, days });
+    return days ? `Banned for ${days} day${days === 1 ? "" : "s"} and signed out everywhere.` : "Banned and signed out everywhere.";
+  });
+}
+
+export async function unbanUser(userId: string): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const id = UserId.parse(userId);
+    const email = await emailOf(id);
+    await auth.api.unbanUser({ body: { userId: id }, headers: await headers() });
+    await audit(admin, "user.unban", email);
+    return "Ban lifted.";
+  });
+}
+
+export async function revokeSessions(userId: string): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const id = UserId.parse(userId);
+    notSelf(admin, id, "sign out every session of");
+    const email = await emailOf(id);
+    await auth.api.revokeUserSessions({ body: { userId: id }, headers: await headers() });
+    await audit(admin, "user.signout-all", email);
+    return "Signed out of every device.";
+  });
+}
+
+export async function revokeSession(userId: string, sessionId: string): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const id = UserId.parse(userId);
+    const sid = z.string().min(1).max(200).parse(sessionId);
+    const email = await emailOf(id);
+    const { rowCount } = await pool.query(`delete from "session" where id = $1 and "userId" = $2`, [sid, id]);
+    if (!rowCount) throw new Error("That session has already ended.");
+    await audit(admin, "user.signout-session", email);
+    return "Session ended.";
+  });
+}
+
+export async function deleteUser(userId: string, confirmEmail: string): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const id = UserId.parse(userId);
+    notSelf(admin, id, "delete");
+    const email = await emailOf(id);
+    if (confirmEmail.trim().toLowerCase() !== email.toLowerCase()) throw new Error("Type the user's email exactly to confirm.");
+    // Likes, saves, activity, sessions and accounts are removed by the foreign keys (on delete cascade).
+    await auth.api.removeUser({ body: { userId: id }, headers: await headers() });
+    await audit(admin, "user.delete", email);
+    return "User and all their data deleted.";
+  });
+}
+
+/* ---------- Data ---------- */
+
+export async function purgeEvents(days: number): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const keep = z.number().int().min(7).max(3650).parse(days);
+    const { rowCount } = await pool.query(`delete from item_event where created_at < now() - make_interval(days => $1)`, [keep]);
+    await audit(admin, "data.purge-events", null, { olderThanDays: keep, deleted: rowCount });
+    return `Deleted ${rowCount ?? 0} activity events older than ${keep} days.`;
+  });
+}
+
+export async function purgeExpiredSessions(): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const { rowCount } = await pool.query(`delete from "session" where "expiresAt" < now()`);
+    await audit(admin, "data.purge-sessions", null, { deleted: rowCount });
+    return `Removed ${rowCount ?? 0} expired sessions.`;
+  });
+}
+
+/** Re-read admin changes everywhere, for example after editing the tables by hand. */
+export async function refreshCatalog(): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    updateTag(CATALOG_TAG);
+    await audit(admin, "data.refresh-catalog", null);
+    return "Catalog refreshed on every page.";
+  });
+}

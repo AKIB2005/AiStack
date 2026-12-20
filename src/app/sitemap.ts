@@ -1,13 +1,13 @@
 import type { MetadataRoute } from "next";
-import { ALL } from "@/content";
+import { allResources } from "@/content";
 import { SITE } from "@/lib/utils";
 
 /** The landing page and every item's public teaser URL. */
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date("2026-12-20");
   return [
     { url: SITE.url, lastModified: now, changeFrequency: "weekly", priority: 1 },
-    ...ALL.map((r) => ({
+    ...(await allResources()).map((r) => ({
       url: `${SITE.url}/${r.kind}/${r.slug}`,
       lastModified: new Date(`${r.added}T00:00:00Z`),
       changeFrequency: "monthly" as const,

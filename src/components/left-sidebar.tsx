@@ -1,18 +1,18 @@
 import Link from "next/link";
-import { KINDS, countByCategory, listResources } from "@/content";
+import { KINDS, countByCategory, kindCounts } from "@/content";
 import { Icon } from "@/lib/icons";
 import { cn } from "@/lib/utils";
 
-const MAIN = [
-  { href: "/home", label: "Home", icon: "Home" },
-  ...KINDS.map((k) => ({ href: `/${k.id}`, label: k.name, icon: k.icon, count: listResources(k.id).length })),
-  { href: "/saved", label: "Saved", icon: "Bookmark" },
-  { href: "/connect", label: "Connect your agent", icon: "Plug" },
-];
 
 /** dev.to-style left rail: main links, then every component category with counts. */
-export function LeftSidebar({ className }: { className?: string }) {
-  const counts = countByCategory("components");
+export async function LeftSidebar({ className }: { className?: string }) {
+  const [counts, totals] = await Promise.all([countByCategory("components"), kindCounts()]);
+  const MAIN = [
+    { href: "/home", label: "Home", icon: "Home" },
+    ...KINDS.map((k) => ({ href: `/${k.id}`, label: k.name, icon: k.icon, count: totals[k.id] })),
+    { href: "/saved", label: "Saved", icon: "Bookmark" },
+    { href: "/connect", label: "Connect your agent", icon: "Plug" },
+  ];
   const components = KINDS[0];
   return (
     <nav aria-label="Main" className={cn("space-y-6 text-[15px]", className)}>

@@ -32,3 +32,72 @@ create table "item_like" (
 );
 create index "item_like_item_idx" on "item_like" ("kind", "slug");
 create index "saved_item_item_idx" on "saved_item" ("kind", "slug");
+
+-- ---------- Admin (see src/app/admin) ----------
+
+-- Better Auth admin plugin fields.
+alter table "user" add column if not exists "role" text not null default 'user';
+alter table "user" add column if not exists "banned" boolean not null default false;
+alter table "user" add column if not exists "banReason" text;
+alter table "user" add column if not exists "banExpires" timestamptz;
+alter table "session" add column if not exists "impersonatedBy" text;
+
+-- Changes an admin made to a catalog item from the repo: hide it, feature it, or edit its text.
+-- Null columns keep the repo value.
+create table if not exists "resource_override" (
+  "kind" text not null,
+  "slug" text not null,
+  "hidden" boolean not null default false,
+  "featured" boolean,
+  "title" text,
+  "summary" text,
+  "category" text,
+  "tags" text[],
+  "updated_by" text references "user" ("id") on delete set null,
+  "updated_at" timestamptz not null default now(),
+  primary key ("kind", "slug")
+);
+
+-- Items added from the admin panel. "data" holds the kind-specific fields (prompt, content, html, ...).
+create table if not exists "custom_resource" (
+  "kind" text not null,
+  "slug" text not null,
+  "title" text not null,
+  "summary" text not null,
+  "category" text not null,
+  "tags" text[] not null default '{}',
+  "data" jsonb not null default '{}',
+  "published" boolean not null default true,
+  "featured" boolean not null default false,
+  "created_by" text references "user" ("id") on delete set null,
+  "created_at" timestamptz not null default now(),
+  "updated_at" timestamptz not null default now(),
+  primary key ("kind", "slug")
+);
+
+-- What signed-in users do with items: view, copy.
+create table if not exists "item_event" (
+  "id" bigint generated always as identity primary key,
+  "user_id" text not null references "user" ("id") on delete cascade,
+  "kind" text not null,
+  "slug" text not null,
+  "type" text not null,
+  "created_at" timestamptz not null default now()
+);
+create index if not exists "item_event_created_idx" on "item_event" ("created_at" desc);
+create index if not exists "item_event_user_idx" on "item_event" ("user_id", "created_at" desc);
+create index if not exists "item_event_item_idx" on "item_event" ("kind", "slug", "type");
+
+-- Every change made from the admin panel.
+create table if not exists "admin_audit" (
+  "id" bigint generated always as identity primary key,
+  "actor_id" text references "user" ("id") on delete set null,
+  "action" text not null,
+  "target" text,
+  "meta" jsonb not null default '{}',
+  "created_at" timestamptz not null default now()
+);
+create index if not exists "admin_audit_created_idx" on "admin_audit" ("created_at" desc);
+create index if not exists "user_created_idx" on "user" ("createdAt" desc);
+create index if not exists "saved_item_created_idx" on "saved_item" ("created_at" desc);
+create index if not exists "item_like_created_idx" on "item_like" ("created_at" desc);

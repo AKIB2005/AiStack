@@ -36,7 +36,7 @@ async function SavedList() {
   const user = await getSessionUser();
   if (!user) return null;
   const rows = await getDb().savedItem.where({ userId: user.id }).select("kind", "slug").order({ createdAt: "DESC" });
-  const items = rows.map((r) => getResource(r.kind as Kind, r.slug)).filter((r) => r != null);
+  const items = (await Promise.all(rows.map((r) => getResource(r.kind as Kind, r.slug)))).filter((r) => r != null);
   if (!items.length) {
     return (
       <div className="rounded-xl border border-dashed border-line p-10 text-center">

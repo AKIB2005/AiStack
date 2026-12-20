@@ -1,4 +1,3 @@
-import { ALL } from "./index";
 import type { Kind, Resource } from "./types";
 
 /**
@@ -60,9 +59,9 @@ export const COLLECTIONS: Collection[] = [
 ];
 
 /** Up to `limit` items for a collection, alternating between its picks, featured first. */
-export function collectionItems(c: Collection, limit = 8): Resource[] {
+export function collectionItems(all: Resource[], c: Collection, limit = 8): Resource[] {
   const lists = c.picks.map((p) =>
-    ALL.filter((r) => r.kind === p.kind && (!p.category || r.category === p.category) && (!p.tag || r.tags.includes(p.tag))).sort(
+    all.filter((r) => r.kind === p.kind && (!p.category || r.category === p.category) && (!p.tag || r.tags.includes(p.tag))).sort(
       (a, b) => Number(!!b.featured) - Number(!!a.featured),
     ),
   );

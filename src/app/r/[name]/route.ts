@@ -1,5 +1,6 @@
 import { buildSample, CDN_CACHE } from "@/lib/cdn";
 import { COMPONENTS } from "@/content/components";
+import { getResource } from "@/content";
 import { REGISTRY_SOURCES } from "@/registry/generated";
 import { SITE } from "@/lib/utils";
 import { installedName } from "@/lib/install-name";
@@ -26,7 +27,8 @@ export async function GET(_req: Request, { params }: RouteContext<"/r/[name]">) 
   const src = REGISTRY_SOURCES[name];
   const classic = name.endsWith("-classic");
   const meta = COMPONENTS.find((c) => c.localId === (classic ? name.slice(0, -"-classic".length) : name));
-  if (!src) return Response.json({ error: "Not found" }, { status: 404 });
+  // Components an admin hid are not installable either.
+  if (!src || (meta && !(await getResource("components", meta.slug)))) return Response.json({ error: "Not found" }, { status: 404 });
 
   const registryDependencies = new Set<string>();
   const content = src.code

@@ -1,5 +1,6 @@
 import { buildSample, CDN_CACHE } from "@/lib/cdn";
 import { COMPONENTS } from "@/content/components";
+import { getResource } from "@/content";
 
 /** A standalone page for one HTML/CSS element, loaded by card previews in an iframe. */
 export function generateStaticParams() {
@@ -13,7 +14,8 @@ export function generateStaticParams() {
 
 export async function GET(_req: Request, { params }: RouteContext<"/preview/elements/[slug]/[theme]">) {
   const { slug, theme } = await params;
-  const el = COMPONENTS.find((c) => c.slug === slug && c.html != null);
+  const found = await getResource("components", slug);
+  const el = found?.kind === "components" && found.html != null ? found : undefined;
   if (!el) return new Response("Not found", { status: 404 });
   const dark = theme === "dark";
   const doc = `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
