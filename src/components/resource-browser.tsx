@@ -34,7 +34,7 @@ export function ResourceBrowser({ items, sources, keepOrder }: { items: CardData
 
   return (
     <div>
-      <div className="sticky top-14 z-20 -mx-1 mb-4 flex flex-wrap items-center gap-2 bg-bg/90 px-1 py-2 backdrop-blur">
+      <div className="sticky top-16 z-20 -mx-1 mb-4 flex flex-wrap items-center gap-2 bg-bg/90 px-1 py-2 backdrop-blur">
         <label className="relative min-w-[200px] flex-1">
           <span className="sr-only">Filter</span>
           <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-subtle" />
