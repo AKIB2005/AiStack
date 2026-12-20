@@ -289,8 +289,13 @@ function SkillBody({ r }: { r: SkillResource }) {
     <>
       {r.video && (
         <Section title="Sample video">
-          <video src={r.video} className="w-full rounded-lg border border-line bg-black" controls autoPlay muted loop playsInline aria-label={`${r.title} sample video`} />
-          <p className="mt-2 text-xs text-dim">Made with this skill, using AiStack as the example.</p>
+          {/\.gif$/i.test(r.video) ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={r.video} alt={`${r.title} sample animation`} className="w-full rounded-lg border border-line bg-black" />
+          ) : (
+            <video src={r.video} className="w-full rounded-lg border border-line bg-black" controls autoPlay muted loop playsInline aria-label={`${r.title} sample video`} />
+          )}
+          <p className="mt-2 text-xs text-dim">A sample made with this skill.</p>
         </Section>
       )}
       {reference && (

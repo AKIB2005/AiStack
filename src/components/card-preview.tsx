@@ -46,7 +46,13 @@ function VideoPreview({ src }: { src: string }) {
   const [ref, near] = useNearViewport<HTMLDivElement>();
   return (
     <div ref={ref} className="relative z-10 aspect-[16/10] overflow-hidden border-b border-line bg-black">
-      {near && <video src={src} className="size-full object-cover" autoPlay muted loop playsInline preload="metadata" aria-label="Sample video" />}
+      {near &&
+        (/\.gif$/i.test(src) ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={src} alt="Sample animation" className="size-full object-cover" loading="lazy" />
+        ) : (
+          <video src={src} className="size-full object-cover" autoPlay muted loop playsInline preload="metadata" aria-label="Sample video" />
+        ))}
       <span className="absolute bottom-2 left-2 rounded-md bg-black/60 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">Sample video</span>
     </div>
   );

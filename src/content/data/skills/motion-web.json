@@ -1,0 +1,280 @@
+[
+  {
+    "slug": "motion-fundamentals",
+    "title": "Motion Fundamentals",
+    "summary": "Pick the simplest animation technique for each job and tune easing, duration and timing so motion feels intentional.",
+    "category": "motion",
+    "tags": [
+      "animation",
+      "easing",
+      "timing",
+      "motion"
+    ],
+    "skillMd": "---\nname: 21-animation-fundamentals\ndescription: Choose the simplest appropriate animation technique and build motion with correct timing, easing, interpolation, lifecycle, and accessibility.\n---\n\n# Animation Fundamentals\n\n## Purpose\n\nChoose the simplest appropriate animation technique and build motion with correct timing, easing, interpolation, lifecycle, and accessibility.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Animation Fundamentals**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/21-animation-fundamentals/SKILL.md",
+      "name": "21-animation-fundamentals",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/motion-fundamentals.webm"
+  },
+  {
+    "slug": "timeline-sequencing",
+    "title": "Timeline Sequencing",
+    "summary": "Compose precise, performant multi-step animations with timelines, tweens, staggers and labels.",
+    "category": "motion",
+    "tags": [
+      "animation",
+      "timeline",
+      "stagger",
+      "gsap"
+    ],
+    "skillMd": "---\nname: 22-gsap\ndescription: Use GSAP timelines and tweens for precise, performant, composable animation systems.\n---\n\n# GSAP\n\n## Purpose\n\nUse GSAP timelines and tweens for precise, performant, composable animation systems.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **GSAP**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/22-gsap/SKILL.md",
+      "name": "22-gsap",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/timeline-sequencing.webm"
+  },
+  {
+    "slug": "react-motion-layout",
+    "title": "React Motion & Layout Animation",
+    "summary": "Declarative React animation with variants, layout transitions, gestures, exit animations and spring physics.",
+    "category": "motion",
+    "tags": [
+      "react",
+      "animation",
+      "layout",
+      "spring"
+    ],
+    "skillMd": "---\nname: 25-framer-motion\ndescription: Use Motion for declarative React animation, layout transitions, variants, gestures, and component-level motion.\n---\n\n# Framer Motion\n\n## Purpose\n\nUse Motion for declarative React animation, layout transitions, variants, gestures, and component-level motion.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Framer Motion**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/25-framer-motion/SKILL.md",
+      "name": "25-framer-motion",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/react-motion-layout.webm"
+  },
+  {
+    "slug": "canvas-particles",
+    "title": "Canvas Animation",
+    "summary": "Render high-performance 2D canvas animation: particles, image sequences and animated backgrounds at 60fps.",
+    "category": "motion",
+    "tags": [
+      "canvas",
+      "particles",
+      "animation",
+      "performance"
+    ],
+    "skillMd": "---\nname: 30-canvas-animation\ndescription: Render high-performance 2D animation, image sequences, particles, sprites, compositing, and custom drawing with Canvas.\n---\n\n# Canvas Animation\n\n## Purpose\n\nRender high-performance 2D animation, image sequences, particles, sprites, compositing, and custom drawing with Canvas.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Canvas Animation**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/30-canvas-animation/SKILL.md",
+      "name": "30-canvas-animation",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/canvas-particles.webm"
+  },
+  {
+    "slug": "svg-path-animation",
+    "title": "SVG Path Animation",
+    "summary": "Animate SVG paths, strokes, masks, clip paths and morphs for logos, icons and illustrations.",
+    "category": "motion",
+    "tags": [
+      "svg",
+      "line-draw",
+      "animation",
+      "icons"
+    ],
+    "skillMd": "---\nname: 31-svg-animation\ndescription: Animate SVG paths, masks, clip paths, transforms, morphs, illustrations, and scroll-linked vector graphics.\n---\n\n# SVG Animation\n\n## Purpose\n\nAnimate SVG paths, masks, clip paths, transforms, morphs, illustrations, and scroll-linked vector graphics.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **SVG Animation**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/31-svg-animation/SKILL.md",
+      "name": "31-svg-animation",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/svg-path-animation.webm"
+  },
+  {
+    "slug": "kinetic-typography",
+    "title": "Kinetic Typography",
+    "summary": "Readable split-text reveals, staggered headlines and animated copy that stays accessible.",
+    "category": "motion",
+    "tags": [
+      "text",
+      "typography",
+      "stagger",
+      "animation"
+    ],
+    "skillMd": "---\nname: 32-text-animation\ndescription: Build readable kinetic typography, split text, staggered reveals, masks, blur transitions, and scroll-linked text choreography.\n---\n\n# Text Animation\n\n## Purpose\n\nBuild readable kinetic typography, split text, staggered reveals, masks, blur transitions, and scroll-linked text choreography.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Text Animation**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/32-text-animation/SKILL.md",
+      "name": "32-text-animation",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/kinetic-typography.webm"
+  },
+  {
+    "slug": "parallax-depth",
+    "title": "Parallax Depth",
+    "summary": "Scroll- and pointer-driven parallax layers that add depth without jank or motion sickness.",
+    "category": "motion",
+    "tags": [
+      "parallax",
+      "scroll",
+      "depth",
+      "animation"
+    ],
+    "skillMd": "---\nname: 33-parallax\ndescription: Build scroll, pointer, and depth-based parallax effects without causing layout thrashing or excessive motion.\n---\n\n# Parallax\n\n## Purpose\n\nBuild scroll, pointer, and depth-based parallax effects without causing layout thrashing or excessive motion.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Parallax**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/33-parallax/SKILL.md",
+      "name": "33-parallax",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/parallax-depth.webm"
+  },
+  {
+    "slug": "horizontal-scroll-story",
+    "title": "Horizontal Scroll Story",
+    "summary": "Pinned sections that turn vertical scrolling into horizontal storytelling panels.",
+    "category": "motion",
+    "tags": [
+      "scroll",
+      "horizontal",
+      "pinned",
+      "storytelling"
+    ],
+    "skillMd": "---\nname: 34-horizontal-scroll\ndescription: Create horizontal storytelling sections driven by vertical scrolling, including responsive sizing and pinned timelines.\n---\n\n# Horizontal Scroll\n\n## Purpose\n\nCreate horizontal storytelling sections driven by vertical scrolling, including responsive sizing and pinned timelines.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Horizontal Scroll**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/34-horizontal-scroll/SKILL.md",
+      "name": "34-horizontal-scroll",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/horizontal-scroll-story.webm"
+  },
+  {
+    "slug": "micro-interactions-polish",
+    "title": "Micro-interaction Polish",
+    "summary": "Polished hover, press, focus, toggle and feedback states for buttons, cards and controls.",
+    "category": "motion",
+    "tags": [
+      "hover",
+      "feedback",
+      "buttons",
+      "micro-interactions"
+    ],
+    "skillMd": "---\nname: 37-micro-interactions\ndescription: Create polished hover, press, focus, toggle, card, button, and feedback animations that improve usability.\n---\n\n# Micro Interactions\n\n## Purpose\n\nCreate polished hover, press, focus, toggle, card, button, and feedback animations that improve usability.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Micro Interactions**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "featured": true,
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/37-micro-interactions/SKILL.md",
+      "name": "37-micro-interactions",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/micro-interactions-polish.webm"
+  },
+  {
+    "slug": "page-view-transitions",
+    "title": "Page & View Transitions",
+    "summary": "Route and view transitions with the View Transitions API, graceful fallbacks and reduced-motion support.",
+    "category": "motion",
+    "tags": [
+      "transitions",
+      "routing",
+      "view-transitions",
+      "animation"
+    ],
+    "skillMd": "---\nname: 38-page-transitions\ndescription: Implement route and view transitions with graceful fallbacks, reduced-motion behavior, and shared visual continuity.\n---\n\n# Page Transitions\n\n## Purpose\n\nImplement route and view transitions with graceful fallbacks, reduced-motion behavior, and shared visual continuity.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Page Transitions**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/38-page-transitions/SKILL.md",
+      "name": "38-page-transitions",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/page-view-transitions.webm"
+  },
+  {
+    "slug": "loading-skeletons",
+    "title": "Loading Experiences",
+    "summary": "Skeletons, progress bars, preloaders and content reveals that make waiting feel shorter.",
+    "category": "motion",
+    "tags": [
+      "loading",
+      "skeleton",
+      "progress",
+      "ux"
+    ],
+    "skillMd": "---\nname: 39-loading-experiences\ndescription: Design loading, skeleton, progress, asset-preload, and transition states that communicate system status clearly.\n---\n\n# Loading Experiences\n\n## Purpose\n\nDesign loading, skeleton, progress, asset-preload, and transition states that communicate system status clearly.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Loading Experiences**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/39-loading-experiences/SKILL.md",
+      "name": "39-loading-experiences",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/loading-skeletons.webm"
+  },
+  {
+    "slug": "custom-cursor-effects",
+    "title": "Custom Cursor Effects",
+    "summary": "Custom cursors, magnetic buttons and pointer-following effects that respect touch and accessibility.",
+    "category": "motion",
+    "tags": [
+      "cursor",
+      "magnetic",
+      "pointer",
+      "interaction"
+    ],
+    "skillMd": "---\nname: 40-cursor-effects\ndescription: Implement custom cursors, magnetic interactions, pointer-following effects, and desktop-only enhancements with safe fallbacks.\n---\n\n# Cursor Effects\n\n## Purpose\n\nImplement custom cursors, magnetic interactions, pointer-following effects, and desktop-only enhancements with safe fallbacks.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Cursor Effects**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/40-cursor-effects/SKILL.md",
+      "name": "40-cursor-effects",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/custom-cursor-effects.webm"
+  },
+  {
+    "slug": "lottie-vector-animation",
+    "title": "Lottie Vector Animation",
+    "summary": "Integrate lightweight vector animations with playback controls, lazy loading and reduced-motion fallbacks.",
+    "category": "motion",
+    "tags": [
+      "lottie",
+      "vector",
+      "icons",
+      "animation"
+    ],
+    "skillMd": "---\nname: 46-lottie\ndescription: Integrate Lottie animations efficiently with controls, lazy loading, responsive behavior, and accessibility.\n---\n\n# Lottie\n\n## Purpose\n\nIntegrate Lottie animations efficiently with controls, lazy loading, responsive behavior, and accessibility.\n\n## AI implementation contract\n\nAct as a senior frontend engineer specializing in **Lottie**.\n\nBefore implementation:\n- Inspect the existing repository, framework, dependencies, and conventions.\n- Understand the user's actual requirement and constraints.\n- Reuse existing infrastructure when it is appropriate.\n- Choose the simplest technique that satisfies the requirement.\n- Do not introduce a library merely because it is popular.\n- Identify accessibility, responsive, performance, and lifecycle implications.\n\nDuring implementation:\n- Produce production-quality, maintainable code.\n- Prefer composition and clear boundaries.\n- Avoid unnecessary abstractions and global state.\n- Handle relevant loading, error, empty, and fallback states.\n- Clean up event listeners, observers, timers, animation contexts, media resources, and GPU resources.\n- Keep high-frequency animation outside React state when appropriate.\n- Treat mobile and reduced-motion behavior as first-class requirements.\n\nAfter implementation:\n- Verify the requested behavior.\n- Check desktop, tablet, and mobile behavior when relevant.\n- Check keyboard/accessibility behavior.\n- Check console/runtime errors.\n- Check performance and memory implications.\n- Remove temporary debugging and dead code.\n- Do not claim something is verified if it was not actually checked.\n\n## Quality checklist\n\n- [ ] Requirement is complete.\n- [ ] Existing project conventions are respected.\n- [ ] No unnecessary dependencies were introduced.\n- [ ] Responsive behavior is intentional.\n- [ ] Accessibility is considered.\n- [ ] Performance is acceptable.\n- [ ] Lifecycle cleanup is correct.\n- [ ] Relevant fallbacks are implemented.\n- [ ] Code is maintainable.\n\n\n## Anti-patterns\n\nAvoid:\n- monolithic components\n- unnecessary global state\n- per-frame React state for high-frequency animation\n- layout thrashing\n- inaccessible custom controls\n- motion without reduced-motion consideration\n- replacing working infrastructure without justification\n- dependency sprawl\n",
+    "origin": {
+      "repo": "https://github.com/JustineBijuPaul/frontend-ai-skills",
+      "path": "skills/46-lottie/SKILL.md",
+      "name": "46-lottie",
+      "commit": "f52d23c5b8f51caefccb97ea2bc88f6db7bc6120",
+      "license": "MIT"
+    },
+    "video": "/skill-videos/lottie-vector-animation.webm"
+  }
+]
