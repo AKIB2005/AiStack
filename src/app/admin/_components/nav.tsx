@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Activity, ArrowUpRight, Boxes, Database, LayoutDashboard, Menu, ScrollText, Users, X } from "lucide-react";
+import { createPortal } from "react-dom";
+import { Activity, ArrowUpRight, Boxes, Database, Home, LayoutDashboard, Menu, Plus, ScrollText, Users, X } from "lucide-react";
 import { LogoMark } from "@/components/logo";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { UserMenu } from "@/components/user-menu";
@@ -22,6 +23,7 @@ function isActive(pathname: string, href: string) {
   return href === "/admin" ? pathname === "/admin" : pathname.startsWith(href);
 }
 
+/** Same look as the site's left rail (components/left-sidebar.tsx). */
 function Links({ onNavigate }: { onNavigate?: () => void }) {
   const pathname = usePathname();
   return (
@@ -35,12 +37,12 @@ function Links({ onNavigate }: { onNavigate?: () => void }) {
               onClick={onNavigate}
               aria-current={active ? "page" : undefined}
               className={cn(
-                "flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition",
-                active ? "bg-brand-soft text-brand" : "text-dim hover:bg-surface-2 hover:text-fg",
+                "flex items-center gap-3 rounded-lg px-3 py-2 text-fg hover:bg-brand-soft hover:text-brand",
+                active && "bg-brand-soft font-semibold text-brand",
               )}
             >
-              <Icon className="size-4" />
-              {label}
+              <Icon className={cn("size-[18px]", active ? "text-brand" : "text-dim")} />
+              <span className="flex-1">{label}</span>
             </Link>
           </li>
         );
@@ -49,65 +51,73 @@ function Links({ onNavigate }: { onNavigate?: () => void }) {
   );
 }
 
-function Brand() {
+export function AdminRail({ className }: { className?: string }) {
   return (
-    <Link href="/admin" className="flex items-center gap-2 px-2">
-      <LogoMark className="size-7" />
-      <span className="text-[17px] font-extrabold tracking-tight">AiStack</span>
-      <span className="rounded-md bg-fg px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-bg">Admin</span>
-    </Link>
-  );
-}
-
-/** Left rail on desktop. */
-export function AdminNav() {
-  return (
-    <aside className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col border-r border-line bg-surface px-3 py-4 lg:flex">
-      <Brand />
-      <nav aria-label="Admin" className="mt-6 flex-1">
-        <Links />
-      </nav>
-      <Link href="/home" className="flex items-center justify-between rounded-lg px-3 py-2 text-sm text-dim hover:bg-surface-2 hover:text-fg">
-        Back to site <ArrowUpRight className="size-4" />
-      </Link>
-    </aside>
-  );
-}
-
-/** Top bar: page title from the path, mobile menu, theme and account. */
-export function AdminTopBar() {
-  const pathname = usePathname();
-  const [open, setOpen] = useState(false);
-  const current = [...LINKS].reverse().find((l) => isActive(pathname, l.href));
-  return (
-    <header className="sticky top-0 z-30 flex h-14 items-center gap-3 border-b border-line bg-surface/85 px-4 backdrop-blur sm:px-6 lg:px-8">
-      <button type="button" className="rounded-lg p-1.5 text-dim hover:bg-surface-2 lg:hidden" aria-label="Open admin menu" onClick={() => setOpen(true)}>
-        <Menu className="size-5" />
-      </button>
-      <p className="text-sm text-dim">
-        Admin <span className="mx-1 text-subtle">/</span>
-        <span className="font-semibold text-fg">{current?.label ?? "Overview"}</span>
-      </p>
-      <div className="ml-auto flex items-center gap-1.5">
-        <ThemeToggle />
-        <UserMenu />
+    <nav aria-label="Admin" className={cn("space-y-6 text-[15px]", className)}>
+      <Links />
+      <div>
+        <h2 className="px-3 pb-2 text-sm font-bold">Shortcuts</h2>
+        <ul className="space-y-0.5 text-sm">
+          <li>
+            <Link href="/admin/resources/new" className="flex items-center gap-3 rounded-lg px-3 py-1.5 text-dim hover:bg-brand-soft hover:text-brand">
+              <Plus className="size-4" /> Add resource
+            </Link>
+          </li>
+          <li>
+            <Link href="/home" className="flex items-center gap-3 rounded-lg px-3 py-1.5 text-dim hover:bg-brand-soft hover:text-brand">
+              <Home className="size-4" /> Back to the site
+            </Link>
+          </li>
+        </ul>
       </div>
-      {open && (
-        <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Admin menu">
-          <button type="button" className="absolute inset-0 bg-black/40" aria-label="Close menu" onClick={() => setOpen(false)} />
-          <div className="absolute inset-y-0 left-0 w-64 border-r border-line bg-surface px-3 py-4">
-            <div className="flex items-center justify-between">
-              <Brand />
-              <button type="button" className="rounded-lg p-1.5 text-dim hover:bg-surface-2" aria-label="Close menu" onClick={() => setOpen(false)}>
-                <X className="size-5" />
-              </button>
-            </div>
-            <nav aria-label="Admin" className="mt-6">
+    </nav>
+  );
+}
+
+/** The site header (components/site-header.tsx) with an Admin badge and admin menu on mobile. */
+export function AdminHeader() {
+  const [open, setOpen] = useState(false);
+  return (
+    <header className="sticky top-0 z-40 h-16 border-b border-line bg-surface/85 backdrop-blur">
+      <div className="mx-auto flex h-full max-w-[1320px] items-center justify-between gap-3 px-3 sm:px-4">
+        <div className="flex items-center gap-2">
+          <button type="button" onClick={() => setOpen(true)} aria-label="Open admin menu" className="flex size-9 items-center justify-center rounded-lg hover:bg-surface-2 lg:hidden">
+            <Menu className="size-5" />
+          </button>
+          <Link href="/admin" className="flex items-center gap-2" aria-label="AiStack admin">
+            <LogoMark />
+            <span className="text-[19px] font-extrabold tracking-tight text-fg">
+              Ai<span className="bg-gradient-to-r from-[#3b82f6] to-[#7c3aed] bg-clip-text text-transparent">Stack</span>
+            </span>
+            <span className="rounded-md bg-fg px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-bg">Admin</span>
+          </Link>
+        </div>
+        <nav className="flex items-center gap-1.5">
+          <ThemeToggle />
+          <Link
+            href="/home"
+            className="hidden h-9 items-center gap-1.5 rounded-lg border border-line px-3 text-sm font-semibold text-fg transition hover:border-brand hover:text-brand sm:inline-flex"
+          >
+            View site <ArrowUpRight className="size-4" />
+          </Link>
+          <UserMenu />
+        </nav>
+      </div>
+      {open &&
+        createPortal(
+          <div className="fixed inset-0 z-50 bg-black/40 lg:hidden" onClick={() => setOpen(false)}>
+            <nav aria-label="Admin" className="h-full w-72 overflow-y-auto bg-surface p-4 text-[15px]" onClick={(e) => e.stopPropagation()}>
+              <div className="mb-4 flex items-center justify-between">
+                <span className="text-lg font-extrabold">Admin</span>
+                <button type="button" onClick={() => setOpen(false)} aria-label="Close menu" className="flex size-9 items-center justify-center rounded-lg hover:bg-surface-2">
+                  <X className="size-5" />
+                </button>
+              </div>
               <Links onNavigate={() => setOpen(false)} />
             </nav>
-          </div>
-        </div>
-      )}
+          </div>,
+          document.body,
+        )}
     </header>
   );
 }

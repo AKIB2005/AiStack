@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import { BackButton } from "@/components/back-button";
 import { getKind, KINDS, type Kind } from "@/content";
 import { requireAdmin } from "@/lib/admin";
 import { PageHeader } from "../../_components/ui";
@@ -13,9 +12,7 @@ export default async function NewResourcePage({ searchParams }: PageProps<"/admi
   const kind: Kind = KINDS.some((x) => x.id === k) ? (k as Kind) : "prompts";
   return (
     <>
-      <Link href="/admin/resources" className="mb-3 inline-flex items-center gap-1.5 text-sm text-dim hover:text-fg">
-        <ArrowLeft className="size-4" /> Resources
-      </Link>
+      <BackButton fallbackHref="/admin/resources" label="Resources" />
       <PageHeader title="Add resource" description="Publish a prompt, skill, subagent, rule set or HTML/CSS element without a deploy." />
       <ResourceForm
         mode="create"

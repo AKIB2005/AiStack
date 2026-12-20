@@ -29,14 +29,17 @@ export function ItemActions({ kind, slug, title, off, custom }: { kind: Kind; sl
         {off ? <Eye className="size-4" /> : <EyeOff className="size-4" />}
         {off ? "Make live" : "Hide"}
       </Btn>
-      {custom && (
+      {(custom || !off) && (
         <Btn
           variant="danger"
           disabled={pending}
           onClick={() => {
-            if (!confirm(`Delete "${title}" for good? Its likes, saves and activity are deleted too.`)) return;
+            const msg = custom
+              ? `Delete "${title}" for good? Its likes, saves and activity are deleted too.`
+              : `Delete "${title}" from the site? It disappears from every page, search and install. You can restore it later from the Hidden filter.`;
+            if (!confirm(msg)) return;
             start(async () => {
-              if (report(await deleteCustom(kind, slug))) router.push("/admin/resources");
+              if (report(await (custom ? deleteCustom(kind, slug) : setHidden([{ kind, slug }], true)))) router.push("/admin/resources");
             });
           }}
         >

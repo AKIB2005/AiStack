@@ -2,15 +2,30 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
-export function PageHeader({ title, description, actions }: { title: string; description?: string; actions?: ReactNode }) {
+/** Same header as the site's listing pages: breadcrumb, big title with count, description. */
+export function PageHeader({ title, description, actions, count, crumb }: { title: string; description?: string; actions?: ReactNode; count?: number; crumb?: { href: string; label: string } }) {
   return (
-    <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+    <header className="mb-6 flex flex-wrap items-end justify-between gap-4">
       <div>
-        <h1 className="text-2xl font-black tracking-tight">{title}</h1>
-        {description && <p className="mt-1 text-sm text-dim">{description}</p>}
+        <nav aria-label="Breadcrumb" className="mb-3 flex items-center gap-1.5 text-xs text-subtle">
+          <Link href="/admin" className="hover:text-fg">Admin</Link>
+          {crumb && (
+            <>
+              <span>/</span>
+              <Link href={crumb.href} className="hover:text-fg">{crumb.label}</Link>
+            </>
+          )}
+          <span>/</span>
+          <span className="text-dim">{title}</span>
+        </nav>
+        <h1 className="flex items-baseline gap-3 text-3xl font-black tracking-tight">
+          {title}
+          {count != null && <span className="text-base font-semibold tabular-nums text-subtle">{count.toLocaleString("en-US")}</span>}
+        </h1>
+        {description && <p className="mt-1.5 max-w-2xl text-[15px] text-dim">{description}</p>}
       </div>
       {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}
-    </div>
+    </header>
   );
 }
 

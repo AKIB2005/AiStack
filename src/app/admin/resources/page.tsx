@@ -8,7 +8,7 @@ import { ResourceFilters, ResourceTable } from "./resource-table";
 
 export const metadata = { title: "Resources" };
 
-const PER_PAGE = 50;
+const PER_PAGE = 48;
 const SORTS = ["newest", "title", "views", "likes", "saves"] as const;
 
 export default async function ResourcesPage({ searchParams }: PageProps<"/admin/resources">) {
@@ -19,6 +19,7 @@ export default async function ResourcesPage({ searchParams }: PageProps<"/admin/
   const kind = KINDS.some((k) => k.id === get("kind")) ? (get("kind") as Kind) : "";
   const status = get("status") || "all";
   const category = get("category");
+  const view = get("view") === "list" ? "list" : "grid";
   const sort = (SORTS as readonly string[]).includes(get("sort")) ? get("sort") : "newest";
 
   const all = await adminCatalog();
@@ -49,7 +50,7 @@ export default async function ResourcesPage({ searchParams }: PageProps<"/admin/
   };
   const href = (p: number) => {
     const u = new URLSearchParams();
-    for (const [k, v] of Object.entries({ q: get("q"), kind, status: status === "all" ? "" : status, category, sort: sort === "newest" ? "" : sort })) if (v) u.set(k, v);
+    for (const [k, v] of Object.entries({ q: get("q"), kind, status: status === "all" ? "" : status, category, sort: sort === "newest" ? "" : sort, view: view === "grid" ? "" : view })) if (v) u.set(k, v);
     if (p > 1) u.set("page", String(p));
     return `/admin/resources${u.size ? `?${u}` : ""}`;
   };
@@ -58,7 +59,8 @@ export default async function ResourcesPage({ searchParams }: PageProps<"/admin/
     <>
       <PageHeader
         title="Resources"
-        description="Add, edit, feature or hide anything in the catalog. Changes go live immediately."
+        count={all.length}
+        description="Every card as visitors see it. Edit, feature, hide or delete anything; changes go live right away."
         actions={
           <Link href={`/admin/resources/new${kind ? `?kind=${kind}` : ""}`} className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-brand px-3.5 text-sm font-semibold text-white hover:opacity-90">
             <Plus className="size-4" /> Add resource
@@ -66,10 +68,19 @@ export default async function ResourcesPage({ searchParams }: PageProps<"/admin/
         }
       />
       <ResourceFilters counts={counts} />
-      <Panel className="mt-4">
-        <ResourceTable items={shown} total={sorted.length} />
-        <Pager page={page} pages={pages} href={href} />
-      </Panel>
+      {view === "grid" ? (
+        <div className="mt-4">
+          <ResourceTable items={shown} total={sorted.length} view={view} />
+          <div className="mt-4 overflow-hidden rounded-xl border border-line bg-surface empty:hidden [&>div]:border-t-0">
+            <Pager page={page} pages={pages} href={href} />
+          </div>
+        </div>
+      ) : (
+        <Panel className="mt-4">
+          <ResourceTable items={shown} total={sorted.length} view={view} />
+          <Pager page={page} pages={pages} href={href} />
+        </Panel>
+      )}
     </>
   );
 }

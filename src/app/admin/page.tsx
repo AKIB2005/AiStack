@@ -28,7 +28,7 @@ const pct = (now: number, before: number) => (before ? ((now - before) / before)
 
 export default async function AdminOverview() {
   await requireAdmin();
-  const [t, trend, topViewed, topLiked, recentUsers, recentAudit, catalog] = await Promise.all([
+  const [t, trend, topViewed, topLiked, recentUsers, catalog] = await Promise.all([
     one<Totals>(`
       select
         (select count(*) from "user")::int as users,
@@ -64,9 +64,6 @@ export default async function AdminOverview() {
       ) t group by kind, slug order by sum(likes) + sum(saves) desc limit 8`),
     rows<{ id: string; name: string; email: string; image: string | null; createdAt: string }>(
       `select id, name, email, image, "createdAt" from "user" order by "createdAt" desc limit 6`,
-    ),
-    rows<{ action: string; target: string | null; created_at: string; actor: string | null }>(
-      `select a.action, a.target, a.created_at, u.name as actor from admin_audit a left join "user" u on u.id = a.actor_id order by a.created_at desc limit 6`,
     ),
     kindCounts(),
   ]);
@@ -132,21 +129,6 @@ export default async function AdminOverview() {
                 </li>
               ))}
             </ul>
-          </Panel>
-          <Panel title="Recent admin changes" action={<Link href="/admin/audit" className="text-xs font-medium text-brand hover:underline">Audit log</Link>}>
-            {recentAudit.length ? (
-              <ul className="divide-y divide-line">
-                {recentAudit.map((a, i) => (
-                  <li key={i} className="px-5 py-2.5 text-sm">
-                    <span className="font-medium">{a.actor ?? "Someone"}</span> <span className="text-dim">{a.action.replace(".", " · ")}</span>
-                    {a.target && <span className="block truncate font-mono text-xs text-subtle">{a.target}</span>}
-                    <span className="block text-xs text-subtle">{ago(a.created_at)}</span>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <Empty>No admin changes yet.</Empty>
-            )}
           </Panel>
         </div>
       </div>

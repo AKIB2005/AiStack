@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useState, useTransition } from "react";
 import { toast } from "sonner";
-import { Eye, EyeOff, ExternalLink, MoreHorizontal, Pencil, Search, Star, Trash2 } from "lucide-react";
+import { Eye, EyeOff, ExternalLink, LayoutGrid, List, MoreHorizontal, Pencil, Search, Star, Trash2 } from "lucide-react";
 import { KINDS, getKind } from "@/content/taxonomy";
 import type { Kind } from "@/content/types";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
@@ -14,6 +14,7 @@ import { Badge, Btn, Select } from "../_components/fields";
 import { Empty } from "../_components/ui";
 import type { AdminItem } from "./data";
 import { EditDetailsDialog } from "./edit-details";
+import { AdminCard } from "./admin-card";
 
 export function report(r: ActionResult) {
   if (r.ok) toast.success(r.message ?? "Done.");
@@ -110,6 +111,29 @@ export function ResourceFilters({ counts }: { counts: Record<string, number> }) 
           <option value="likes">Most liked</option>
           <option value="saves">Most saved</option>
         </Select>
+        <div className="flex rounded-lg border border-line bg-surface p-0.5" role="group" aria-label="Layout">
+          {(["grid", "list"] as const).map((v) => {
+            const active = (sp.get("view") ?? "grid") === v;
+            const Icon = v === "grid" ? LayoutGrid : List;
+            return (
+              <button
+                key={v}
+                type="button"
+                aria-pressed={active}
+                aria-label={v === "grid" ? "Cards" : "List"}
+                onClick={() => {
+                  const next = new URLSearchParams(sp);
+                  if (v === "grid") next.delete("view");
+                  else next.set("view", v);
+                  router.replace(`${pathname}${next.size ? `?${next}` : ""}`);
+                }}
+                className={cn("flex size-8 items-center justify-center rounded-md", active ? "bg-surface-2 text-fg" : "text-subtle hover:text-fg")}
+              >
+                <Icon className="size-4" />
+              </button>
+            );
+          })}
+        </div>
       </div>
     </div>
   );
@@ -117,7 +141,7 @@ export function ResourceFilters({ counts }: { counts: Record<string, number> }) 
 
 const key = (i: { kind: Kind; slug: string }) => `${i.kind}/${i.slug}`;
 
-export function ResourceTable({ items, total }: { items: AdminItem[]; total: number }) {
+export function ResourceTable({ items, total, view = "grid" }: { items: AdminItem[]; total: number; view?: "grid" | "list" }) {
   const router = useRouter();
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [editing, setEditing] = useState<AdminItem | null>(null);
@@ -146,11 +170,19 @@ export function ResourceTable({ items, total }: { items: AdminItem[]; total: num
       if (report(await fn())) router.refresh();
     });
 
+  /** Admin-added items are deleted for good; repo items are taken off the site (restorable from the Hidden filter). */
+  const remove = (i: AdminItem) => {
+    const msg = i.custom
+      ? `Delete "${i.title}" for good? Its likes, saves and activity are deleted too.`
+      : `Delete "${i.title}" from the site? It disappears from every page, search and install. You can restore it later from the Hidden filter.`;
+    if (confirm(msg)) act(() => (i.custom ? deleteCustom(i.kind, i.slug) : setHidden([{ kind: i.kind, slug: i.slug }], true)));
+  };
+
   if (!items.length) return <Empty>No resources match these filters.</Empty>;
 
   return (
     <>
-      <div className="flex min-h-12 items-center justify-between gap-3 border-b border-line px-4 py-2 text-sm">
+      <div className={cn("flex min-h-12 items-center justify-between gap-3 text-sm", view === "grid" ? "mb-1" : "border-b border-line px-4 py-2")}>
         {selected.size ? (
           <div className="flex flex-wrap items-center gap-2">
             <span className="font-semibold">{selected.size} selected</span>
@@ -165,9 +197,31 @@ export function ResourceTable({ items, total }: { items: AdminItem[]; total: num
             </Btn>
           </div>
         ) : (
-          <span className="text-dim">{total.toLocaleString("en-US")} resources</span>
+          <span className="text-dim">{total.toLocaleString("en-US")} {total === 1 ? "result" : "results"}</span>
+        )}
+        {view === "grid" && (
+          <label className="flex cursor-pointer items-center gap-2 text-dim">
+            <input type="checkbox" checked={allOnPage} onChange={() => setSelected(allOnPage ? new Set() : new Set(items.map(key)))} className="size-4" />
+            Select page
+          </label>
         )}
       </div>
+      {view === "grid" ? (
+        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+          {items.map((i) => (
+            <AdminCard
+              key={key(i)}
+              item={i}
+              selected={selected.has(key(i))}
+              busy={pending}
+              onSelect={() => toggle(key(i))}
+              onEdit={() => setEditing(i)}
+              onToggle={() => act(() => setHidden([{ kind: i.kind, slug: i.slug }], !(i.hidden || i.draft)))}
+              onDelete={() => remove(i)}
+            />
+          ))}
+        </div>
+      ) : (
       <div className="overflow-x-auto">
         <table className="w-full min-w-[820px] text-sm">
           <thead>
@@ -252,15 +306,10 @@ export function ResourceTable({ items, total }: { items: AdminItem[]; total: num
                         <DropdownMenuItem onSelect={() => act(() => setHidden([{ kind: i.kind, slug: i.slug }], !off))}>
                           {off ? <Eye className="size-4" /> : <EyeOff className="size-4" />} {off ? "Make live" : "Hide"}
                         </DropdownMenuItem>
-                        {i.custom && (
+                        {(i.custom || !off) && (
                           <>
                             <DropdownMenuSeparator />
-                            <DropdownMenuItem
-                              variant="destructive"
-                              onSelect={() => {
-                                if (confirm(`Delete "${i.title}" for good? Its likes, saves and activity are deleted too.`)) act(() => deleteCustom(i.kind, i.slug));
-                              }}
-                            >
+                            <DropdownMenuItem variant="destructive" onSelect={() => remove(i)}>
                               <Trash2 className="size-4" /> Delete
                             </DropdownMenuItem>
                           </>
@@ -274,6 +323,7 @@ export function ResourceTable({ items, total }: { items: AdminItem[]; total: num
           </tbody>
         </table>
       </div>
+      )}
       {editing && <EditDetailsDialog item={editing} onClose={() => setEditing(null)} />}
     </>
   );

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft } from "lucide-react";
+import { BackButton } from "@/components/back-button";
+import { CardPreview } from "@/components/card-preview";
 import { getKind, KIND_IDS, type Kind } from "@/content";
 import { STATIC_BY_KIND } from "@/content/catalog";
 import { requireAdmin, rows } from "@/lib/admin";
@@ -38,9 +39,7 @@ export default async function ResourceDetail({ params }: PageProps<"/admin/resou
 
   return (
     <>
-      <Link href="/admin/resources" className="mb-3 inline-flex items-center gap-1.5 text-sm text-dim hover:text-fg">
-        <ArrowLeft className="size-4" /> Resources
-      </Link>
+      <BackButton fallbackHref="/admin/resources" label="Resources" />
       <PageHeader
         title={item.title}
         description={`${getKind(kind)?.singular} · ${item.categoryName} · /${kind}/${slug}`}
@@ -53,11 +52,23 @@ export default async function ResourceDetail({ params }: PageProps<"/admin/resou
         {item.featured && <Badge tone="amber">Featured</Badge>}
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <StatCard label="Views" value={item.views} hint="signed-in people, all time" />
-        <StatCard label="Copies" value={item.copies} />
-        <StatCard label="Likes" value={item.likes} />
-        <StatCard label="Saves" value={item.saves} />
+      <div className="grid gap-4 lg:grid-cols-[minmax(0,400px)_1fr]">
+        <div>
+          <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-dim">How it looks on the site</p>
+          <article className="overflow-hidden rounded-xl border border-line bg-surface">
+            <CardPreview slug={item.slug} preview={item.card.preview} htmlBase={item.hidden || item.draft ? "/admin/preview" : undefined} />
+            <div className="p-4">
+              <h3 className="text-base font-bold leading-snug tracking-tight sm:text-lg">{item.title}</h3>
+              <p className="mt-1 line-clamp-2 text-sm text-dim">{item.summary}</p>
+            </div>
+          </article>
+        </div>
+        <div className="grid content-start gap-4 sm:grid-cols-2 lg:mt-6">
+          <StatCard label="Views" value={item.views} hint="signed-in people, all time" />
+          <StatCard label="Copies" value={item.copies} />
+          <StatCard label="Likes" value={item.likes} />
+          <StatCard label="Saves" value={item.saves} />
+        </div>
       </div>
 
       <div className="mt-6">

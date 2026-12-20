@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Toaster } from "@/components/ui/sonner";
-import { AdminNav, AdminTopBar } from "./_components/nav";
+import { SiteFooter } from "@/components/site-footer";
+import { AdminHeader, AdminRail } from "./_components/nav";
 
 export const metadata: Metadata = {
   title: { default: "Admin", template: "%s · AiStack Admin" },
@@ -9,38 +10,41 @@ export const metadata: Metadata = {
 };
 
 /**
- * The admin app: its own chrome, separate from the public site. Every page
- * checks the admin role itself (requireAdmin); non-admins get a 404.
+ * The admin app, in the same frame as the public site (header, left rail,
+ * 1320px column) so both look and feel the same. Every page checks the admin
+ * role itself (requireAdmin); non-admins get a 404.
  */
 export default function AdminLayout({ children }: LayoutProps<"/admin">) {
   return (
-    <div className="flex min-h-screen bg-bg">
-      <Suspense fallback={<aside className="hidden w-60 shrink-0 border-r border-line bg-surface lg:block" />}>
-        <AdminNav />
+    <>
+      <Suspense fallback={<div className="sticky top-0 z-40 h-16 border-b border-line bg-surface/85" />}>
+        <AdminHeader />
       </Suspense>
-      <div className="flex min-w-0 flex-1 flex-col">
-        <Suspense fallback={<div className="h-14 border-b border-line bg-surface" />}>
-          <AdminTopBar />
-        </Suspense>
-        <main className="flex-1 px-4 py-6 sm:px-6 lg:px-8">
-          <Suspense fallback={<PageSkeleton />}>{children}</Suspense>
-        </main>
+      <div className="flex-1">
+        <div className="mx-auto grid max-w-[1320px] gap-4 px-3 py-4 sm:px-4 lg:grid-cols-[240px_1fr]">
+          <Suspense fallback={<div className="hidden lg:block" />}>
+            <AdminRail className="sticky top-[4.5rem] hidden max-h-[calc(100vh-5rem)] self-start overflow-y-auto lg:block" />
+          </Suspense>
+          <main id="main" className="min-w-0">
+            <Suspense fallback={<PageSkeleton />}>{children}</Suspense>
+          </main>
+        </div>
       </div>
+      <SiteFooter />
       <Toaster richColors position="bottom-right" />
-    </div>
+    </>
   );
 }
 
 function PageSkeleton() {
   return (
-    <div className="space-y-6" aria-busy="true" aria-label="Loading">
-      <div className="h-8 w-56 animate-pulse rounded-lg bg-surface-2" />
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        {Array.from({ length: 4 }, (_, i) => (
-          <div key={i} className="h-28 animate-pulse rounded-xl border border-line bg-surface" />
+    <div className="space-y-4" aria-busy="true" aria-label="Loading">
+      <div className="h-28 animate-pulse rounded-xl border border-line bg-surface" />
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        {Array.from({ length: 6 }, (_, i) => (
+          <div key={i} className="h-72 animate-pulse rounded-xl border border-line bg-surface" />
         ))}
       </div>
-      <div className="h-80 animate-pulse rounded-xl border border-line bg-surface" />
     </div>
   );
 }

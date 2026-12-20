@@ -1,5 +1,6 @@
 import { getCategory, KIND_IDS, type Kind, type Resource } from "@/content";
 import { customToResource, STATIC_BY_KIND, type CustomRow, type OverrideRow } from "@/content/catalog";
+import { toCard, type CardData } from "@/content/card";
 import { rows } from "@/lib/admin";
 
 export type Status = "live" | "hidden" | "edited" | "added" | "draft" | "featured";
@@ -22,6 +23,8 @@ export interface AdminItem {
   saves: number;
   views: number;
   copies: number;
+  /** The same card data the public site renders. */
+  card: CardData;
 }
 
 /** Every item, including hidden ones and drafts, with admin changes and engagement applied. Never cached. */
@@ -55,6 +58,7 @@ export async function adminCatalog(): Promise<AdminItem[]> {
       saves: c?.saves ?? 0,
       views: c?.views ?? 0,
       copies: c?.copies ?? 0,
+      card: toCard(r),
       ...flags,
     };
   };

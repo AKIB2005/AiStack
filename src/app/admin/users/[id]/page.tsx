@@ -1,10 +1,7 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft } from "lucide-react";
-import { getKind, type Kind } from "@/content";
+import { BackButton } from "@/components/back-button";
 import { requireAdmin, rows } from "@/lib/admin";
 import { Badge } from "../../_components/fields";
-import { itemTitle } from "../../_components/item-title";
 import { ago, Avatar, Empty, Panel, StatCard, withinDays } from "../../_components/ui";
 import { EndSessionButton, UserActions } from "./user-actions";
 
@@ -23,8 +20,6 @@ interface User {
   createdAt: string;
 }
 
-const VERB: Record<string, string> = { view: "Viewed", copy: "Copied", like: "Liked", save: "Saved" };
-
 /** Short, readable device label from a user agent string. */
 function device(ua: string | null) {
   if (!ua) return "Unknown device";
@@ -42,20 +37,13 @@ export default async function UserDetail({ params }: PageProps<"/admin/users/[id
   );
   if (!user) notFound();
 
-  const [accounts, sessions, activity, counts] = await Promise.all([
+  const [accounts, sessions, lastEvent, counts] = await Promise.all([
     rows<{ providerId: string; createdAt: string }>(`select "providerId", "createdAt" from account where "userId" = $1`, [id]),
     rows<{ id: string; createdAt: string; updatedAt: string; expiresAt: string; ipAddress: string | null; userAgent: string | null; impersonatedBy: string | null }>(
       `select id, "createdAt", "updatedAt", "expiresAt", "ipAddress", "userAgent", "impersonatedBy" from "session" where "userId" = $1 and "expiresAt" > now() order by "updatedAt" desc`,
       [id],
     ),
-    rows<{ type: string; kind: Kind; slug: string; at: string }>(
-      `select type, kind, slug, at from (
-         select type, kind, slug, created_at as at from item_event where user_id = $1
-         union all select 'like', kind, slug, created_at from item_like where user_id = $1
-         union all select 'save', kind, slug, created_at from saved_item where user_id = $1
-       ) t order by at desc limit 60`,
-      [id],
-    ),
+    rows<{ at: string }>(`select max(created_at) as at from item_event where user_id = $1`, [id]),
     rows<{ views: number; copies: number; likes: number; saves: number }>(
       `select (select count(*) from item_event where user_id = $1 and type = 'view')::int as views,
               (select count(*) from item_event where user_id = $1 and type = 'copy')::int as copies,
@@ -65,14 +53,11 @@ export default async function UserDetail({ params }: PageProps<"/admin/users/[id
     ),
   ]);
   const c = counts[0];
-  const titles = await Promise.all(activity.map((a) => itemTitle(a.kind, a.slug)));
-  const lastSeen = [sessions[0]?.updatedAt, activity[0]?.at].filter(Boolean).sort().pop();
+  const lastSeen = [sessions[0]?.updatedAt, lastEvent[0]?.at].filter(Boolean).map((d) => new Date(d as string).toISOString()).sort().pop();
 
   return (
     <>
-      <Link href="/admin/users" className="mb-3 inline-flex items-center gap-1.5 text-sm text-dim hover:text-fg">
-        <ArrowLeft className="size-4" /> Users
-      </Link>
+      <BackButton fallbackHref="/admin/users" label="Users" />
       <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
         <div className="flex items-center gap-4">
           <Avatar name={user.name} image={user.image} className="size-14 text-base" />
@@ -109,25 +94,7 @@ export default async function UserDetail({ params }: PageProps<"/admin/users/[id
         <StatCard label="Likes · saves" value={`${c.likes} · ${c.saves}`} />
       </div>
 
-      <div className="mt-6 grid gap-6 xl:grid-cols-[minmax(0,1fr)_380px]">
-        <Panel title="Activity" description="Latest views, copies, likes and saves.">
-          {activity.length ? (
-            <ul className="divide-y divide-line">
-              {activity.map((a, i) => (
-                <li key={i} className="flex items-center gap-3 px-5 py-2.5 text-sm">
-                  <span className="w-16 shrink-0 text-xs font-semibold text-dim">{VERB[a.type] ?? a.type}</span>
-                  <Link href={`/admin/resources/${a.kind}/${a.slug}`} className="min-w-0 flex-1 truncate font-medium hover:text-brand">
-                    {titles[i]}
-                  </Link>
-                  <span className="hidden shrink-0 text-xs text-subtle sm:inline">{getKind(a.kind)?.singular}</span>
-                  <span className="w-20 shrink-0 text-right text-xs text-subtle">{ago(a.at)}</span>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <Empty>No activity yet.</Empty>
-          )}
-        </Panel>
+      <div className="mt-6">
         <Panel title="Sessions" description="Devices signed in right now.">
           {sessions.length ? (
             <ul className="divide-y divide-line">

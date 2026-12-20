@@ -9,9 +9,9 @@ import { LivePreview } from "./live-preview";
  * is before opening it. Live demos and iframes mount only while the card is
  * near the viewport and unmount when it scrolls far away, so long lists stay fast.
  */
-export function CardPreview({ slug, preview }: { slug: string; preview: Preview }) {
+export function CardPreview({ slug, preview, htmlBase = "/preview/elements" }: { slug: string; preview: Preview; htmlBase?: string }) {
   if (preview.type === "text") return <TextPreview {...preview} />;
-  return <VisualPreview slug={slug} kind={preview.type} page={preview.type === "html" && preview.page} />;
+  return <VisualPreview slug={slug} kind={preview.type} page={preview.type === "html" && preview.page} htmlBase={htmlBase} />;
 }
 
 function useNearViewport<T extends HTMLElement>() {
@@ -47,7 +47,7 @@ const STAGE_H = 400;
 const PAGE_W = 1280;
 const PAGE_H = 800;
 
-function VisualPreview({ slug, kind, page }: { slug: string; kind: "live" | "html"; page?: boolean }) {
+function VisualPreview({ slug, kind, page, htmlBase }: { slug: string; kind: "live" | "html"; page?: boolean; htmlBase: string }) {
   const [ref, near] = useNearViewport<HTMLDivElement>();
   const [scale, setScale] = useState(0.6);
   const dark = useDarkMode();
@@ -70,7 +70,7 @@ function VisualPreview({ slug, kind, page }: { slug: string; kind: "live" | "htm
         (kind === "html" && page ? (
           <iframe
             title="Preview"
-            src={`/preview/elements/${slug}/${dark ? "dark" : "light"}`}
+            src={`${htmlBase}/${slug}/${dark ? "dark" : "light"}`}
             sandbox=""
             loading="lazy"
             tabIndex={-1}
@@ -80,7 +80,7 @@ function VisualPreview({ slug, kind, page }: { slug: string; kind: "live" | "htm
         ) : kind === "html" ? (
           <iframe
             title="Preview"
-            src={`/preview/elements/${slug}/${dark ? "dark" : "light"}`}
+            src={`${htmlBase}/${slug}/${dark ? "dark" : "light"}`}
             sandbox=""
             loading="lazy"
             tabIndex={-1}
