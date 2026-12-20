@@ -12,10 +12,10 @@ type Sort = "featured" | "newest" | "az";
 const PAGE = 48;
 
 /** Client-side search, source filter and sort over a list of cards. */
-export function ResourceBrowser({ items, sources }: { items: CardData[]; sources: { id: SourceId; name: string }[] }) {
+export function ResourceBrowser({ items, sources, keepOrder }: { items: CardData[]; sources: { id: SourceId; name: string }[]; keepOrder?: boolean }) {
   const [q, setQ] = useState("");
   const [source, setSource] = useState<SourceId | "all">("all");
-  const [sort, setSort] = useState<Sort>("featured");
+  const [sort, setSort] = useState<Sort | "relevance">(keepOrder ? "relevance" : "featured");
   const [view, setView] = useState<"grid" | "list">("grid");
   const [limit, setLimit] = useState(PAGE);
 
@@ -28,7 +28,7 @@ export function ResourceBrowser({ items, sources }: { items: CardData[]; sources
     );
     if (sort === "newest") out.sort((a, b) => b.added.localeCompare(a.added));
     else if (sort === "az") out.sort((a, b) => a.title.localeCompare(b.title));
-    else out.sort((a, b) => Number(b.featured) - Number(a.featured));
+    else if (sort === "featured") out.sort((a, b) => Number(b.featured) - Number(a.featured));
     return out;
   }, [items, q, source, sort]);
 
@@ -77,12 +77,13 @@ export function ResourceBrowser({ items, sources }: { items: CardData[]; sources
         <select
           value={sort}
           onChange={(e) => {
-            setSort(e.target.value as Sort);
+            setSort(e.target.value as Sort | "relevance");
             setLimit(PAGE);
           }}
           aria-label="Sort"
           className="h-9 rounded-lg border border-line bg-surface px-2 text-sm text-fg outline-none"
         >
+          {keepOrder && <option value="relevance">Best match</option>}
           <option value="featured">Featured</option>
           <option value="newest">Newest</option>
           <option value="az">A–Z</option>

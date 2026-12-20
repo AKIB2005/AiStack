@@ -6,8 +6,10 @@ import { Icon } from "@/lib/icons";
 import { CopyButton } from "./copy-button";
 import { SourceAvatar, Tag } from "./badges";
 import { CardPreview } from "./card-preview";
+import { SaveButton } from "./save-button";
+import { ShareButton } from "./share-button";
 
-const KIND_LABEL = { components: "Component", prompts: "Prompt", skills: "Skill", agents: "Subagent", rules: "Rule", mcp: "MCP" } as const;
+const KIND_LABEL = { components: "Component", prompts: "Prompt", skills: "Skill", agents: "Subagent", rules: "Rule" } as const;
 
 const fmtDate = (iso: string) =>
   new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
@@ -56,12 +58,11 @@ export function ResourceCard({ item, className }: { item: CardData; className?: 
               <Radio className="size-3" /> Live
             </span>
           )}
-          <CopyButton
-            value={item.action.value}
-            src={item.action.src}
-            label={item.kind === "prompts" ? "Copy prompt" : item.isHtml ? "Copy code" : item.kind === "mcp" && !item.action.value?.startsWith("claude") ? "Copy link" : "Copy"}
-            className="ml-auto"
-          />
+          <div className="ml-auto flex items-center">
+            <SaveButton kind={item.kind} slug={item.slug} title={item.title} />
+            <ShareButton path={`/${item.kind}/${item.slug}`} title={item.title} summary={item.summary} />
+            <CopyButton value={item.action.value} src={item.action.src} label={item.kind === "prompts" ? "Prompt" : item.isHtml ? "Code" : "Copy"} />
+          </div>
         </div>
       </div>
     </article>

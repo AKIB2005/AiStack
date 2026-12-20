@@ -50,10 +50,6 @@ function previewFor(r: Resource): CardPreview {
       return { type: "text", label: `${r.slug}.md`, body: clip(stripFrontmatter(r.content)), mono: true };
     case "rules":
       return { type: "text", label: r.filename.split("/").pop() ?? r.filename, body: clip(stripFrontmatter(r.content)), mono: true };
-    case "mcp":
-      return r.claudeCommand
-        ? { type: "text", label: "Install", body: withSite(r.claudeCommand), mono: true }
-        : { type: "text", label: r.tools.length ? "Tools" : "MCP server", body: r.tools.length ? r.tools.slice(0, 8).join("  ·  ") : r.summary, mono: r.tools.length > 0 };
   }
 }
 

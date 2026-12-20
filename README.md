@@ -1,6 +1,6 @@
 # AiStack
 
-**The UI stack your AI agent can actually use.** A catalog of 5,800+ items: React components, copy-ready prompts, Claude skills, subagents, agent rules and MCP servers, sorted into clear categories. Every item installs with one command, and agents can search and install everything through AiStack's own MCP server.
+**The UI stack your AI agent can actually use.** A catalog of 4,400+ items: React components, copy-ready prompts, Claude skills, subagents and agent rules, sorted into clear categories. Every item installs with one command, and agents can search and install everything through AiStack's own MCP server.
 
 ## What's inside
 
@@ -11,9 +11,14 @@
 | Claude Skills | 588 | Hosted in full (SKILL.md + scripts/references), installable with one command |
 | Subagents | 420 | Claude Code agent files for `.claude/agents/` |
 | Agent Rules | 447 | CLAUDE.md / AGENTS.md style rules, Cursor rules and Copilot instructions by stack |
-| MCP Servers | 1,399 | Curated servers with install commands, reference servers, and a directory of official and community servers |
 
 Categories for every kind live in `src/content/taxonomy.ts`.
+
+## Accounts and data
+
+- **Sign-in:** Better Auth with Google and GitHub only (`src/lib/auth.ts`). The website requires sign-in; `src/proxy.ts` sends signed-out visitors to `/login`. Public: the landing page, `/login`, the auth API, and machine endpoints used by installs and agents (`/api/mcp`, `/r/*`, `/raw/*`, `/preview/*`, `/og/*`, `/llms.txt`). Link-preview crawlers can read item pages so shared links unfurl.
+- **Database:** Neon Postgres. Tables are in `db/schema.sql` (Better Auth tables + `saved_item`). Saved items use Orchid ORM (`src/lib/db.ts`) through `/api/saves`.
+- **Environment:** see `.env.example`. On Vercel: `DATABASE_URL`, `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, `GOOGLE_CLIENT_ID/SECRET`, `GITHUB_CLIENT_ID/SECRET`.
 
 ## Run it
 
@@ -69,14 +74,12 @@ docs/IMPORT_SPEC.md      how to import a new pack
 
 Everything hosted here comes from projects whose licenses allow copying and modifying (MIT, Apache-2.0, CC0, CC-BY). Their notices are kept, as those licenses require, in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (generated from `third-party/`) and in a short header in each copied source file. AiStack's own items are MIT. Visitors see everything under the AiStack name.
 
-The MCP directory lists third-party servers; their setup lives on each vendor's page.
 
 **Tracking where items came from.** Every imported item has an `origin` field in its pack JSON (`repo`, `path`, upstream `name`, `commit`, `license`, and a `match` confidence). It is never shown on the site. The build also writes `docs/origins.csv` with one row per item, for reviews and license checks. `scripts/maintenance/match-origins.py` rebuilds these records from local clones of the upstream repos.
 
 ## Known gaps
 
-- Categories and summaries of imported prompts, rules and MCP entries were assigned by keyword rules; some will be in the wrong category.
-- Most MCP directory entries have no install command (setup is on the vendor's page).
+- Categories and summaries of imported prompts and rules were assigned by keyword rules; some will be in the wrong category.
 - A few component previews are taller than the preview box and scroll inside it.
 
 

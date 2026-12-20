@@ -4,11 +4,10 @@ import { Icon } from "@/lib/icons";
 import { cn } from "@/lib/utils";
 
 const MAIN = [
-  { href: "/", label: "Home", icon: "Home" },
+  { href: "/home", label: "Home", icon: "Home" },
   ...KINDS.map((k) => ({ href: `/${k.id}`, label: k.name, icon: k.icon, count: listResources(k.id).length })),
-  { href: "/categories", label: "All categories", icon: "Tags" },
+  { href: "/saved", label: "Saved", icon: "Bookmark" },
   { href: "/connect", label: "Connect your agent", icon: "Plug" },
-  { href: "/sources", label: "Sources & licenses", icon: "BookOpen" },
 ];
 
 /** dev.to-style left rail: main links, then every component category with counts. */

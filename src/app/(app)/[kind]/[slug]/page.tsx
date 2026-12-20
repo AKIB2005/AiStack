@@ -12,7 +12,6 @@ import {
   withSite,
   type ComponentResource,
   type Kind,
-  type McpResource,
   type PromptResource,
   type Resource,
   type SkillResource,
@@ -28,6 +27,8 @@ import { agentInstall } from "@/content/agents";
 import { ruleInstall } from "@/content/rules";
 import { PageShell } from "@/components/page-shell";
 import { BackButton } from "@/components/back-button";
+import { SaveButton } from "@/components/save-button";
+import { ShareButton } from "@/components/share-button";
 import { CodeBlock } from "@/components/code-block";
 import { CopyButton } from "@/components/copy-button";
 import { ResourceCard } from "@/components/resource-card";
@@ -44,8 +45,19 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/[kind]/[slug]">): Promise<Metadata> {
   const { kind, slug } = await params;
-  const r = getKind(kind) && getResource(kind as Kind, slug);
-  return r ? { title: r.title, description: r.summary } : {};
+  const k = getKind(kind);
+  const r = k && getResource(kind as Kind, slug);
+  if (!k || !r) return {};
+  const title = `${r.title} · ${k.singular}`;
+  const description = `${r.summary} Free on AiStack, the UI stack for AI agents.`;
+  const image = { url: `/og/${r.kind}/${r.slug}`, width: 1200, height: 630, alt: `${r.title} on AiStack` };
+  return {
+    title,
+    description,
+    alternates: { canonical: `/${r.kind}/${r.slug}` },
+    openGraph: { type: "article", siteName: "AiStack", title: `${r.title} · AiStack`, description, url: `/${r.kind}/${r.slug}`, images: [image] },
+    twitter: { card: "summary_large_image", title: `${r.title} · AiStack`, description, images: [image.url] },
+  };
 }
 
 export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]">) {
@@ -71,13 +83,14 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
               <span className="mx-1.5 text-subtle">/</span>
               <Link href={`/${kind.id}/category/${r.category}`} className="hover:text-fg">{cat?.name}</Link>
             </nav>
-            <h1 className="text-3xl font-black tracking-tight sm:text-4xl">{r.title}</h1>
+            <div className="flex items-start justify-between gap-3">
+              <h1 className="text-3xl font-black tracking-tight sm:text-4xl">{r.title}</h1>
+              <div className="flex shrink-0 items-center gap-1 rounded-lg border border-line p-0.5">
+                <SaveButton kind={r.kind} slug={r.slug} title={r.title} withLabel />
+                <ShareButton path={`/${r.kind}/${r.slug}`} title={r.title} summary={r.summary} withLabel placement="down" />
+              </div>
+            </div>
             <p className="mt-2 max-w-2xl text-dim sm:text-lg">{r.summary}</p>
-            {r.kind === "mcp" && r.url?.startsWith("http") && (
-              <a href={r.url} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-brand hover:underline">
-                Official page <ExternalLink className="size-3.5" />
-              </a>
-            )}
             <div className="mt-3 flex flex-wrap gap-0.5">
               {r.tags.map((t) => (
                 <Tag key={t} tag={t} />
@@ -90,7 +103,6 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
           {r.kind === "skills" && <SkillBody r={r} />}
           {r.kind === "agents" && <AgentBody r={r} />}
           {r.kind === "rules" && <RuleBody r={r} />}
-          {r.kind === "mcp" && <McpBody r={r} />}
         </article>
 
         <aside className="space-y-4">
@@ -138,10 +150,6 @@ function agentPrompt(r: Resource): string {
       return `Use the AiStack MCP to install the "${r.title}" subagent into .claude/agents, then use it for <task>.`;
     case "rules":
       return `Use the AiStack MCP to get the "${r.title}" rules and adapt them into this project's ${r.filename}.`;
-    case "mcp":
-      return r.claudeCommand
-        ? `Add the ${r.title} server to my MCP config using the command from AiStack.`
-        : `Look up the ${r.title} MCP server on AiStack and walk me through setting it up from its official page.`;
   }
 }
 
@@ -308,43 +316,6 @@ function SkillBody({ r }: { r: SkillResource }) {
   );
 }
 
-function McpBody({ r }: { r: McpResource }) {
-  return (
-    <>
-      {r.claudeCommand ? (
-        <Section title="Add to Claude Code">
-          <CodeBlock code={withSite(r.claudeCommand)} title="terminal" />
-        </Section>
-      ) : (
-        <Section title="Setup">
-          <p className="text-sm text-dim">
-            This server is set up from its own page (sign-in, keys or a hosted URL).{" "}
-            {r.url && (
-              <a href={r.url} target="_blank" rel="noreferrer" className="text-brand hover:underline">
-                Open setup instructions
-              </a>
-            )}
-          </p>
-        </Section>
-      )}
-      {r.jsonConfig && (
-        <Section title="Other clients (Cursor, VS Code, Windsurf…)">
-          <CodeBlock code={withSite(r.jsonConfig)} title="mcp.json" />
-        </Section>
-      )}
-      {r.tools.length > 0 && (
-      <Section title="Tools">
-        <ul className="flex flex-wrap gap-1.5">
-          {r.tools.map((t) => (
-            <li key={t} className="rounded-md bg-surface-2 px-2 py-1 font-mono text-xs">{t}</li>
-          ))}
-        </ul>
-        <p className="mt-3 text-xs text-subtle">Tool names come from each server’s docs and can change between versions.</p>
-      </Section>
-      )}
-    </>
-  );
-}
 
 function AgentBody({ r }: { r: AgentResource }) {
   return (

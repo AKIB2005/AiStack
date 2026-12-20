@@ -17,7 +17,6 @@ import agents_1 from "@/content/data/agents/crew.json";
 import agents_2 from "@/content/data/agents/subagents.json";
 import rules_0 from "@/content/data/rules/cursor.json";
 import rules_1 from "@/content/data/rules/instructions.json";
-import mcp_0 from "@/content/data/mcp/directory.json";
 
 export const PACKS = {
   components: [...(components_0 as unknown[]), ...(components_1 as unknown[]), ...(components_2 as unknown[]), ...(components_3 as unknown[]), ...(components_4 as unknown[]), ...(components_5 as unknown[]), ...(components_6 as unknown[]), ...(components_7 as unknown[])],
@@ -25,5 +24,4 @@ export const PACKS = {
   skills: [...(skills_0 as unknown[]), ...(skills_1 as unknown[]), ...(skills_2 as unknown[]), ...(skills_3 as unknown[])],
   agents: [...(agents_0 as unknown[]), ...(agents_1 as unknown[]), ...(agents_2 as unknown[])],
   rules: [...(rules_0 as unknown[]), ...(rules_1 as unknown[])],
-  mcp: [...(mcp_0 as unknown[])],
 };

@@ -1,4 +1,4 @@
-export type Kind = "components" | "prompts" | "skills" | "agents" | "rules" | "mcp";
+export type Kind = "components" | "prompts" | "skills" | "agents" | "rules";
 
 export type SourceId =
   | "aistack"
@@ -108,16 +108,6 @@ export interface SkillResource extends Base {
   author: string;
 }
 
-export interface McpResource extends Base {
-  kind: "mcp";
-  transport?: "http" | "stdio";
-  /** One-line install for Claude Code; absent when setup lives on the vendor's page. */
-  claudeCommand?: string;
-  /** JSON for clients that use an mcpServers config. */
-  jsonConfig?: string;
-  tools: string[];
-}
-
 export interface AgentResource extends Base {
   kind: "agents";
   /** The full agent file: YAML frontmatter + system prompt. */
@@ -133,4 +123,4 @@ export interface RuleResource extends Base {
   filename: string;
 }
 
-export type Resource = ComponentResource | PromptResource | SkillResource | AgentResource | RuleResource | McpResource;
+export type Resource = ComponentResource | PromptResource | SkillResource | AgentResource | RuleResource;

@@ -6,14 +6,14 @@ import { useState } from "react";
 import { createPortal } from "react-dom";
 
 const LINKS = [
-  ["/", "Home"],
+  ["/home", "Home"],
   ["/components", "Components"],
   ["/prompts", "Prompts"],
   ["/skills", "Claude Skills"],
-  ["/mcp", "MCP Servers"],
-  ["/categories", "All categories"],
+  ["/agents", "Subagents"],
+  ["/rules", "Agent Rules"],
+  ["/saved", "Saved"],
   ["/connect", "Connect your agent"],
-  ["/sources", "Sources & licenses"],
 ] as const;
 
 export function MobileNav() {

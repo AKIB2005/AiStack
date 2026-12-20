@@ -118,30 +118,7 @@ export const KINDS: KindInfo[] = [
       { id: "general", name: "General & Workflow", icon: "ScrollText", description: "Style, git, docs and how the agent should work." },
     ],
   },
-  {
-    id: "mcp",
-    name: "MCP Servers",
-    singular: "MCP Server",
-    description:
-      "Model Context Protocol servers that give your agent tools: component registries, browsers, docs and databases.",
-    icon: "Plug",
-    categories: [
-      { id: "ui-registries", name: "UI Registries", icon: "LibraryBig", description: "Find and install components straight from your agent." },
-      { id: "browser", name: "Browser & Testing", icon: "Globe", description: "Let the agent open pages, click and take screenshots." },
-      { id: "docs-search", name: "Docs & Search", icon: "Search", description: "Up-to-date library docs inside the context window." },
-      { id: "dev-platforms", name: "Dev Platforms", icon: "Server", description: "GitHub, Vercel, Sentry and other services you ship with." },
-      { id: "databases", name: "Databases", icon: "Database", description: "Query and manage Postgres and other data stores." },
-      { id: "design", name: "Design", icon: "Frame", description: "Bring design files and tokens into code." },
-      { id: "reference", name: "Reference Servers", icon: "BookOpen", description: "Filesystem, git, fetch, memory, time and other building blocks." },
-      { id: "cloud", name: "Cloud & Infrastructure", icon: "Cloud", description: "AWS, Azure, Cloudflare, Kubernetes and other platforms." },
-      { id: "productivity", name: "Productivity & Comms", icon: "MessagesSquare", description: "Docs, notes, email, chat, calendars and project tools." },
-      { id: "data-analytics", name: "Data & Analytics", icon: "ChartBar", description: "Warehouses, analytics, observability and BI." },
-      { id: "ai-ml", name: "AI & ML", icon: "BrainCircuit", description: "Models, vector stores, search and AI platforms." },
-      { id: "commerce-finance", name: "Commerce & Finance", icon: "CreditCard", description: "Payments, shops, accounting and markets." },
-      { id: "security", name: "Security", icon: "Shield", description: "Scanning, secrets, identity and compliance." },
-      { id: "other", name: "Other", icon: "Plug", description: "Everything else worth connecting." },
-    ],
-  },
+
 ];
 
 export const SOURCES: Record<SourceId, Source> = {

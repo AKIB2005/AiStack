@@ -57,7 +57,7 @@ for (const path of walk(join(src, "content/docs"), ".md")) docs[basename(path, "
 
 /* ---------- pack data ---------- */
 
-const KINDS = ["components", "prompts", "skills", "agents", "rules", "mcp"];
+const KINDS = ["components", "prompts", "skills", "agents", "rules"];
 const packImports: string[] = [];
 const packExports: string[] = [];
 const componentItems: { slug: string; cssVars?: Record<string, Record<string, string>>; css?: Record<string, unknown> }[] = [];

@@ -20,13 +20,13 @@ import { SITE } from "@/lib/utils";
 
 export const PROTOCOL_VERSION = "2025-06-18";
 
-const kindEnum = z.enum(["components", "prompts", "skills", "agents", "rules", "mcp"]);
+const kindEnum = z.enum(["components", "prompts", "skills", "agents", "rules"]);
 
 const TOOLS = [
   {
     name: "search",
     description:
-      "Search AiStack for UI components, copy-ready prompts, Claude skills, subagents, agent rules (CLAUDE.md/AGENTS.md/Cursor) and MCP servers. Returns slug, kind, category and a one-line summary for each match.",
+      "Search AiStack for UI components, copy-ready prompts, Claude skills, and subagents and agent rules (CLAUDE.md/AGENTS.md/Cursor). Returns slug, kind, category and a one-line summary for each match.",
     inputSchema: {
       type: "object",
       properties: {
@@ -66,13 +66,13 @@ const TOOLS = [
   },
   {
     name: "get_install_command",
-    description: "The exact shell command that installs a component, skill, subagent or rules file, or adds an MCP server to Claude Code.",
+    description: "The exact shell command that installs a component, skill, subagent or rules file.",
     inputSchema: {
       type: "object",
-      properties: { kind: { type: "string", enum: ["components", "skills", "agents", "rules", "mcp"] }, slug: { type: "string" } },
+      properties: { kind: { type: "string", enum: ["components", "skills", "agents", "rules"] }, slug: { type: "string" } },
       required: ["kind", "slug"],
     },
-    schema: z.object({ kind: z.enum(["components", "skills", "agents", "rules", "mcp"]), slug: z.string() }),
+    schema: z.object({ kind: z.enum(["components", "skills", "agents", "rules"]), slug: z.string() }),
   },
   {
     name: "get_prompt",
@@ -113,14 +113,6 @@ function detail(r: Resource) {
       return { ...base, file: `.claude/agents/${r.slug}.md`, content: r.content, tools: r.tools, model: r.model };
     case "rules":
       return { ...base, filename: r.filename, content: r.content };
-    case "mcp":
-      return {
-        ...base,
-        claudeCommand: r.claudeCommand ? withSite(r.claudeCommand) : undefined,
-        jsonConfig: r.jsonConfig ? JSON.parse(withSite(r.jsonConfig)) : undefined,
-        setup: r.claudeCommand ? undefined : r.url,
-        tools: r.tools,
-      };
   }
 }
 
@@ -196,7 +188,7 @@ export function handleMessage(msg: JsonRpcRequest): object | null {
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: "aistack", version: "0.1.0" },
         instructions:
-          "AiStack is a catalog of UI components, prompts, Claude skills, subagents, agent rules and MCP servers for AI agents. Start with search; call get_resource before installing so you use the exact command. Respect each item's license (see source).",
+          "AiStack is a catalog of UI components, prompts, Claude skills, subagents and agent rules for AI agents. Start with search; call get_resource before installing so you use the exact command. Respect each item's license (see source).",
       });
     case "ping":
       return ok({});

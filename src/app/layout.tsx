@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { SiteHeader } from "@/components/site-header";
-import { SiteFooter } from "@/components/site-footer";
 import { themeScript } from "@/components/theme-toggle";
 import { SITE } from "@/lib/utils";
 import "./globals.css";
@@ -13,7 +11,15 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `${SITE.name}: the UI stack for AI agents`, template: `%s · ${SITE.name}` },
   description: `${SITE.tagline} Install anything with one command, or let your agent do it through MCP.`,
-  openGraph: { siteName: SITE.name, type: "website" },
+  applicationName: SITE.name,
+  openGraph: {
+    siteName: SITE.name,
+    type: "website",
+    title: `${SITE.name}: the UI stack for AI agents`,
+    description: SITE.tagline,
+    images: [{ url: "/og", width: 1200, height: 630, alt: "AiStack" }],
+  },
+  twitter: { card: "summary_large_image", title: `${SITE.name}: the UI stack for AI agents`, description: SITE.tagline, images: ["/og"] },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -26,9 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-surface focus:px-3 focus:py-2">
           Skip to content
         </a>
-        <SiteHeader />
-        <div className="flex-1">{children}</div>
-        <SiteFooter />
+        {children}
       </body>
     </html>
   );

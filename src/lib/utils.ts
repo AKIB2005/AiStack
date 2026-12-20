@@ -35,7 +35,7 @@ export function hash(input: string): number {
 
 export const SITE = {
   name: "AiStack",
-  tagline: "Components, prompts, skills, subagents, rules and MCP servers your AI agent can use.",
+  tagline: "Components, prompts, skills, subagents and rules your AI agent can use.",
   /** Public URL used in install commands. Set NEXT_PUBLIC_SITE_URL for a custom domain; on Vercel the production domain is used automatically. */
   url:
     process.env.NEXT_PUBLIC_SITE_URL ??

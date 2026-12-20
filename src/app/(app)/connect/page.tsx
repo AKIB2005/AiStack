@@ -9,7 +9,7 @@ export default function ConnectPage() {
   const url = `${SITE.url}/api/mcp`;
   const json = JSON.stringify({ mcpServers: { aistack: { type: "http", url } } }, null, 2);
   const tools = [
-    ["search", "Find components, prompts, skills and MCP servers by keyword."],
+    ["search", "Find components, prompts, skills, subagents and rules by keyword."],
     ["list_categories", "Every kind and category, with counts."],
     ["list_resources", "Everything in one kind or category."],
     ["get_resource", "Full details: summary, license, install command or prompt text."],

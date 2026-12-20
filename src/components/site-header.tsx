@@ -4,24 +4,29 @@ import { CommandPalette } from "./command-palette";
 import { Logo } from "./logo";
 import { ThemeToggle } from "./theme-toggle";
 import { MobileNav } from "./mobile-nav";
+import { UserMenu } from "./user-menu";
 
+/** Logo left, search in the middle, actions right. */
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 h-14 border-b border-line bg-surface/90 backdrop-blur">
-      <div className="mx-auto flex h-full max-w-[1320px] items-center gap-3 px-3 sm:px-4">
-        <MobileNav />
-        <Logo />
-        <div className="flex flex-1 justify-end md:justify-start">
+    <header className="sticky top-0 z-40 h-16 border-b border-line bg-surface/85 backdrop-blur">
+      <div className="mx-auto grid h-full max-w-[1320px] grid-cols-[auto_1fr_auto] items-center gap-3 px-3 sm:px-4 md:grid-cols-[1fr_minmax(0,560px)_1fr]">
+        <div className="flex items-center gap-2">
+          <MobileNav />
+          <Logo />
+        </div>
+        <div className="flex justify-end md:justify-center">
           <CommandPalette />
         </div>
-        <nav className="flex items-center gap-1">
+        <nav className="flex items-center justify-end gap-1.5">
           <ThemeToggle />
           <Link
             href="/connect"
-            className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-brand px-3 text-sm font-semibold text-brand transition hover:bg-brand hover:text-white"
+            className="hidden h-9 items-center gap-1.5 rounded-lg border border-line px-3 text-sm font-semibold text-fg transition hover:border-brand hover:text-brand lg:inline-flex"
           >
-            <Plug className="size-4" /> <span className="hidden sm:inline">Connect</span> MCP
+            <Plug className="size-4" /> Connect MCP
           </Link>
+          <UserMenu />
         </nav>
       </div>
     </header>

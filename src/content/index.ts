@@ -2,7 +2,6 @@ import { SITE } from "@/lib/utils";
 import { COMPONENTS } from "./components";
 import { PROMPTS } from "./prompts";
 import { SKILLS } from "./skills";
-import { MCP_SERVERS } from "./mcp";
 import { AGENTS, agentInstall } from "./agents";
 import { RULES, ruleInstall } from "./rules";
 import { KINDS, SOURCES, getKind } from "./taxonomy";
@@ -22,10 +21,9 @@ const BY_KIND: Record<Kind, Resource[]> = {
   skills: SKILLS,
   agents: AGENTS,
   rules: RULES,
-  mcp: MCP_SERVERS,
 };
 
-export const ALL: Resource[] = [...COMPONENTS, ...PROMPTS, ...SKILLS, ...AGENTS, ...RULES, ...MCP_SERVERS];
+export const ALL: Resource[] = [...COMPONENTS, ...PROMPTS, ...SKILLS, ...AGENTS, ...RULES];
 
 export function listResources(kind: Kind, category?: string): Resource[] {
   const items = BY_KIND[kind];
@@ -113,10 +111,6 @@ export function primaryAction(r: Resource): { label: string; value: string } {
       return { label: "Install", value: withSite(agentInstall(r.slug)) };
     case "rules":
       return { label: "Install", value: withSite(ruleInstall(r.slug, r.filename)) };
-    case "mcp":
-      return r.claudeCommand
-        ? { label: "Claude Code", value: withSite(r.claudeCommand) }
-        : { label: "Setup", value: r.url ?? r.title };
   }
 }
 

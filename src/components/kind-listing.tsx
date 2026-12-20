@@ -16,7 +16,7 @@ export function KindListing({ kind, category }: { kind: KindInfo; category?: str
     <>
       <header className="mb-4 rounded-xl border border-line bg-surface p-5 sm:p-6">
         <nav aria-label="Breadcrumb" className="mb-2 text-sm text-dim">
-          <Link href="/" className="hover:text-fg">Home</Link>
+          <Link href="/home" className="hover:text-fg">Home</Link>
           <span className="mx-1.5 text-subtle">/</span>
           {cat ? (
             <>
