@@ -61,7 +61,7 @@ export function UserActions({ id, email, banned, self }: Props) {
         <DialogContent className="sm:max-w-md">
           <DialogHeader>
             <DialogTitle>Ban {email}?</DialogTitle>
-            <DialogDescription>They are signed out everywhere and can&apos;t sign in until the ban ends or you lift it.</DialogDescription>
+            <DialogDescription>They are signed out everywhere and can&apos;t sign in until the ban ends or you lift it. Every IP address they signed in from is blocked too, so they can&apos;t make a new account from there.</DialogDescription>
           </DialogHeader>
           <div className="space-y-4">
             <Field label="Reason" hint="Shown to the user when they try to sign in.">

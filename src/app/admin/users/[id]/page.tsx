@@ -53,6 +53,7 @@ export default async function UserDetail({ params }: PageProps<"/admin/users/[id
     ),
   ]);
   const c = counts[0];
+  const blockedIps = user.banned ? await rows<{ ip: string }>(`select ip from banned_ip where user_id = $1 order by created_at`, [id]) : [];
   const lastSeen = [sessions[0]?.updatedAt, lastEvent[0]?.at].filter(Boolean).map((d) => new Date(d as string).toISOString()).sort().pop();
 
   return (
@@ -84,6 +85,11 @@ export default async function UserDetail({ params }: PageProps<"/admin/users/[id
           <span className="font-semibold text-red-600 dark:text-red-400">Banned</span>
           {user.banReason && <> · {user.banReason}</>}
           {user.banExpires ? <> · until {new Date(user.banExpires).toLocaleDateString("en-US", { dateStyle: "medium" })}</> : <> · no end date</>}
+          {blockedIps.length > 0 && (
+            <span className="mt-1 block text-xs text-dim">
+              Blocked IP addresses: <span className="font-mono">{blockedIps.map((r) => r.ip).join(", ")}</span>
+            </span>
+          )}
         </div>
       )}
 

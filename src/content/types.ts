@@ -106,6 +106,10 @@ export interface SkillResource extends Base {
   /** Other text files in the skill folder. */
   files?: { path: string; bytes?: number }[];
   author: string;
+  /** Sample video showing the skill in use, served from /public (e.g. /skill-videos/<slug>.webm). */
+  video?: string;
+  /** Link to the skill's folder on GitHub, shown as its reference. */
+  repoUrl?: string;
 }
 
 export interface AgentResource extends Base {

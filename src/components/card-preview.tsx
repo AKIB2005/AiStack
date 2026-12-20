@@ -11,6 +11,7 @@ import { LivePreview } from "./live-preview";
  */
 export function CardPreview({ slug, preview, htmlBase = "/preview/elements" }: { slug: string; preview: Preview; htmlBase?: string }) {
   if (preview.type === "text") return <TextPreview {...preview} />;
+  if (preview.type === "video") return <VideoPreview src={preview.src} />;
   return <VisualPreview slug={slug} kind={preview.type} page={preview.type === "html" && preview.page} htmlBase={htmlBase} />;
 }
 
@@ -38,6 +39,17 @@ function useDarkMode() {
     return () => obs.disconnect();
   }, []);
   return dark;
+}
+
+/** A skill's sample video: plays muted on a loop while the card is on screen. */
+function VideoPreview({ src }: { src: string }) {
+  const [ref, near] = useNearViewport<HTMLDivElement>();
+  return (
+    <div ref={ref} className="relative z-10 aspect-[16/10] overflow-hidden border-b border-line bg-black">
+      {near && <video src={src} className="size-full object-cover" autoPlay muted loop playsInline preload="metadata" aria-label="Sample video" />}
+      <span className="absolute bottom-2 left-2 rounded-md bg-black/60 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">Sample video</span>
+    </div>
+  );
 }
 
 /** Demos are designed for roughly 640×400; the card shows them scaled down. */

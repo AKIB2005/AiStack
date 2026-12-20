@@ -101,3 +101,12 @@ create index if not exists "admin_audit_created_idx" on "admin_audit" ("created_
 create index if not exists "user_created_idx" on "user" ("createdAt" desc);
 create index if not exists "saved_item_created_idx" on "saved_item" ("created_at" desc);
 create index if not exists "item_like_created_idx" on "item_like" ("created_at" desc);
+
+-- IP addresses of banned users. Sign-ins from these addresses are refused, so a
+-- banned person can't come back with a new account.
+create table if not exists "banned_ip" (
+  "ip" text primary key,
+  "user_id" text references "user" ("id") on delete set null,
+  "reason" text,
+  "created_at" timestamptz not null default now()
+);

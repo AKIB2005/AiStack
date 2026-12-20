@@ -207,6 +207,16 @@ interface PackSkill {
   skillMd: string;
   files?: { path: string; bytes?: number }[];
   origin?: Origin;
+  video?: string;
+}
+
+/** GitHub link to the folder an imported skill came from. */
+export function githubUrl(origin?: Origin): string | undefined {
+  if (!origin?.repo?.startsWith("https://github.com/")) return origin?.url;
+  const repo = origin.repo.replace(/\.git$/, "").replace(/\/$/, "");
+  if (!origin.path) return repo;
+  const dir = origin.path.replace(/\/?SKILL\.md$/i, "");
+  return dir ? `${repo}/tree/${origin.commit || "HEAD"}/${dir}` : repo;
 }
 
 /** Shell commands that download a skill folder from this site into .claude/skills. */
@@ -233,6 +243,8 @@ const PACK_SKILLS: SkillResource[] = (PACKS.skills as PackSkill[]).map((x) => ({
   skillMd: x.skillMd,
   files: x.files,
   origin: x.origin,
+  video: x.video,
+  repoUrl: githubUrl(x.origin),
   install: skillInstall(x.slug, x.files),
 }));
 

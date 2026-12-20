@@ -260,9 +260,21 @@ export async function banUser(userId: string, reason: string, days: number | nul
     const email = await emailOf(id);
     const banReason = z.string().trim().max(300).parse(reason) || "Banned by an admin";
     const banExpiresIn = days ? z.number().int().min(1).max(3650).parse(days) * 86_400 : undefined;
+    // Block every address this person has signed in from (read before the ban ends their sessions).
+    const { rows: ips } = await pool.query<{ ip: string }>(
+      `select distinct "ipAddress" as ip from "session" where "userId" = $1 and coalesce("ipAddress", '') <> ''`,
+      [id],
+    );
     await auth.api.banUser({ body: { userId: id, banReason, banExpiresIn }, headers: await headers() });
-    await audit(admin, "user.ban", email, { reason: banReason, days });
-    return days ? `Banned for ${days} day${days === 1 ? "" : "s"} and signed out everywhere.` : "Banned and signed out everywhere.";
+    for (const { ip } of ips) {
+      await pool.query(
+        `insert into banned_ip (ip, user_id, reason) values ($1, $2, $3) on conflict (ip) do update set user_id = excluded.user_id, reason = excluded.reason`,
+        [ip, id, banReason],
+      );
+    }
+    await audit(admin, "user.ban", email, { reason: banReason, days, ips: ips.length });
+    const ipNote = ips.length ? ` ${ips.length} IP address${ips.length === 1 ? "" : "es"} blocked.` : "";
+    return (days ? `Banned for ${days} day${days === 1 ? "" : "s"} and signed out everywhere.` : "Banned and signed out everywhere.") + ipNote;
   });
 }
 
@@ -272,8 +284,9 @@ export async function unbanUser(userId: string): Promise<ActionResult> {
     const id = UserId.parse(userId);
     const email = await emailOf(id);
     await auth.api.unbanUser({ body: { userId: id }, headers: await headers() });
-    await audit(admin, "user.unban", email);
-    return "Ban lifted.";
+    const { rowCount } = await pool.query(`delete from banned_ip where user_id = $1`, [id]);
+    await audit(admin, "user.unban", email, { ips: rowCount });
+    return rowCount ? `Ban lifted and ${rowCount} IP address${rowCount === 1 ? "" : "es"} unblocked.` : "Ban lifted.";
   });
 }
 

@@ -1,6 +1,7 @@
 import { betterAuth } from "better-auth";
 import { nextCookies } from "better-auth/next-js";
 import { admin } from "better-auth/plugins";
+import { APIError } from "better-auth/api";
 import { pool } from "./db-pool";
 
 /**
@@ -27,6 +28,27 @@ export const auth = betterAuth({
     expiresIn: 60 * 60 * 24 * 30,
     updateAge: 60 * 60 * 24,
     cookieCache: { enabled: true, maxAge: 5 * 60 },
+  },
+  // IP bans: a sign-in from an address recorded for a banned user is refused,
+  // so the same person can't come back with a new Google or GitHub account.
+  databaseHooks: {
+    session: {
+      create: {
+        before: async (session) => {
+          const ip = (session as { ipAddress?: string | null }).ipAddress;
+          if (ip) {
+            // Only while that ban is still in force (time-limited bans release the address when they end).
+            const { rowCount } = await pool.query(
+              `select 1 from banned_ip b join "user" u on u.id = b.user_id
+               where b.ip = $1 and u.banned and (u."banExpires" is null or u."banExpires" > now())`,
+              [ip],
+            );
+            if (rowCount) throw new APIError("FORBIDDEN", { message: "This network has been blocked from AiStack." });
+          }
+          return { data: session };
+        },
+      },
+    },
   },
   trustedOrigins: process.env.VERCEL_URL ? [`https://${process.env.VERCEL_URL}`] : [],
   // Admin plugin: user roles, bans, session revocation and impersonation for /admin.

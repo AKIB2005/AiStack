@@ -284,8 +284,23 @@ function PromptBody({ r }: { r: PromptResource }) {
 }
 
 function SkillBody({ r }: { r: SkillResource }) {
+  const reference = r.repoUrl ?? r.url;
   return (
     <>
+      {r.video && (
+        <Section title="Sample video">
+          <video src={r.video} className="w-full rounded-lg border border-line bg-black" controls autoPlay muted loop playsInline aria-label={`${r.title} sample video`} />
+          <p className="mt-2 text-xs text-dim">Made with this skill, using AiStack as the example.</p>
+        </Section>
+      )}
+      {reference && (
+        <Section title="Reference">
+          <a href={reference} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 break-all text-sm font-medium text-brand hover:underline">
+            <ExternalLink className="size-4 shrink-0" /> {reference.replace(/^https:\/\//, "")}
+          </a>
+          <p className="mt-1.5 text-xs text-dim">The original skill on GitHub.</p>
+        </Section>
+      )}
       <Section title="Install">
         <CodeBlock code={withSite(r.install)} title={r.source === "anthropic" ? "Claude Code" : "terminal"} />
         <p className="mt-3 text-sm text-dim">
