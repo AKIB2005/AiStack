@@ -35,14 +35,10 @@ async function warm(items: { kind: Kind; slug: string; category?: string }[]) {
   if (!host) return;
   const origin = `${h.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https")}://${host}`;
   const cookie = h.get("cookie") ?? "";
-  const paths = new Set<string>(["/home", "/"]);
-  for (const i of items.slice(0, 20)) {
-    paths.add(`/${i.kind}/${i.slug}`);
-    paths.add(`/p/${i.kind}/${i.slug}`);
-    paths.add(`/${i.kind}`);
-    const category = i.category ?? STATIC_BY_KIND[i.kind].find((r) => r.slug === i.slug)?.category;
-    if (category) paths.add(`/${i.kind}/category/${category}`);
-  }
+  // Only the changed items' own pages: warming listings and teasers nobody may visit
+  // would add cache writes for nothing (those refresh on their next visit anyway).
+  const paths = new Set<string>();
+  for (const i of items.slice(0, 5)) paths.add(`/${i.kind}/${i.slug}`);
   after(async () => {
     for (const path of paths) {
       await fetch(origin + path, { headers: { cookie }, cache: "no-store", redirect: "manual" }).catch(() => {});

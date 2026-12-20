@@ -63,7 +63,10 @@ const EMPTY: Overrides = { overrides: [], custom: [] };
 export async function loadOverrides(): Promise<Overrides> {
   "use cache";
   cacheTag(CATALOG_TAG);
-  cacheLife("hours");
+  // Kept until an admin change calls updateTag(CATALOG_TAG). A time-based expiry
+  // would make every cached page rebuild and re-save on its own, which only costs
+  // cache writes and storage: nothing changes without an admin action.
+  cacheLife("max");
   if (!process.env.DATABASE_URL) return EMPTY;
   try {
     const [o, c] = await Promise.all([
