@@ -40,7 +40,24 @@ const CHANNELS: Channel[] = [
  * Share menu: native share sheet on phones, a menu of networks elsewhere.
  * Every option includes the AiStack name, and links carry UTM tags.
  */
-export function ShareButton({ path, title, summary, className, withLabel, placement = "up" }: { path: string; title: string; summary: string; className?: string; withLabel?: boolean; placement?: "up" | "down" }) {
+export function ShareButton({
+  path,
+  title,
+  summary,
+  className,
+  withLabel,
+  placement = "up",
+  mode = "menu",
+}: {
+  path: string;
+  title: string;
+  summary: string;
+  className?: string;
+  withLabel?: boolean;
+  placement?: "up" | "down";
+  /** "quick": native share sheet on phones, copy link + caption elsewhere. "menu": pick a network. */
+  mode?: "menu" | "quick";
+}) {
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -66,6 +83,12 @@ export function ShareButton({ path, title, summary, className, withLabel, placem
       await navigator.share({ title: `${title} · AiStack`, text, url: shareUrl(path, "native") }).catch(() => {});
       return;
     }
+    if (mode === "quick") {
+      await navigator.clipboard.writeText(`${text}\n${shareUrl(path, "copy")}`);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1600);
+      return;
+    }
     setOpen((o) => !o);
   }
 
@@ -80,9 +103,17 @@ export function ShareButton({ path, title, summary, className, withLabel, placem
         title="Share"
         className="inline-flex items-center gap-1.5 rounded-md p-1.5 text-xs font-medium text-dim transition hover:bg-surface-2 hover:text-fg"
       >
-        <Share2 className="size-4" />
+        {mode === "quick" && copied ? <Check className="size-4 text-emerald-500" /> : <Share2 className="size-4" />}
         {withLabel && <span>Share</span>}
       </button>
+      {mode === "quick" && copied && (
+        <span
+          role="status"
+          className="pointer-events-none absolute bottom-full right-0 z-30 mb-2 whitespace-nowrap rounded-lg bg-fg px-2.5 py-1.5 text-xs font-medium text-bg shadow-lg"
+        >
+          Link copied
+        </span>
+      )}
       {open && (
         <div
           role="menu"

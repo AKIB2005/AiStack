@@ -20,3 +20,15 @@ create table "saved_item" (
   unique ("user_id", "kind", "slug")
 );
 create index "saved_item_user_created_idx" on "saved_item" ("user_id", "created_at" desc);
+
+-- Likes on catalog items (one per user per item).
+create table "item_like" (
+  "id" bigint generated always as identity primary key,
+  "user_id" text not null references "user" ("id") on delete cascade,
+  "kind" text not null,
+  "slug" text not null,
+  "created_at" timestamptz not null default now(),
+  unique ("user_id", "kind", "slug")
+);
+create index "item_like_item_idx" on "item_like" ("kind", "slug");
+create index "saved_item_item_idx" on "saved_item" ("kind", "slug");

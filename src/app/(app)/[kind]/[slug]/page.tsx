@@ -28,6 +28,7 @@ import { ruleInstall } from "@/content/rules";
 import { PageShell } from "@/components/page-shell";
 import { BackButton } from "@/components/back-button";
 import { SaveButton } from "@/components/save-button";
+import { LikeButton } from "@/components/like-button";
 import { ShareButton } from "@/components/share-button";
 import { CodeBlock } from "@/components/code-block";
 import { CopyButton } from "@/components/copy-button";
@@ -86,6 +87,7 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
             <div className="flex items-start justify-between gap-3">
               <h1 className="text-3xl font-black tracking-tight sm:text-4xl">{r.title}</h1>
               <div className="flex shrink-0 items-center gap-1 rounded-lg border border-line p-0.5">
+                <LikeButton kind={r.kind} slug={r.slug} title={r.title} />
                 <SaveButton kind={r.kind} slug={r.slug} title={r.title} withLabel />
                 <ShareButton path={`/${r.kind}/${r.slug}`} title={r.title} summary={r.summary} withLabel placement="down" />
               </div>

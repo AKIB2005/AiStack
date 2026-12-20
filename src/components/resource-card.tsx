@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { CardData } from "@/content/card";
 import { cn } from "@/lib/utils";
 import { CardPreview } from "./card-preview";
+import { LikeButton } from "./like-button";
 import { SaveButton } from "./save-button";
 import { ShareButton } from "./share-button";
 
@@ -16,6 +17,7 @@ export function ResourceCard({ item, className }: { item: CardData; className?: 
       )}
     >
       <CardPreview slug={item.slug} preview={item.preview} />
+      <LikeButton kind={item.kind} slug={item.slug} title={item.title} overlay className="absolute right-2.5 top-2.5 z-20" />
       <div className="flex items-start gap-2 p-4">
         <div className="min-w-0 flex-1">
           <h3 className="text-base font-bold leading-snug tracking-tight sm:text-lg">
@@ -27,7 +29,7 @@ export function ResourceCard({ item, className }: { item: CardData; className?: 
         </div>
         <div className="relative z-10 -mr-1.5 -mt-1 flex shrink-0 items-center">
           <SaveButton kind={item.kind} slug={item.slug} title={item.title} />
-          <ShareButton path={href} title={item.title} summary={item.summary} />
+          <ShareButton path={href} title={item.title} summary={item.summary} mode="quick" />
         </div>
       </div>
     </article>

@@ -17,7 +17,7 @@ Categories for every kind live in `src/content/taxonomy.ts`.
 ## Accounts and data
 
 - **Sign-in:** Better Auth with Google and GitHub only (`src/lib/auth.ts`). The website requires sign-in; `src/proxy.ts` sends signed-out visitors to `/login`. Public: the landing page, `/login`, the auth API, and machine endpoints used by installs and agents (`/api/mcp`, `/r/*`, `/raw/*`, `/preview/*`, `/og/*`, `/llms.txt`). Link-preview crawlers can read item pages so shared links unfurl.
-- **Database:** Neon Postgres. Tables are in `db/schema.sql` (Better Auth tables + `saved_item`). Saved items use Orchid ORM (`src/lib/db.ts`) through `/api/saves`.
+- **Database:** Neon Postgres. Tables are in `db/schema.sql` (Better Auth tables, `saved_item`, `item_like`). Saves and likes use Orchid ORM (`src/lib/db.ts`) through `/api/saves` and `/api/likes`; `/api/me` returns the user's own, `/api/engagement` the real totals shown on cards (hidden while zero).
 - **Environment:** see `.env.example`. On Vercel: `DATABASE_URL`, `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, `GOOGLE_CLIENT_ID/SECRET`, `GITHUB_CLIENT_ID/SECRET`.
 
 ## Run it
