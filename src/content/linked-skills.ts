@@ -5,7 +5,7 @@ import type { SkillResource } from "./types";
  * repo and shows its install command. Nothing is copied to this site, so
  * installs always get the latest version straight from the source.
  *
- * Bar for being listed: a permissive license, a real following on GitHub
+ * Bar for being listed: a license that allows use (noted in the summary when limited), a real following on GitHub
  * (stars, forks, recent commits) and a focus on demo, launch and intro videos.
  */
 interface Linked {
@@ -18,6 +18,8 @@ interface Linked {
   skill: string;
   /** Folder of the skill in the repo, for the reference link. */
   path?: string;
+  /** Replaces the generic install command, for repos that document their own setup. */
+  install?: string;
   /** Extra install lines shown before the generic one (e.g. a Claude Code plugin). */
   plugin?: string[];
   featured?: boolean;
@@ -101,6 +103,28 @@ const LINKED: Linked[] = [
     tags: ["launch", "explainer", "voiceover", "film"],
     repo: "talsiach/take-one",
     skill: "take-one",
+  },
+  {
+    slug: "topic-to-explainer-video",
+    title: "Topic to Explainer Video",
+    summary: "Give it a topic and get a narrated explainer video: script, voiceover, subtitles, chapters and code-built animation. Free for non-commercial use; commercial use needs the author's permission.",
+    tags: ["explainer", "narration", "subtitles", "remotion"],
+    repo: "Vincentwei1021/anything2explainer",
+    skill: "anything2explainer",
+    install: [
+      "git clone https://github.com/Vincentwei1021/anything2explainer.git",
+      "mkdir -p ~/.claude/skills",
+      'ln -s "$PWD/anything2explainer" ~/.claude/skills/anything2explainer',
+    ].join("\n"),
+  },
+  {
+    slug: "ai-video-editing-kit",
+    title: "AI Video Editing Kit",
+    summary: "A complete editing workspace for your agent: cut silences and mistakes, edit reels and Shorts, and build motion graphics and showreels from your footage.",
+    tags: ["editing", "shorts", "reels", "motion-graphics"],
+    repo: "nateherkai/herk-edit-kit",
+    skill: "edit-video",
+    install: ["git clone https://github.com/nateherkai/herk-edit-kit.git", "cd herk-edit-kit", "npm ci", "npm run setup", "# then open your agent inside this folder"].join("\n"),
   },
   {
     slug: "launch-video-motion",
@@ -209,6 +233,6 @@ export const LINKED_SKILLS: SkillResource[] = LINKED.map((x) => {
     added: "2026-12-21",
     url,
     repoUrl: url,
-    install: x.plugin ? `# Claude Code\n${x.plugin.join("\n")}\n\n# Any other agent\n${generic}` : generic,
+    install: x.install ?? (x.plugin ? `# Claude Code\n${x.plugin.join("\n")}\n\n# Any other agent\n${generic}` : generic),
   };
 });
