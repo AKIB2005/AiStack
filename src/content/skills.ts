@@ -1,5 +1,6 @@
 import type { Origin, SkillResource } from "./types";
 import { PACKS } from "./packs.generated";
+import { LINKED_SKILLS } from "./linked-skills";
 
 /* ------------------------------------------------------------------ */
 /* Anthropic's example skills: linked, installed from their repo.      */
@@ -249,6 +250,7 @@ const PACK_SKILLS: SkillResource[] = (PACKS.skills as PackSkill[]).map((x) => ({
 }));
 
 const HOSTED = new Set([...OWN, ...PACK_SKILLS].map((x) => x.slug));
+const LINKED = LINKED_SKILLS.filter((x) => !HOSTED.has(x.slug));
 
 /** Link-only entries are dropped once we host a skill under the same slug. */
-export const SKILLS: SkillResource[] = [...OWN, ...PACK_SKILLS, ...ANTHROPIC.filter((x) => !HOSTED.has(x.slug))];
+export const SKILLS: SkillResource[] = [...OWN, ...PACK_SKILLS, ...LINKED, ...ANTHROPIC.filter((x) => !HOSTED.has(x.slug))];

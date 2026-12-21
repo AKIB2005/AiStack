@@ -152,10 +152,10 @@ export const SOURCES: Record<SourceId, Source> = {
   community: {
     id: "community",
     name: "Community",
-    url: "https://github.com/modelcontextprotocol",
+    url: "https://github.com",
     license: "Varies",
     redistributable: false,
-    note: "Public MCP servers maintained by their vendors. Links go to the official pages.",
+    note: "Open-source skills listed by link. They install straight from their GitHub repos; nothing is hosted here.",
   },
 };
 
