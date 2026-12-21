@@ -16,7 +16,7 @@ import { isAdminUser } from "@/lib/admin-identity";
  *
  * The cookie check here is optimistic; API routes verify the session itself.
  */
-const KINDS = new Set(["components", "prompts", "skills", "agents", "rules", "templates"]);
+const KINDS = new Set(["components", "prompts", "skills", "agents", "rules"]);
 const ALWAYS_PUBLIC = ["/api/auth/", "/og", "/p/", "/terms", "/robots.txt", "/sitemap.xml", "/llms.txt", "/ai.txt", "/.well-known/"];
 const PUBLIC_PAGES = new Set(["/", "/login"]);
 /** Public machine endpoints, with requests allowed per IP per minute. */
@@ -26,8 +26,6 @@ const RATE_LIMITED: [prefix: string, perMinute: number][] = [
   ["/raw/skills/", 60],
   ["/raw/agents/", 30],
   ["/raw/rules/", 30],
-  // Template previews are linked from design prompts that AI tools follow.
-  ["/preview/templates/", 60],
 ];
 
 /** Best-effort sliding-window limiter, per edge instance. */

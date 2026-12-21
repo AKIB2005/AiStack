@@ -16,7 +16,6 @@ const KIND_STYLE: Record<Kind, string> = {
   skills: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
   agents: "bg-violet-500/10 text-violet-600 dark:text-violet-400",
   rules: "bg-rose-500/10 text-rose-600 dark:text-rose-400",
-  templates: "bg-cyan-500/10 text-cyan-600 dark:text-cyan-400",
 };
 
 const PER_GROUP = 5;

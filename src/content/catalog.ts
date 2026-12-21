@@ -5,7 +5,6 @@ import { PROMPTS } from "./prompts";
 import { SKILLS, skillInstall } from "./skills";
 import { AGENTS } from "./agents";
 import { RULES } from "./rules";
-import { TEMPLATES } from "./templates";
 import { KIND_IDS } from "./taxonomy";
 import type { Kind, Resource } from "./types";
 
@@ -27,7 +26,6 @@ export const STATIC_BY_KIND: Record<Kind, Resource[]> = {
   skills: SKILLS,
   agents: AGENTS,
   rules: RULES,
-  templates: TEMPLATES,
 };
 
 export interface OverrideRow {

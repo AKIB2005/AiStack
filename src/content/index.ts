@@ -96,10 +96,6 @@ export function primaryAction(r: Resource): { label: string; value: string } {
       return { label: "Install", value: withSite(agentInstall(r.slug)) };
     case "rules":
       return { label: "Install", value: withSite(ruleInstall(r.slug, r.filename)) };
-    case "templates":
-      return r.design
-        ? { label: "Design prompt", value: withSite(r.design.prompt) }
-        : { label: "Download", value: withSite(`curl -fsSL {{SITE}}/raw/templates/${r.slug} -o index.html`) };
   }
 }
 

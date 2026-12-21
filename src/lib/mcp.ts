@@ -20,13 +20,13 @@ import { SITE } from "@/lib/utils";
 
 export const PROTOCOL_VERSION = "2025-06-18";
 
-const kindEnum = z.enum(["components", "prompts", "skills", "agents", "rules", "templates"]);
+const kindEnum = z.enum(["components", "prompts", "skills", "agents", "rules"]);
 
 const TOOLS = [
   {
     name: "search",
     description:
-      "Search AiStack for UI components, copy-ready prompts, Claude skills, subagents, agent rules (CLAUDE.md/AGENTS.md/Cursor) and website templates with design exports. Returns slug, kind, category and a one-line summary for each match.",
+      "Search AiStack for UI components, copy-ready prompts, Claude skills, and subagents and agent rules (CLAUDE.md/AGENTS.md/Cursor). Returns slug, kind, category and a one-line summary for each match.",
     inputSchema: {
       type: "object",
       properties: {
@@ -113,14 +113,6 @@ function detail(r: Resource) {
       return { ...base, file: `.claude/agents/${r.slug}.md`, content: r.content, tools: r.tools, model: r.model };
     case "rules":
       return { ...base, filename: r.filename, content: r.content };
-    case "templates":
-      return {
-        ...base,
-        download: `${SITE.url}/raw/templates/${r.slug}`,
-        design_prompt: r.design ? withSite(r.design.prompt) : undefined,
-        css_variables: r.design?.cssVars,
-        tailwind: r.design?.tailwind,
-      };
   }
 }
 

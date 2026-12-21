@@ -27,7 +27,6 @@ const eslintConfig = defineConfig([
   globalIgnores([
     // Default ignores of eslint-config-next:
     "skill-files/**",
-    "template-files/**",
     ".next/**",
     "out/**",
     "build/**",
