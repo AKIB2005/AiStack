@@ -20,22 +20,15 @@ import prompts_1 from "@/content/data/prompts/library.json";
 import prompts_2 from "@/content/data/prompts/patterns.json";
 import skills_0 from "@/content/generated/skills/crew-skills.json";
 import skills_1 from "@/content/generated/skills/examples.json";
-import skills_2 from "@/content/generated/skills/motion-creative.json";
-import skills_3 from "@/content/generated/skills/motion-edit.json";
-import skills_4 from "@/content/generated/skills/motion-extra.json";
-import skills_5 from "@/content/generated/skills/motion-final.json";
-import skills_6 from "@/content/generated/skills/motion-lab.json";
-import skills_7 from "@/content/generated/skills/motion-misc.json";
-import skills_8 from "@/content/generated/skills/motion-more.json";
-import skills_9 from "@/content/generated/skills/motion-plus.json";
-import skills_10 from "@/content/generated/skills/motion-studio.json";
-import skills_11 from "@/content/generated/skills/motion-svg.json";
-import skills_12 from "@/content/generated/skills/motion-video.json";
-import skills_13 from "@/content/generated/skills/motion-web.json";
-import skills_14 from "@/content/generated/skills/process.json";
-import skills_15 from "@/content/generated/skills/science.json";
-import skills_16 from "@/content/generated/skills/skillbook.json";
-import skills_17 from "@/content/generated/skills/toolbox.json";
+import skills_2 from "@/content/generated/skills/motion-misc.json";
+import skills_3 from "@/content/generated/skills/motion-more.json";
+import skills_4 from "@/content/generated/skills/motion-plus.json";
+import skills_5 from "@/content/generated/skills/motion-studio.json";
+import skills_6 from "@/content/generated/skills/motion-video.json";
+import skills_7 from "@/content/generated/skills/process.json";
+import skills_8 from "@/content/generated/skills/science.json";
+import skills_9 from "@/content/generated/skills/skillbook.json";
+import skills_10 from "@/content/generated/skills/toolbox.json";
 import agents_0 from "@/content/data/agents/copilot-agents.json";
 import agents_1 from "@/content/data/agents/crew.json";
 import agents_2 from "@/content/data/agents/essentials.json";
@@ -51,7 +44,7 @@ import rules_3 from "@/content/data/rules/playbook.json";
 export const PACKS = {
   components: [...(components_0 as unknown[]), ...(components_1 as unknown[]), ...(components_2 as unknown[]), ...(components_3 as unknown[]), ...(components_4 as unknown[]), ...(components_5 as unknown[]), ...(components_6 as unknown[]), ...(components_7 as unknown[]), ...(components_8 as unknown[]), ...(components_9 as unknown[]), ...(components_10 as unknown[]), ...(components_11 as unknown[]), ...(components_12 as unknown[]), ...(components_13 as unknown[]), ...(components_14 as unknown[]), ...(components_15 as unknown[])],
   prompts: [...(prompts_0 as unknown[]), ...(prompts_1 as unknown[]), ...(prompts_2 as unknown[])],
-  skills: [...(skills_0 as unknown[]), ...(skills_1 as unknown[]), ...(skills_2 as unknown[]), ...(skills_3 as unknown[]), ...(skills_4 as unknown[]), ...(skills_5 as unknown[]), ...(skills_6 as unknown[]), ...(skills_7 as unknown[]), ...(skills_8 as unknown[]), ...(skills_9 as unknown[]), ...(skills_10 as unknown[]), ...(skills_11 as unknown[]), ...(skills_12 as unknown[]), ...(skills_13 as unknown[]), ...(skills_14 as unknown[]), ...(skills_15 as unknown[]), ...(skills_16 as unknown[]), ...(skills_17 as unknown[])],
+  skills: [...(skills_0 as unknown[]), ...(skills_1 as unknown[]), ...(skills_2 as unknown[]), ...(skills_3 as unknown[]), ...(skills_4 as unknown[]), ...(skills_5 as unknown[]), ...(skills_6 as unknown[]), ...(skills_7 as unknown[]), ...(skills_8 as unknown[]), ...(skills_9 as unknown[]), ...(skills_10 as unknown[])],
   agents: [...(agents_0 as unknown[]), ...(agents_1 as unknown[]), ...(agents_2 as unknown[]), ...(agents_3 as unknown[]), ...(agents_4 as unknown[]), ...(agents_5 as unknown[]), ...(agents_6 as unknown[])],
   rules: [...(rules_0 as unknown[]), ...(rules_1 as unknown[]), ...(rules_2 as unknown[]), ...(rules_3 as unknown[])],
 };
