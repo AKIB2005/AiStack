@@ -88,7 +88,12 @@ create index if not exists "item_event_created_idx" on "item_event" ("created_at
 create index if not exists "item_event_user_idx" on "item_event" ("user_id", "created_at" desc);
 create index if not exists "item_event_item_idx" on "item_event" ("kind", "slug", "type");
 
--- Every change made from the admin panel.
+-- Recycle bin: deleted_at set = in the bin (off the site, restorable);
+-- purged = deleted for good (repo items stay out of the catalog and the admin panel).
+alter table "resource_override" add column if not exists "deleted_at" timestamptz;
+alter table "resource_override" add column if not exists "purged" boolean not null default false;
+
+-- Admin PIN attempts (used for the PIN lockout).
 create table if not exists "admin_audit" (
   "id" bigint generated always as identity primary key,
   "actor_id" text references "user" ("id") on delete set null,

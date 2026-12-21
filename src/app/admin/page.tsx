@@ -77,7 +77,7 @@ export default async function AdminOverview() {
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <StatCard label="Users" value={t.users} delta={pct(t.new7, t.newPrev7)} hint={`${t.new7} new this week`} href="/admin/users" />
         <StatCard label="Active this week" value={t.active7} delta={pct(t.active7, t.activePrev7)} hint="signed in or browsing" href="/admin/users?sort=active" />
-        <StatCard label="Item views, 7 days" value={t.views7} delta={pct(t.views7, t.viewsPrev7)} hint={`${t.copies7.toLocaleString("en-US")} copies`} href="/admin/activity" />
+        <StatCard label="Item views, 7 days" value={t.views7} delta={pct(t.views7, t.viewsPrev7)} hint={`${t.copies7.toLocaleString("en-US")} copies`} />
         <StatCard label="Live items" value={totalItems} hint={`${t.custom} added here · ${t.hidden} hidden`} href="/admin/resources" />
       </div>
 
@@ -88,7 +88,7 @@ export default async function AdminOverview() {
       </Panel>
 
       <div className="mt-6 grid gap-6 xl:grid-cols-3">
-        <Panel title="Most viewed, 30 days" action={<Link href="/admin/activity" className="text-xs font-medium text-brand hover:underline">All activity</Link>}>
+        <Panel title="Most viewed, 30 days">
           {topViewed.length ? (
             <ol className="divide-y divide-line">
               {topViewed.map((r, i) => (

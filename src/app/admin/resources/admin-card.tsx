@@ -94,7 +94,8 @@ export function AdminCard({ item, selected, busy, onSelect, onEdit, onToggle, on
         <button
           type="button"
           onClick={onDelete}
-          disabled={busy || (off && !item.custom)}
+          disabled={busy}
+          title="Move to the recycle bin"
           className="ml-auto inline-flex h-8 items-center gap-1.5 rounded-lg px-2.5 text-xs font-semibold text-red-600 transition hover:bg-red-500/10 disabled:opacity-40 dark:text-red-400"
         >
           <Trash2 className="size-3.5" /> Delete

@@ -19,6 +19,8 @@ export interface AdminItem {
   edited: boolean;
   custom: boolean;
   draft: boolean;
+  /** In the recycle bin since this time (off the site, restorable). */
+  deletedAt: string | null;
   likes: number;
   saves: number;
   views: number;
@@ -27,10 +29,12 @@ export interface AdminItem {
   card: CardData;
 }
 
-/** Every item, including hidden ones and drafts, with admin changes and engagement applied. Never cached. */
+/** Every item, including hidden ones, drafts and the recycle bin (not purged ones), with admin changes and engagement applied. Never cached. */
 export async function adminCatalog(): Promise<AdminItem[]> {
   const [overrides, custom, stats] = await Promise.all([
-    rows<OverrideRow>(`select kind, slug, hidden, featured, title, summary, category, tags from resource_override`),
+    rows<OverrideRow & { deleted_at: string | null; purged: boolean }>(
+      `select kind, slug, hidden, featured, title, summary, category, tags, deleted_at::text, purged from resource_override`,
+    ),
     rows<CustomRow>(`select kind, slug, title, summary, category, tags, data, published, featured, created_at::text from custom_resource order by created_at desc`),
     rows<{ key: string; likes: number; saves: number; views: number; copies: number }>(`
       select key, sum(likes)::int as likes, sum(saves)::int as saves, sum(views)::int as views, sum(copies)::int as copies from (
@@ -42,7 +46,7 @@ export async function adminCatalog(): Promise<AdminItem[]> {
   const edits = new Map(overrides.map((o) => [`${o.kind}/${o.slug}`, o]));
   const counts = new Map(stats.map((s) => [s.key, s]));
 
-  const toItem = (r: Resource, flags: Pick<AdminItem, "hidden" | "edited" | "custom" | "draft">): AdminItem => {
+  const toItem = (r: Resource, flags: Pick<AdminItem, "hidden" | "edited" | "custom" | "draft" | "deletedAt">): AdminItem => {
     const c = counts.get(`${r.kind}/${r.slug}`);
     return {
       kind: r.kind,
@@ -66,22 +70,25 @@ export async function adminCatalog(): Promise<AdminItem[]> {
   const out: AdminItem[] = [];
   for (const row of custom) {
     const r = customToResource(row);
-    if (r) out.push(toItem(r, { hidden: false, edited: false, custom: true, draft: !row.published }));
+    const e = edits.get(`${row.kind}/${row.slug}`);
+    if (r && !e?.purged) out.push(toItem(r, { hidden: false, edited: false, custom: true, draft: !row.published, deletedAt: e?.deleted_at ?? null }));
   }
   for (const kind of KIND_IDS) {
     for (const r of STATIC_BY_KIND[kind]) {
       const e = edits.get(`${kind}/${r.slug}`);
+      if (e?.purged) continue;
       const merged = e
         ? ({ ...r, title: e.title ?? r.title, summary: e.summary ?? r.summary, category: e.category ?? r.category, tags: e.tags ?? r.tags, featured: e.featured ?? r.featured } as Resource)
         : r;
       const edited = Boolean(e && (e.title || e.summary || e.category || e.tags || e.featured != null));
-      out.push(toItem(merged, { hidden: Boolean(e?.hidden), edited, custom: false, draft: false }));
+      out.push(toItem(merged, { hidden: Boolean(e?.hidden), edited, custom: false, draft: false, deletedAt: e?.deleted_at ?? null }));
     }
   }
   return out;
 }
 
 export function matchesStatus(i: AdminItem, status: string) {
+  if (i.deletedAt) return status === "trash";
   switch (status) {
     case "live":
       return !i.hidden && !i.draft;
@@ -93,6 +100,8 @@ export function matchesStatus(i: AdminItem, status: string) {
       return i.custom;
     case "featured":
       return i.featured;
+    case "trash":
+      return false;
     default:
       return true;
   }

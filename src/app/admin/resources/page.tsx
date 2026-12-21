@@ -22,7 +22,7 @@ export default async function ResourcesPage({ searchParams }: PageProps<"/admin/
   const view = get("view") === "list" ? "list" : "grid";
   const sort = (SORTS as readonly string[]).includes(get("sort")) ? get("sort") : "newest";
 
-  const all = await adminCatalog();
+  const all = (await adminCatalog()).filter((i) => !i.deletedAt);
   const filtered = all.filter(
     (i) =>
       (!kind || i.kind === kind) &&
@@ -60,7 +60,7 @@ export default async function ResourcesPage({ searchParams }: PageProps<"/admin/
       <PageHeader
         title="Resources"
         count={all.length}
-        description="Every card as visitors see it. Edit, feature, hide or delete anything; changes go live right away."
+        description="Every card as visitors see it. Edit, feature, hide or delete anything; changes go live right away. Deleted items go to the recycle bin."
         actions={
           <Link href={`/admin/resources/new${kind ? `?kind=${kind}` : ""}`} className="inline-flex h-9 items-center gap-1.5 rounded-lg bg-brand px-3.5 text-sm font-semibold text-white hover:opacity-90">
             <Plus className="size-4" /> Add resource

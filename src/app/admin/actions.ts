@@ -6,7 +6,7 @@ import { updateTag } from "next/cache";
 import { z } from "zod";
 import { auth } from "@/lib/auth";
 import { pool } from "@/lib/db-pool";
-import { assertAdmin, audit } from "@/lib/admin";
+import { assertAdmin } from "@/lib/admin";
 import { CATALOG_TAG, STATIC_BY_KIND } from "@/content/catalog";
 import { getKind, KIND_IDS, type Kind } from "@/content";
 
@@ -71,9 +71,6 @@ export async function setHidden(items: { kind: Kind; slug: string }[], hidden: b
         );
       }
     }
-    await audit(admin, hidden ? "resource.hide" : "resource.show", refs.length === 1 ? `${refs[0].kind}/${refs[0].slug}` : `${refs.length} items`, {
-      items: refs.slice(0, 50).map((r) => `${r.kind}/${r.slug}`),
-    });
     updateTag(CATALOG_TAG);
     await warm(refs);
     return `${refs.length} item${refs.length === 1 ? "" : "s"} ${hidden ? "hidden" : "visible again"}.`;
@@ -119,7 +116,6 @@ export async function saveOverride(input: z.input<typeof Details>): Promise<Acti
         admin.id,
       ],
     );
-    await audit(admin, "resource.edit", `${d.kind}/${d.slug}`, { title: d.title, category: d.category, featured: d.featured });
     updateTag(CATALOG_TAG);
     await warm([{ kind: d.kind, slug: d.slug }, { kind: d.kind, slug: d.slug, category: d.category }]);
     return "Changes saved. They are live now.";
@@ -129,10 +125,9 @@ export async function saveOverride(input: z.input<typeof Details>): Promise<Acti
 /** Drop every admin change to a repo item, back to what the repo ships. */
 export async function resetOverride(kind: Kind, slug: string): Promise<ActionResult> {
   return run(async () => {
-    const admin = await assertAdmin();
+    await assertAdmin();
     const ref = Ref.parse({ kind, slug });
     await pool.query(`delete from resource_override where kind = $1 and slug = $2`, [ref.kind, ref.slug]);
-    await audit(admin, "resource.reset", `${ref.kind}/${ref.slug}`);
     updateTag(CATALOG_TAG);
     await warm([ref]);
     return "Restored the original item.";
@@ -200,37 +195,108 @@ export async function saveCustom(input: CustomInput, mode: "create" | "update"):
          tags = excluded.tags, data = excluded.data, published = excluded.published, featured = excluded.featured, updated_at = now()`,
       [d.kind, d.slug, d.title, d.summary, d.category, d.tags, JSON.stringify(d.data), d.published, d.featured, admin.id],
     );
-    await audit(admin, mode === "create" ? "resource.create" : "resource.update", `${d.kind}/${d.slug}`, { title: d.title, published: d.published });
     updateTag(CATALOG_TAG);
     await warm([{ kind: d.kind, slug: d.slug, category: d.category }]);
     return mode === "create" ? (d.published ? "Item added and live." : "Item saved as a draft.") : "Item updated.";
   });
 }
 
-/** Delete an item added from the admin panel, with its likes, saves and activity. */
-export async function deleteCustom(kind: Kind, slug: string): Promise<ActionResult> {
+/* ---------- Recycle bin ---------- */
+
+const Refs = z.array(Ref).min(1).max(500);
+const plural = (n: number) => `${n} item${n === 1 ? "" : "s"}`;
+
+/** Move items to the recycle bin: off every page, search, MCP and install URL, restorable from the bin. */
+export async function moveToBin(items: { kind: Kind; slug: string }[]): Promise<ActionResult> {
   return run(async () => {
     const admin = await assertAdmin();
-    const ref = Ref.parse({ kind, slug });
-    if (!(await customExists(ref.kind, ref.slug))) throw new Error("Only items added in the admin panel can be deleted. Hide repo items instead.");
-    const client = await pool.connect();
-    try {
-      await client.query("begin");
-      await client.query(`delete from custom_resource where kind = $1 and slug = $2`, [ref.kind, ref.slug]);
-      for (const t of ["item_like", "saved_item", "item_event", "resource_override"]) {
-        await client.query(`delete from ${t} where kind = $1 and slug = $2`, [ref.kind, ref.slug]);
-      }
-      await client.query("commit");
-    } catch (e) {
-      await client.query("rollback");
-      throw e;
-    } finally {
-      client.release();
+    const refs = [];
+    for (const r of Refs.parse(items)) if (repoItem(r.kind, r.slug) || (await customExists(r.kind, r.slug))) refs.push(r);
+    if (!refs.length) throw new Error("Those items no longer exist.");
+    for (const { kind, slug } of refs) {
+      await pool.query(
+        `insert into resource_override (kind, slug, deleted_at, updated_by) values ($1, $2, now(), $3)
+         on conflict (kind, slug) do update set deleted_at = now(), updated_by = excluded.updated_by, updated_at = now()`,
+        [kind, slug, admin.id],
+      );
     }
-    await audit(admin, "resource.delete", `${ref.kind}/${ref.slug}`);
     updateTag(CATALOG_TAG);
-    await warm([ref]);
-    return "Item deleted.";
+    await warm(refs);
+    return `${plural(refs.length)} moved to the recycle bin.`;
+  });
+}
+
+/** Take items out of the recycle bin, back to how they were before (live, hidden or draft). */
+export async function restoreFromBin(items: { kind: Kind; slug: string }[]): Promise<ActionResult> {
+  return run(async () => {
+    await assertAdmin();
+    const refs = Refs.parse(items);
+    for (const { kind, slug } of refs) {
+      await pool.query(`update resource_override set deleted_at = null, updated_at = now() where kind = $1 and slug = $2 and not purged`, [kind, slug]);
+    }
+    updateTag(CATALOG_TAG);
+    await warm(refs);
+    return `${plural(refs.length)} restored.`;
+  });
+}
+
+/**
+ * Delete items in the recycle bin for good, with their likes, saves and views.
+ * Admin-added items are erased; repo items are marked purged, so they never
+ * come back on the site or in the admin panel.
+ */
+async function purge(refs: { kind: Kind; slug: string }[]) {
+  const client = await pool.connect();
+  try {
+    await client.query("begin");
+    for (const { kind, slug } of refs) {
+      for (const t of ["item_like", "saved_item", "item_event"]) {
+        await client.query(`delete from ${t} where kind = $1 and slug = $2`, [kind, slug]);
+      }
+      if (repoItem(kind, slug)) {
+        await client.query(
+          `update resource_override set purged = true, hidden = true, title = null, summary = null, category = null, tags = null, featured = null, updated_at = now()
+           where kind = $1 and slug = $2`,
+          [kind, slug],
+        );
+      } else {
+        await client.query(`delete from custom_resource where kind = $1 and slug = $2`, [kind, slug]);
+        await client.query(`delete from resource_override where kind = $1 and slug = $2`, [kind, slug]);
+      }
+    }
+    await client.query("commit");
+  } catch (e) {
+    await client.query("rollback");
+    throw e;
+  } finally {
+    client.release();
+  }
+}
+
+export async function deleteForever(items: { kind: Kind; slug: string }[]): Promise<ActionResult> {
+  return run(async () => {
+    await assertAdmin();
+    const refs = Refs.parse(items);
+    const { rows: inBin } = await pool.query<{ kind: Kind; slug: string }>(
+      `select kind, slug from resource_override where deleted_at is not null and not purged and (kind, slug) in (select * from unnest($1::text[], $2::text[]))`,
+      [refs.map((r) => r.kind), refs.map((r) => r.slug)],
+    );
+    if (!inBin.length) throw new Error("Only items in the recycle bin can be deleted for good.");
+    await purge(inBin);
+    updateTag(CATALOG_TAG);
+    await warm(inBin);
+    return `${plural(inBin.length)} deleted for good.`;
+  });
+}
+
+export async function emptyBin(): Promise<ActionResult> {
+  return run(async () => {
+    await assertAdmin();
+    const { rows: inBin } = await pool.query<{ kind: Kind; slug: string }>(`select kind, slug from resource_override where deleted_at is not null and not purged`);
+    if (!inBin.length) return "The recycle bin is already empty.";
+    await purge(inBin);
+    updateTag(CATALOG_TAG);
+    return `Recycle bin emptied: ${plural(inBin.length)} deleted for good.`;
   });
 }
 
@@ -253,7 +319,7 @@ export async function banUser(userId: string, reason: string, days: number | nul
     const admin = await assertAdmin();
     const id = UserId.parse(userId);
     notSelf(admin, id, "ban");
-    const email = await emailOf(id);
+    await emailOf(id); // 404s for an unknown user
     const banReason = z.string().trim().max(300).parse(reason) || "Banned by an admin";
     const banExpiresIn = days ? z.number().int().min(1).max(3650).parse(days) * 86_400 : undefined;
     // Block every address this person has signed in from (read before the ban ends their sessions).
@@ -268,7 +334,6 @@ export async function banUser(userId: string, reason: string, days: number | nul
         [ip, id, banReason],
       );
     }
-    await audit(admin, "user.ban", email, { reason: banReason, days, ips: ips.length });
     const ipNote = ips.length ? ` ${ips.length} IP address${ips.length === 1 ? "" : "es"} blocked.` : "";
     return (days ? `Banned for ${days} day${days === 1 ? "" : "s"} and signed out everywhere.` : "Banned and signed out everywhere.") + ipNote;
   });
@@ -276,12 +341,11 @@ export async function banUser(userId: string, reason: string, days: number | nul
 
 export async function unbanUser(userId: string): Promise<ActionResult> {
   return run(async () => {
-    const admin = await assertAdmin();
+    await assertAdmin();
     const id = UserId.parse(userId);
-    const email = await emailOf(id);
+    await emailOf(id); // 404s for an unknown user
     await auth.api.unbanUser({ body: { userId: id }, headers: await headers() });
     const { rowCount } = await pool.query(`delete from banned_ip where user_id = $1`, [id]);
-    await audit(admin, "user.unban", email, { ips: rowCount });
     return rowCount ? `Ban lifted and ${rowCount} IP address${rowCount === 1 ? "" : "es"} unblocked.` : "Ban lifted.";
   });
 }
@@ -291,22 +355,20 @@ export async function revokeSessions(userId: string): Promise<ActionResult> {
     const admin = await assertAdmin();
     const id = UserId.parse(userId);
     notSelf(admin, id, "sign out every session of");
-    const email = await emailOf(id);
+    await emailOf(id); // 404s for an unknown user
     await auth.api.revokeUserSessions({ body: { userId: id }, headers: await headers() });
-    await audit(admin, "user.signout-all", email);
     return "Signed out of every device.";
   });
 }
 
 export async function revokeSession(userId: string, sessionId: string): Promise<ActionResult> {
   return run(async () => {
-    const admin = await assertAdmin();
+    await assertAdmin();
     const id = UserId.parse(userId);
     const sid = z.string().min(1).max(200).parse(sessionId);
-    const email = await emailOf(id);
+    await emailOf(id); // 404s for an unknown user
     const { rowCount } = await pool.query(`delete from "session" where id = $1 and "userId" = $2`, [sid, id]);
     if (!rowCount) throw new Error("That session has already ended.");
-    await audit(admin, "user.signout-session", email);
     return "Session ended.";
   });
 }
@@ -320,7 +382,6 @@ export async function deleteUser(userId: string, confirmEmail: string): Promise<
     if (confirmEmail.trim().toLowerCase() !== email.toLowerCase()) throw new Error("Type the user's email exactly to confirm.");
     // Likes, saves, activity, sessions and accounts are removed by the foreign keys (on delete cascade).
     await auth.api.removeUser({ body: { userId: id }, headers: await headers() });
-    await audit(admin, "user.delete", email);
     return "User and all their data deleted.";
   });
 }
@@ -329,19 +390,17 @@ export async function deleteUser(userId: string, confirmEmail: string): Promise<
 
 export async function purgeEvents(days: number): Promise<ActionResult> {
   return run(async () => {
-    const admin = await assertAdmin();
+    await assertAdmin();
     const keep = z.number().int().min(7).max(3650).parse(days);
     const { rowCount } = await pool.query(`delete from item_event where created_at < now() - make_interval(days => $1)`, [keep]);
-    await audit(admin, "data.purge-events", null, { olderThanDays: keep, deleted: rowCount });
     return `Deleted ${rowCount ?? 0} activity events older than ${keep} days.`;
   });
 }
 
 export async function purgeExpiredSessions(): Promise<ActionResult> {
   return run(async () => {
-    const admin = await assertAdmin();
+    await assertAdmin();
     const { rowCount } = await pool.query(`delete from "session" where "expiresAt" < now()`);
-    await audit(admin, "data.purge-sessions", null, { deleted: rowCount });
     return `Removed ${rowCount ?? 0} expired sessions.`;
   });
 }
@@ -349,9 +408,8 @@ export async function purgeExpiredSessions(): Promise<ActionResult> {
 /** Re-read admin changes everywhere, for example after editing the tables by hand. */
 export async function refreshCatalog(): Promise<ActionResult> {
   return run(async () => {
-    const admin = await assertAdmin();
+    await assertAdmin();
     updateTag(CATALOG_TAG);
-    await audit(admin, "data.refresh-catalog", null);
     return "Catalog refreshed on every page.";
   });
 }

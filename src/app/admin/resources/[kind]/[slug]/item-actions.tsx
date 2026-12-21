@@ -2,15 +2,46 @@
 
 import { useRouter } from "next/navigation";
 import { useTransition } from "react";
-import { Eye, EyeOff, ExternalLink, Trash2 } from "lucide-react";
+import { Eye, EyeOff, ExternalLink, RotateCcw, Trash2 } from "lucide-react";
 import type { Kind } from "@/content/types";
-import { deleteCustom, setHidden } from "../../../actions";
+import { deleteForever, moveToBin, restoreFromBin, setHidden } from "../../../actions";
 import { Btn } from "../../../_components/fields";
 import { report } from "../../resource-table";
 
-export function ItemActions({ kind, slug, title, off, custom }: { kind: Kind; slug: string; title: string; off: boolean; custom: boolean }) {
+export function ItemActions({ kind, slug, title, off, deleted }: { kind: Kind; slug: string; title: string; off: boolean; deleted: boolean }) {
   const router = useRouter();
   const [pending, start] = useTransition();
+  const ref = [{ kind, slug }];
+
+  if (deleted)
+    return (
+      <>
+        <Btn
+          variant="primary"
+          disabled={pending}
+          onClick={() =>
+            start(async () => {
+              if (report(await restoreFromBin(ref))) router.refresh();
+            })
+          }
+        >
+          <RotateCcw className="size-4" /> Restore
+        </Btn>
+        <Btn
+          variant="danger"
+          disabled={pending}
+          onClick={() => {
+            if (!confirm(`Delete "${title}" for good? Its likes, saves and views are deleted too. This can't be undone.`)) return;
+            start(async () => {
+              if (report(await deleteForever(ref))) router.push("/admin/trash");
+            });
+          }}
+        >
+          <Trash2 className="size-4" /> Delete forever
+        </Btn>
+      </>
+    );
+
   return (
     <>
       {!off && (
@@ -22,30 +53,24 @@ export function ItemActions({ kind, slug, title, off, custom }: { kind: Kind; sl
         disabled={pending}
         onClick={() =>
           start(async () => {
-            if (report(await setHidden([{ kind, slug }], !off))) router.refresh();
+            if (report(await setHidden(ref, !off))) router.refresh();
           })
         }
       >
         {off ? <Eye className="size-4" /> : <EyeOff className="size-4" />}
         {off ? "Make live" : "Hide"}
       </Btn>
-      {(custom || !off) && (
-        <Btn
-          variant="danger"
-          disabled={pending}
-          onClick={() => {
-            const msg = custom
-              ? `Delete "${title}" for good? Its likes, saves and activity are deleted too.`
-              : `Delete "${title}" from the site? It disappears from every page, search and install. You can restore it later from the Hidden filter.`;
-            if (!confirm(msg)) return;
-            start(async () => {
-              if (report(await (custom ? deleteCustom(kind, slug) : setHidden([{ kind, slug }], true)))) router.push("/admin/resources");
-            });
-          }}
-        >
-          <Trash2 className="size-4" /> Delete
-        </Btn>
-      )}
+      <Btn
+        variant="danger"
+        disabled={pending}
+        onClick={() =>
+          start(async () => {
+            if (report(await moveToBin(ref))) router.push("/admin/resources");
+          })
+        }
+      >
+        <Trash2 className="size-4" /> Delete
+      </Btn>
     </>
   );
 }

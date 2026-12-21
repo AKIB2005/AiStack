@@ -20,11 +20,12 @@ const GITHUB = (
   </svg>
 );
 
-/** The two ways in: Google and GitHub. Returns to ?next= after sign-in. */
+/** The two ways in: Google and GitHub. Lands on /welcome, which routes the admin to /admin and others to ?next=. */
 export function SignInButtons() {
   const params = useSearchParams();
   const next = params.get("next");
-  const callbackURL = next && next.startsWith("/") && !next.startsWith("//") ? next : "/home";
+  // /welcome sends the admin account to the admin panel and everyone else back to ?next= (or home).
+  const callbackURL = next && next.startsWith("/") && !next.startsWith("//") ? `/welcome?next=${encodeURIComponent(next)}` : "/welcome";
   const [busy, setBusy] = useState<"google" | "github" | null>(null);
   const [error, setError] = useState<string | null>(null);
 

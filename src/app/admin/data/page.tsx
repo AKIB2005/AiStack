@@ -14,7 +14,6 @@ const TABLES: [string, string][] = [
   ["item_event", "Activity events"],
   ["resource_override", "Catalog edits"],
   ["custom_resource", "Added resources"],
-  ["admin_audit", "Audit log"],
   ["verification", "Verification tokens"],
 ];
 
@@ -26,7 +25,6 @@ const EXPORTS: [string, string, string][] = [
   ["events", "Activity", "Every recorded view and copy"],
   ["custom", "Added resources", "Full content of items added in the admin panel"],
   ["overrides", "Catalog edits", "Hidden, featured and re-worded repo items"],
-  ["audit", "Audit log", "Every change made in the admin panel"],
 ];
 
 function size(bytes: number) {
@@ -73,7 +71,7 @@ export default async function DataPage() {
             </tbody>
           </table>
         </Panel>
-        <Panel title="Exports" description="CSV files for spreadsheets. Each download is recorded in the audit log.">
+        <Panel title="Exports" description="CSV files for spreadsheets.">
           <ul className="divide-y divide-line">
             {EXPORTS.map(([name, label, desc]) => (
               <li key={name}>

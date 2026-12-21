@@ -1,5 +1,6 @@
 import { getDb } from "@/lib/db";
 import { getSessionUser } from "@/lib/session";
+import { isAdminUser } from "@/lib/admin-identity";
 
 /**
  * What the signed-in user has liked and saved, as "kind/slug" keys, plus any
@@ -15,6 +16,6 @@ export async function GET() {
     db.savedItem.where({ userId: user.id }).select("kind", "slug"),
   ]);
   const keys = (rows: { kind: string; slug: string }[]) => rows.map((r) => `${r.kind}/${r.slug}`);
-  const links = (user as { role?: string | null }).role === "admin" ? [{ href: "/admin", label: "Admin panel" }] : [];
+  const links = isAdminUser(user as { email?: string; role?: string | null }) ? [{ href: "/admin", label: "Admin panel" }] : [];
   return Response.json({ liked: keys(liked), saved: keys(saved), links }, { headers: { "Cache-Control": "private, no-store" } });
 }

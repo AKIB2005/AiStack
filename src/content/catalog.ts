@@ -72,7 +72,9 @@ export async function loadOverrides(): Promise<Overrides> {
   if (!process.env.DATABASE_URL) return EMPTY;
   try {
     const [o, c] = await Promise.all([
-      pool.query<OverrideRow>(`select kind, slug, hidden, featured, title, summary, category, tags from resource_override`),
+      pool.query<OverrideRow>(
+        `select kind, slug, (hidden or deleted_at is not null or purged) as hidden, featured, title, summary, category, tags from resource_override`,
+      ),
       pool.query<CustomRow>(
         `select kind, slug, title, summary, category, tags, data, published, featured, created_at::text from custom_resource where published`,
       ),

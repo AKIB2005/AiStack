@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getSessionCookie } from "better-auth/cookies";
 import { auth } from "@/lib/auth";
+import { isAdminUser } from "@/lib/admin-identity";
 
 /**
  * Access rules for the whole site.
@@ -49,7 +50,7 @@ async function isAdmin(request: NextRequest) {
   if (!getSessionCookie(request)) return false;
   try {
     const session = await auth.api.getSession({ headers: request.headers });
-    return (session?.user as { role?: string | null } | undefined)?.role === "admin";
+    return isAdminUser(session?.user as { email?: string; role?: string | null } | undefined);
   } catch {
     return false;
   }
@@ -70,7 +71,7 @@ export async function proxy(request: NextRequest) {
   }
   const ip = request.headers.get("x-real-ip") ?? request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
 
-  if (pathname === "/login" && signedIn) return NextResponse.redirect(new URL("/home", request.url));
+  if (pathname === "/login" && signedIn) return NextResponse.redirect(new URL("/welcome", request.url));
   if (PUBLIC_PAGES.has(pathname) || ALWAYS_PUBLIC.some((p) => pathname.startsWith(p))) return NextResponse.next();
 
   for (const [prefix, perMinute] of RATE_LIMITED) {

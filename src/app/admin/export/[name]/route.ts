@@ -1,9 +1,9 @@
-import { assertAdmin, audit, rows } from "@/lib/admin";
+import { assertAdmin, rows } from "@/lib/admin";
 import { adminCatalog } from "../../resources/data";
 
 /**
  * CSV and JSON exports for admins: /admin/export/<name>.
- * users, likes, saves, events, audit, resources, overrides, custom, or user?id=<id> (one person's data as JSON).
+ * users, likes, saves, events, resources, overrides, custom, or user?id=<id> (one person's data as JSON).
  */
 
 function csv(data: Record<string, unknown>[]): string {
@@ -29,15 +29,13 @@ const QUERIES: Record<string, string> = {
   likes: `select l.created_at, l.kind, l.slug, u.email from item_like l join "user" u on u.id = l.user_id order by l.created_at`,
   saves: `select s.created_at, s.kind, s.slug, u.email from saved_item s join "user" u on u.id = s.user_id order by s.created_at`,
   events: `select e.created_at, e.type, e.kind, e.slug, u.email from item_event e join "user" u on u.id = e.user_id order by e.created_at`,
-  audit: `select a.created_at, u.email as admin, a.action, a.target, a.meta from admin_audit a left join "user" u on u.id = a.actor_id order by a.created_at`,
   overrides: `select * from resource_override order by updated_at`,
   custom: `select * from custom_resource order by created_at`,
 };
 
 export async function GET(req: Request, { params }: RouteContext<"/admin/export/[name]">) {
-  let admin;
   try {
-    admin = await assertAdmin();
+    await assertAdmin();
   } catch {
     return new Response("Not found", { status: 404 });
   }
@@ -60,7 +58,6 @@ export async function GET(req: Request, { params }: RouteContext<"/admin/export/
       rows(`select kind, slug, created_at from saved_item where user_id = $1 order by created_at`, [id]),
       rows(`select type, kind, slug, created_at from item_event where user_id = $1 order by created_at`, [id]),
     ]);
-    await audit(admin, "data.export", `user ${user.email}`);
     return new Response(JSON.stringify({ exportedAt: new Date().toISOString(), user, accounts, sessions, likes, saves, events }, null, 2), {
       headers: headers("application/json; charset=utf-8", `aistack-user-${id}-${stamp}.json`),
     });
@@ -88,6 +85,5 @@ export async function GET(req: Request, { params }: RouteContext<"/admin/export/
   } else {
     return new Response("Unknown export", { status: 404 });
   }
-  await audit(admin, "data.export", name, { rows: data.length });
   return new Response(csv(data), { headers: headers("text/csv; charset=utf-8", `aistack-${name}-${stamp}.csv`) });
 }

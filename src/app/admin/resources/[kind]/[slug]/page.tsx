@@ -35,7 +35,7 @@ export default async function ResourceDetail({ params }: PageProps<"/admin/resou
     ),
   ]);
   const repo = STATIC_BY_KIND[kind].find((r) => r.slug === slug);
-  const off = item.hidden || item.draft;
+  const off = item.hidden || item.draft || Boolean(item.deletedAt);
 
   return (
     <>
@@ -43,10 +43,10 @@ export default async function ResourceDetail({ params }: PageProps<"/admin/resou
       <PageHeader
         title={item.title}
         description={`${getKind(kind)?.singular} · ${item.categoryName} · /${kind}/${slug}`}
-        actions={<ItemActions kind={kind} slug={slug} title={item.title} off={off} custom={item.custom} />}
+        actions={<ItemActions kind={kind} slug={slug} title={item.title} off={off} deleted={Boolean(item.deletedAt)} />}
       />
       <div className="-mt-3 mb-6 flex flex-wrap gap-1.5">
-        {item.draft ? <Badge tone="amber">Draft</Badge> : item.hidden ? <Badge tone="red">Hidden from the site</Badge> : <Badge tone="green">Live</Badge>}
+        {item.deletedAt ? <Badge tone="red">In the recycle bin</Badge> : item.draft ? <Badge tone="amber">Draft</Badge> : item.hidden ? <Badge tone="red">Hidden from the site</Badge> : <Badge tone="green">Live</Badge>}
         {item.custom ? <Badge tone="brand">Added in admin</Badge> : <Badge>From the repo</Badge>}
         {item.edited && <Badge>Edited</Badge>}
         {item.featured && <Badge tone="amber">Featured</Badge>}
@@ -56,7 +56,7 @@ export default async function ResourceDetail({ params }: PageProps<"/admin/resou
         <div>
           <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-dim">How it looks on the site</p>
           <article className="overflow-hidden rounded-xl border border-line bg-surface">
-            <CardPreview slug={item.slug} preview={item.card.preview} htmlBase={item.hidden || item.draft ? "/admin/preview" : undefined} />
+            <CardPreview slug={item.slug} preview={item.card.preview} htmlBase={off ? "/admin/preview" : undefined} />
             <div className="p-4">
               <h3 className="text-base font-bold leading-snug tracking-tight sm:text-lg">{item.title}</h3>
               <p className="mt-1 line-clamp-2 text-sm text-dim">{item.summary}</p>

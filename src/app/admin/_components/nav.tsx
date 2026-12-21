@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { createPortal } from "react-dom";
-import { Activity, ArrowUpRight, Boxes, Database, Home, LayoutDashboard, Lock, Menu, Plus, ScrollText, Users, X } from "lucide-react";
+import { ArrowUpRight, Boxes, Database, LayoutDashboard, Lock, Menu, Trash2, Users, X } from "lucide-react";
 import { LogoMark } from "@/components/logo";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { UserMenu } from "@/components/user-menu";
@@ -16,10 +16,9 @@ const UNLOCK = "/admin/unlock";
 const LINKS = [
   { href: "/admin", label: "Overview", icon: LayoutDashboard },
   { href: "/admin/resources", label: "Resources", icon: Boxes },
+  { href: "/admin/trash", label: "Recycle bin", icon: Trash2 },
   { href: "/admin/users", label: "Users", icon: Users },
-  { href: "/admin/activity", label: "Activity", icon: Activity },
   { href: "/admin/data", label: "Data", icon: Database },
-  { href: "/admin/audit", label: "Audit log", icon: ScrollText },
 ];
 
 function isActive(pathname: string, href: string) {
@@ -60,21 +59,6 @@ export function AdminRail({ className }: { className?: string }) {
   return (
     <nav aria-label="Admin" className={cn("space-y-6 text-[15px]", className)}>
       <Links />
-      <div>
-        <h2 className="px-3 pb-2 text-sm font-bold">Shortcuts</h2>
-        <ul className="space-y-0.5 text-sm">
-          <li>
-            <Link href="/admin/resources/new" className="flex items-center gap-3 rounded-lg px-3 py-1.5 text-dim hover:bg-brand-soft hover:text-brand">
-              <Plus className="size-4" /> Add resource
-            </Link>
-          </li>
-          <li>
-            <Link href="/home" className="flex items-center gap-3 rounded-lg px-3 py-1.5 text-dim hover:bg-brand-soft hover:text-brand">
-              <Home className="size-4" /> Back to the site
-            </Link>
-          </li>
-        </ul>
-      </div>
     </nav>
   );
 }

@@ -3,6 +3,7 @@ import { nextCookies } from "better-auth/next-js";
 import { admin } from "better-auth/plugins";
 import { APIError } from "better-auth/api";
 import { pool } from "./db-pool";
+import { adminEmail, isAdminEmail } from "./admin-identity";
 
 /**
  * Sign-in with Google or GitHub only. Accounts and sessions live in Neon
@@ -32,6 +33,12 @@ export const auth = betterAuth({
   // IP bans: a sign-in from an address recorded for a banned user is refused,
   // so the same person can't come back with a new Google or GitHub account.
   databaseHooks: {
+    // The admin role belongs to the ADMIN_EMAIL account only.
+    user: {
+      create: {
+        before: async (user) => ({ data: { ...user, role: isAdminEmail(user.email) ? "admin" : "user" } }),
+      },
+    },
     session: {
       create: {
         before: async (session) => {
@@ -45,6 +52,12 @@ export const auth = betterAuth({
             );
             if (rowCount) throw new APIError("FORBIDDEN", { message: "This network has been blocked from AiStack." });
           }
+          // Keep roles in step with ADMIN_EMAIL on every sign-in (grants it to that account, removes it from any other).
+          await pool.query(
+            `update "user" set role = case when lower(email) = $2 then 'admin' else 'user' end
+             where id = $1 and role is distinct from (case when lower(email) = $2 then 'admin' else 'user' end)`,
+            [session.userId, adminEmail() || "-"],
+          );
           return { data: session };
         },
       },
@@ -52,7 +65,7 @@ export const auth = betterAuth({
   },
   trustedOrigins: process.env.VERCEL_URL ? [`https://${process.env.VERCEL_URL}`] : [],
   // Admin plugin: user roles, bans, session revocation and impersonation for /admin.
-  // Grant the first admin with: update "user" set "role" = 'admin' where id = '<user id>';
+  // The admin is the ADMIN_EMAIL account (see lib/admin-identity.ts); roles are synced on sign-in.
   plugins: [admin({ defaultRole: "user", adminRoles: ["admin"], impersonationSessionDuration: 60 * 60 }), nextCookies()],
 });
 

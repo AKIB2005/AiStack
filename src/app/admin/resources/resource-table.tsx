@@ -9,7 +9,7 @@ import { KINDS, getKind } from "@/content/taxonomy";
 import type { Kind } from "@/content/types";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { cn } from "@/lib/utils";
-import { deleteCustom, setHidden, type ActionResult } from "../actions";
+import { moveToBin, setHidden, type ActionResult } from "../actions";
 import { Badge, Btn, Select } from "../_components/fields";
 import { Empty } from "../_components/ui";
 import type { AdminItem } from "./data";
@@ -170,13 +170,17 @@ export function ResourceTable({ items, total, view = "grid" }: { items: AdminIte
       if (report(await fn())) router.refresh();
     });
 
-  /** Admin-added items are deleted for good; repo items are taken off the site (restorable from the Hidden filter). */
-  const remove = (i: AdminItem) => {
-    const msg = i.custom
-      ? `Delete "${i.title}" for good? Its likes, saves and activity are deleted too.`
-      : `Delete "${i.title}" from the site? It disappears from every page, search and install. You can restore it later from the Hidden filter.`;
-    if (confirm(msg)) act(() => (i.custom ? deleteCustom(i.kind, i.slug) : setHidden([{ kind: i.kind, slug: i.slug }], true)));
-  };
+  /** Deleting moves the item to the recycle bin, where it can be restored or deleted for good. */
+  const remove = (i: AdminItem) => act(() => moveToBin([{ kind: i.kind, slug: i.slug }]));
+
+  const bulkDelete = () =>
+    start(async () => {
+      const refs = items.filter((i) => selected.has(key(i))).map(({ kind, slug }) => ({ kind, slug }));
+      if (report(await moveToBin(refs))) {
+        setSelected(new Set());
+        router.refresh();
+      }
+    });
 
   if (!items.length) return <Empty>No resources match these filters.</Empty>;
 
@@ -191,6 +195,9 @@ export function ResourceTable({ items, total, view = "grid" }: { items: AdminIte
             </Btn>
             <Btn disabled={pending} onClick={() => bulk(false)}>
               <Eye className="size-4" /> Show
+            </Btn>
+            <Btn variant="danger" disabled={pending} onClick={bulkDelete}>
+              <Trash2 className="size-4" /> Delete
             </Btn>
             <Btn variant="ghost" onClick={() => setSelected(new Set())}>
               Clear
@@ -306,14 +313,10 @@ export function ResourceTable({ items, total, view = "grid" }: { items: AdminIte
                         <DropdownMenuItem onSelect={() => act(() => setHidden([{ kind: i.kind, slug: i.slug }], !off))}>
                           {off ? <Eye className="size-4" /> : <EyeOff className="size-4" />} {off ? "Make live" : "Hide"}
                         </DropdownMenuItem>
-                        {(i.custom || !off) && (
-                          <>
-                            <DropdownMenuSeparator />
-                            <DropdownMenuItem variant="destructive" onSelect={() => remove(i)}>
-                              <Trash2 className="size-4" /> Delete
-                            </DropdownMenuItem>
-                          </>
-                        )}
+                        <DropdownMenuSeparator />
+                        <DropdownMenuItem variant="destructive" onSelect={() => remove(i)}>
+                          <Trash2 className="size-4" /> Move to recycle bin
+                        </DropdownMenuItem>
                       </DropdownMenuContent>
                     </DropdownMenu>
                   </td>

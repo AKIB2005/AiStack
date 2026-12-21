@@ -4,6 +4,7 @@ import { notFound, redirect } from "next/navigation";
 import { getSessionCookie } from "better-auth/cookies";
 import { auth } from "./auth";
 import { pool } from "./db-pool";
+import { isAdminUser } from "./admin-identity";
 
 export interface AdminUser {
   id: string;
@@ -17,7 +18,7 @@ async function currentAdmin(): Promise<AdminUser | null> {
   if (!getSessionCookie(h)) return null;
   const session = await auth.api.getSession({ headers: h });
   const user = session?.user as (AdminUser & { role?: string | null }) | undefined;
-  return user?.role === "admin" ? { id: user.id, name: user.name, email: user.email, image: user.image } : null;
+  return isAdminUser(user) && user ? { id: user.id, name: user.name, email: user.email, image: user.image } : null;
 }
 
 /* ---------- PIN ---------- */
