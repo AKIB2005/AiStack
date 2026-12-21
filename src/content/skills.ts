@@ -205,19 +205,7 @@ interface PackSkill {
   category: string;
   tags: string[];
   featured?: boolean;
-  skillMd: string;
-  files?: { path: string; bytes?: number }[];
-  origin?: Origin;
-  video?: string;
-}
-
-/** GitHub link to the folder an imported skill came from. */
-export function githubUrl(origin?: Origin): string | undefined {
-  if (!origin?.repo?.startsWith("https://github.com/")) return origin?.url;
-  const repo = origin.repo.replace(/\.git$/, "").replace(/\/$/, "");
-  if (!origin.path) return repo;
-  const dir = origin.path.replace(/\/?SKILL\.md$/i, "");
-  return dir ? `${repo}/tree/${origin.commit || "HEAD"}/${dir}` : repo;
+  origin: Origin;
 }
 
 /** Shell commands that download a skill folder from this site into .claude/skills. */
@@ -230,24 +218,34 @@ export function skillInstall(slug: string, files: { path: string }[] = []): stri
   ].join("\n");
 }
 
-const PACK_SKILLS: SkillResource[] = (PACKS.skills as PackSkill[]).map((x) => ({
-  kind: "skills",
-  source: "aistack",
-  author: "AiStack",
-  added: "2026-12-19",
-  slug: x.slug,
-  title: x.title,
-  summary: x.summary,
-  category: x.category,
-  tags: x.tags ?? [],
-  featured: x.featured,
-  skillMd: x.skillMd,
-  files: x.files,
-  origin: x.origin,
-  video: x.video,
-  repoUrl: githubUrl(x.origin),
-  install: skillInstall(x.slug, x.files),
-}));
+/** Folder link at the repo's current version (skills are installed from HEAD). */
+function headUrl(o: Origin): string {
+  const repo = (o.repo ?? "").replace(/\.git$/, "").replace(/\/$/, "");
+  const dir = (o.path ?? "").replace(/\/?SKILL\.md$/i, "");
+  return dir ? `${repo}/tree/HEAD/${dir}` : repo;
+}
+
+/** Imported skills: listed by link, installed straight from their GitHub repo. */
+const PACK_SKILLS: SkillResource[] = (PACKS.skills as PackSkill[]).map((x) => {
+  const repo = (x.origin.repo ?? "").replace(/\.git$/, "").replace(/\/$/, "");
+  const url = headUrl(x.origin);
+  return {
+    kind: "skills",
+    source: "community",
+    author: "Community",
+    added: "2026-12-19",
+    slug: x.slug,
+    title: x.title,
+    summary: x.summary,
+    category: x.category,
+    tags: x.tags ?? [],
+    featured: x.featured,
+    origin: x.origin,
+    url,
+    repoUrl: url,
+    install: `npx skills add ${repo} --skill ${x.origin.name ?? x.slug}`,
+  };
+});
 
 const HOSTED = new Set([...OWN, ...PACK_SKILLS].map((x) => x.slug));
 const LINKED = LINKED_SKILLS.filter((x) => !HOSTED.has(x.slug));

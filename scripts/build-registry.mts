@@ -10,8 +10,8 @@
  *
  * Fails loudly on duplicate component file names, which would collide in the registry.
  */
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
-import { basename, dirname, join, relative } from "node:path";
+import { existsSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { basename, join, relative } from "node:path";
 
 const root = join(import.meta.dirname, "..");
 const src = join(root, "src");
@@ -60,11 +60,10 @@ for (const path of walk(join(src, "content/docs"), ".md")) docs[basename(path, "
 const KINDS = ["components", "prompts", "skills", "agents", "rules"];
 const packImports: string[] = [];
 const packExports: string[] = [];
-const skillFilesDir = join(root, "skill-files");
-const slimDir = join(src, "content/generated/skills");
-rmSync(skillFilesDir, { recursive: true, force: true });
-rmSync(slimDir, { recursive: true, force: true });
-mkdirSync(slimDir, { recursive: true });
+// Skills are listed by link to their GitHub source; nothing of theirs is hosted.
+// Clean up output from older versions that copied skill files here.
+rmSync(join(root, "skill-files"), { recursive: true, force: true });
+rmSync(join(src, "content/generated/skills"), { recursive: true, force: true });
 const componentItems: { slug: string; cssVars?: Record<string, Record<string, string>>; css?: Record<string, unknown> }[] = [];
 for (const kind of KINDS) {
   const files = walk(join(src, "content/data", kind), ".json");
@@ -72,22 +71,7 @@ for (const kind of KINDS) {
   files.forEach((path, i) => {
     const id = `${kind.replace(/\W/g, "_")}_${i}`;
     const data = JSON.parse(readFileSync(path, "utf8")); // fail early on invalid JSON
-    let importPath = path;
-    if (kind === "skills") {
-      // Skill extra files are large: keep them out of the bundled JSON and serve them from disk.
-      for (const skill of data) {
-        if (!skill.files?.length) continue;
-        skill.files = skill.files.map((f: { path: string; content: string }) => {
-          if (f.path.split("/").some((part) => part === ".." || part === "")) throw new Error(`bad skill file path: ${skill.slug}/${f.path}`);
-          const out = join(skillFilesDir, skill.slug, f.path);
-          mkdirSync(dirname(out), { recursive: true });
-          writeFileSync(out, f.content);
-          return { path: f.path, bytes: Buffer.byteLength(f.content) };
-        });
-      }
-      importPath = join(slimDir, basename(path));
-      writeFileSync(importPath, JSON.stringify(data));
-    }
+    const importPath = path;
     packImports.push(`import ${id} from "@/${relative(src, importPath)}";`);
     ids.push(id);
     if (kind === "components") componentItems.push(...data);
