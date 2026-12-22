@@ -3,7 +3,7 @@ import { Plus } from "lucide-react";
 import { KINDS, type Kind } from "@/content";
 import { requireAdmin } from "@/lib/admin";
 import { PageHeader, Panel, Pager } from "../_components/ui";
-import { adminCatalog, matchesStatus } from "./data";
+import { adminCatalog, filterAdminItems, matchesStatus } from "./data";
 import { ResourceFilters, ResourceTable } from "./resource-table";
 
 export const metadata = { title: "Resources" };
@@ -23,13 +23,7 @@ export default async function ResourcesPage({ searchParams }: PageProps<"/admin/
   const sort = (SORTS as readonly string[]).includes(get("sort")) ? get("sort") : "newest";
 
   const all = (await adminCatalog()).filter((i) => !i.deletedAt);
-  const filtered = all.filter(
-    (i) =>
-      (!kind || i.kind === kind) &&
-      (!category || i.category === category) &&
-      matchesStatus(i, status) &&
-      (!q || `${i.title} ${i.slug} ${i.summary} ${i.tags.join(" ")}`.toLowerCase().includes(q)),
-  );
+  const filtered = filterAdminItems(all, { q, kind, category, status });
   const sorted =
     sort === "newest"
       ? filtered // admin-added first, then repo order
@@ -70,14 +64,14 @@ export default async function ResourcesPage({ searchParams }: PageProps<"/admin/
       <ResourceFilters counts={counts} />
       {view === "grid" ? (
         <div className="mt-4">
-          <ResourceTable items={shown} total={sorted.length} view={view} />
+          <ResourceTable items={shown} total={sorted.length} view={view} filter={{ q, kind, category, status }} />
           <div className="mt-4 overflow-hidden rounded-xl border border-line bg-surface empty:hidden [&>div]:border-t-0">
             <Pager page={page} pages={pages} href={href} />
           </div>
         </div>
       ) : (
         <Panel className="mt-4">
-          <ResourceTable items={shown} total={sorted.length} view={view} />
+          <ResourceTable items={shown} total={sorted.length} view={view} filter={{ q, kind, category, status }} />
           <Pager page={page} pages={pages} href={href} />
         </Panel>
       )}

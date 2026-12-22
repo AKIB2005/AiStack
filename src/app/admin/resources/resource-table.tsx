@@ -9,10 +9,10 @@ import { KINDS, getKind } from "@/content/taxonomy";
 import type { Kind } from "@/content/types";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { cn } from "@/lib/utils";
-import { moveToBin, setHidden, type ActionResult } from "../actions";
+import { bulkByFilter, moveToBin, setHidden, type ActionResult } from "../actions";
 import { Badge, Btn, Select } from "../_components/fields";
 import { Empty } from "../_components/ui";
-import type { AdminItem } from "./data";
+import type { AdminItem, ResourceFilter } from "./data";
 import { EditDetailsDialog } from "./edit-details";
 import { AdminCard } from "./admin-card";
 
@@ -141,26 +141,36 @@ export function ResourceFilters({ counts }: { counts: Record<string, number> }) 
 
 const key = (i: { kind: Kind; slug: string }) => `${i.kind}/${i.slug}`;
 
-export function ResourceTable({ items, total, view = "grid" }: { items: AdminItem[]; total: number; view?: "grid" | "list" }) {
+export function ResourceTable({ items, total, view = "grid", filter }: { items: AdminItem[]; total: number; view?: "grid" | "list"; filter: ResourceFilter }) {
   const router = useRouter();
   const [selected, setSelected] = useState<Set<string>>(new Set());
+  /** True when the admin chose "Select all N results": bulk actions then cover every page of the current filters. */
+  const [allMatching, setAllMatching] = useState(false);
   const [editing, setEditing] = useState<AdminItem | null>(null);
   const [pending, start] = useTransition();
   const allOnPage = items.length > 0 && items.every((i) => selected.has(key(i)));
 
-  const toggle = (k: string) =>
+  const clear = () => {
+    setSelected(new Set());
+    setAllMatching(false);
+  };
+  const count = allMatching ? total : selected.size;
+
+  const toggle = (k: string) => {
+    setAllMatching(false);
     setSelected((s) => {
       const n = new Set(s);
       if (n.has(k)) n.delete(k);
       else n.add(k);
       return n;
     });
+  };
 
   const bulk = (hidden: boolean) =>
     start(async () => {
       const refs = items.filter((i) => selected.has(key(i))).map(({ kind, slug }) => ({ kind, slug }));
-      if (report(await setHidden(refs, hidden))) {
-        setSelected(new Set());
+      if (report(await (allMatching ? bulkByFilter(filter, hidden ? "hide" : "show") : setHidden(refs, hidden)))) {
+        clear();
         router.refresh();
       }
     });
@@ -173,23 +183,27 @@ export function ResourceTable({ items, total, view = "grid" }: { items: AdminIte
   /** Deleting moves the item to the recycle bin, where it can be restored or deleted for good. */
   const remove = (i: AdminItem) => act(() => moveToBin([{ kind: i.kind, slug: i.slug }]));
 
-  const bulkDelete = () =>
+  const bulkDelete = () => {
+    if (count > 20 && !confirm(`Move ${count.toLocaleString("en-US")} items to the recycle bin? You can restore them from there.`)) return;
     start(async () => {
       const refs = items.filter((i) => selected.has(key(i))).map(({ kind, slug }) => ({ kind, slug }));
-      if (report(await moveToBin(refs))) {
-        setSelected(new Set());
+      if (report(await (allMatching ? bulkByFilter(filter, "bin") : moveToBin(refs)))) {
+        clear();
         router.refresh();
       }
     });
+  };
 
   if (!items.length) return <Empty>No resources match these filters.</Empty>;
 
   return (
     <>
       <div className={cn("flex min-h-12 items-center justify-between gap-3 text-sm", view === "grid" ? "mb-1" : "border-b border-line px-4 py-2")}>
-        {selected.size ? (
+        {count ? (
           <div className="flex flex-wrap items-center gap-2">
-            <span className="font-semibold">{selected.size} selected</span>
+            <span className="font-semibold">
+              {count.toLocaleString("en-US")} selected{allMatching && total > items.length ? " (all results)" : ""}
+            </span>
             <Btn disabled={pending} onClick={() => bulk(true)}>
               <EyeOff className="size-4" /> Hide
             </Btn>
@@ -199,16 +213,21 @@ export function ResourceTable({ items, total, view = "grid" }: { items: AdminIte
             <Btn variant="danger" disabled={pending} onClick={bulkDelete}>
               <Trash2 className="size-4" /> Delete
             </Btn>
-            <Btn variant="ghost" onClick={() => setSelected(new Set())}>
+            <Btn variant="ghost" onClick={clear}>
               Clear
             </Btn>
+            {allOnPage && !allMatching && total > items.length && (
+              <button type="button" onClick={() => setAllMatching(true)} className="text-sm font-semibold text-brand hover:underline">
+                Select all {total.toLocaleString("en-US")} results
+              </button>
+            )}
           </div>
         ) : (
           <span className="text-dim">{total.toLocaleString("en-US")} {total === 1 ? "result" : "results"}</span>
         )}
         {view === "grid" && (
           <label className="flex cursor-pointer items-center gap-2 text-dim">
-            <input type="checkbox" checked={allOnPage} onChange={() => setSelected(allOnPage ? new Set() : new Set(items.map(key)))} className="size-4" />
+            <input type="checkbox" checked={allOnPage} onChange={() => (allOnPage ? clear() : setSelected(new Set(items.map(key))))} className="size-4" />
             Select page
           </label>
         )}
@@ -238,7 +257,7 @@ export function ResourceTable({ items, total, view = "grid" }: { items: AdminIte
                   type="checkbox"
                   aria-label="Select all on this page"
                   checked={allOnPage}
-                  onChange={() => setSelected(allOnPage ? new Set() : new Set(items.map(key)))}
+                  onChange={() => (allOnPage ? clear() : setSelected(new Set(items.map(key))))}
                   className="size-4 accent-[var(--color-brand)]"
                 />
               </th>

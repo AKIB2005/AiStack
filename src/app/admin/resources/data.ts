@@ -107,6 +107,27 @@ export function matchesStatus(i: AdminItem, status: string) {
   }
 }
 
+export interface ResourceFilter {
+  q?: string;
+  kind?: string;
+  category?: string;
+  status?: string;
+}
+
+/** The resources page's filters, shared with bulk actions so "all results" means exactly what the admin sees. */
+export function filterAdminItems(items: AdminItem[], f: ResourceFilter): AdminItem[] {
+  const q = (f.q ?? "").trim().toLowerCase();
+  const status = f.status || "all";
+  return items.filter(
+    (i) =>
+      !i.deletedAt &&
+      (!f.kind || i.kind === f.kind) &&
+      (!f.category || i.category === f.category) &&
+      matchesStatus(i, status) &&
+      (!q || `${i.title} ${i.slug} ${i.summary} ${i.tags.join(" ")}`.toLowerCase().includes(q)),
+  );
+}
+
 /** The raw admin-added row for the edit form. */
 export async function customRow(kind: Kind, slug: string): Promise<CustomRow | undefined> {
   return (

@@ -8,6 +8,7 @@ import { auth } from "@/lib/auth";
 import { pool } from "@/lib/db-pool";
 import { assertAdmin } from "@/lib/admin";
 import { CATALOG_TAG, STATIC_BY_KIND } from "@/content/catalog";
+import { adminCatalog, filterAdminItems, type ResourceFilter } from "./resources/data";
 import { getKind, KIND_IDS, type Kind } from "@/content";
 
 export type ActionResult = { ok: true; message?: string } | { ok: false; error: string };
@@ -59,18 +60,8 @@ async function customExists(kind: Kind, slug: string) {
 export async function setHidden(items: { kind: Kind; slug: string }[], hidden: boolean): Promise<ActionResult> {
   return run(async () => {
     const admin = await assertAdmin();
-    const refs = z.array(Ref).min(1).max(500).parse(items);
-    for (const { kind, slug } of refs) {
-      if (await customExists(kind, slug)) {
-        await pool.query(`update custom_resource set published = $3, updated_at = now() where kind = $1 and slug = $2`, [kind, slug, !hidden]);
-      } else if (repoItem(kind, slug)) {
-        await pool.query(
-          `insert into resource_override (kind, slug, hidden, updated_by) values ($1, $2, $3, $4)
-           on conflict (kind, slug) do update set hidden = excluded.hidden, updated_by = excluded.updated_by, updated_at = now()`,
-          [kind, slug, hidden, admin.id],
-        );
-      }
-    }
+    const refs = z.array(Ref).min(1).max(10_000).parse(items);
+    await applyHidden(refs, hidden, admin.id);
     updateTag(CATALOG_TAG);
     await warm(refs);
     return `${refs.length} item${refs.length === 1 ? "" : "s"} ${hidden ? "hidden" : "visible again"}.`;
@@ -203,23 +194,52 @@ export async function saveCustom(input: CustomInput, mode: "create" | "update"):
 
 /* ---------- Recycle bin ---------- */
 
-const Refs = z.array(Ref).min(1).max(500);
+const Refs = z.array(Ref).min(1).max(10_000);
+const cols = (refs: { kind: Kind; slug: string }[]) => [refs.map((r) => r.kind), refs.map((r) => r.slug)];
+
+/** Hide or show many items in two queries: admin-added rows are (un)published, repo items get an override. */
+async function applyHidden(refs: { kind: Kind; slug: string }[], hidden: boolean, adminId: string) {
+  const [kinds, slugs] = cols(refs);
+  await pool.query(
+    `update custom_resource c set published = $3, updated_at = now()
+     from unnest($1::text[], $2::text[]) as t(kind, slug) where c.kind = t.kind and c.slug = t.slug`,
+    [kinds, slugs, !hidden],
+  );
+  const repo = refs.filter((r) => repoItem(r.kind, r.slug));
+  if (repo.length) {
+    const [rk, rs] = cols(repo);
+    await pool.query(
+      `insert into resource_override (kind, slug, hidden, updated_by) select k, s, $3, $4 from unnest($1::text[], $2::text[]) as t(k, s)
+       on conflict (kind, slug) do update set hidden = excluded.hidden, updated_by = excluded.updated_by, updated_at = now()`,
+      [rk, rs, hidden, adminId],
+    );
+  }
+}
+
+/** Put many items in the recycle bin in one query. */
+async function applyBin(refs: { kind: Kind; slug: string }[], adminId: string) {
+  const [kinds, slugs] = cols(refs);
+  await pool.query(
+    `insert into resource_override (kind, slug, deleted_at, updated_by) select k, s, now(), $3 from unnest($1::text[], $2::text[]) as t(k, s)
+     on conflict (kind, slug) do update set deleted_at = now(), updated_by = excluded.updated_by, updated_at = now()`,
+    [kinds, slugs, adminId],
+  );
+}
 const plural = (n: number) => `${n} item${n === 1 ? "" : "s"}`;
 
 /** Move items to the recycle bin: off every page, search, MCP and install URL, restorable from the bin. */
 export async function moveToBin(items: { kind: Kind; slug: string }[]): Promise<ActionResult> {
   return run(async () => {
     const admin = await assertAdmin();
-    const refs = [];
-    for (const r of Refs.parse(items)) if (repoItem(r.kind, r.slug) || (await customExists(r.kind, r.slug))) refs.push(r);
+    const asked = Refs.parse(items);
+    const custom = await pool.query<{ kind: string; slug: string }>(
+      `select kind, slug from custom_resource where (kind, slug) in (select * from unnest($1::text[], $2::text[]))`,
+      cols(asked),
+    );
+    const customKeys = new Set(custom.rows.map((r) => `${r.kind}/${r.slug}`));
+    const refs = asked.filter((r) => repoItem(r.kind, r.slug) || customKeys.has(`${r.kind}/${r.slug}`));
     if (!refs.length) throw new Error("Those items no longer exist.");
-    for (const { kind, slug } of refs) {
-      await pool.query(
-        `insert into resource_override (kind, slug, deleted_at, updated_by) values ($1, $2, now(), $3)
-         on conflict (kind, slug) do update set deleted_at = now(), updated_by = excluded.updated_by, updated_at = now()`,
-        [kind, slug, admin.id],
-      );
-    }
+    await applyBin(refs, admin.id);
     updateTag(CATALOG_TAG);
     await warm(refs);
     return `${plural(refs.length)} moved to the recycle bin.`;
@@ -231,9 +251,11 @@ export async function restoreFromBin(items: { kind: Kind; slug: string }[]): Pro
   return run(async () => {
     await assertAdmin();
     const refs = Refs.parse(items);
-    for (const { kind, slug } of refs) {
-      await pool.query(`update resource_override set deleted_at = null, updated_at = now() where kind = $1 and slug = $2 and not purged`, [kind, slug]);
-    }
+    await pool.query(
+      `update resource_override o set deleted_at = null, updated_at = now()
+       from unnest($1::text[], $2::text[]) as t(kind, slug) where o.kind = t.kind and o.slug = t.slug and not o.purged`,
+      cols(refs),
+    );
     updateTag(CATALOG_TAG);
     await warm(refs);
     return `${plural(refs.length)} restored.`;
@@ -297,6 +319,24 @@ export async function emptyBin(): Promise<ActionResult> {
     await purge(inBin);
     updateTag(CATALOG_TAG);
     return `Recycle bin emptied: ${plural(inBin.length)} deleted for good.`;
+  });
+}
+
+/**
+ * Act on every resource matching the resources page's filters (all pages, not just the visible one).
+ * The filter is re-applied on the server, so it covers exactly what the admin was looking at.
+ */
+export async function bulkByFilter(filter: ResourceFilter, op: "bin" | "hide" | "show"): Promise<ActionResult> {
+  return run(async () => {
+    const admin = await assertAdmin();
+    const f = z.object({ q: z.string().max(200).optional(), kind: z.string().max(40).optional(), category: z.string().max(80).optional(), status: z.string().max(20).optional() }).parse(filter);
+    const refs = filterAdminItems(await adminCatalog(), f).map(({ kind, slug }) => ({ kind, slug }));
+    if (!refs.length) throw new Error("Nothing matches these filters.");
+    if (op === "bin") await applyBin(refs, admin.id);
+    else await applyHidden(refs, op === "hide", admin.id);
+    updateTag(CATALOG_TAG);
+    const n = `${refs.length.toLocaleString("en-US")} item${refs.length === 1 ? "" : "s"}`;
+    return op === "bin" ? `${n} moved to the recycle bin.` : op === "hide" ? `${n} hidden.` : `${n} visible again.`;
   });
 }
 
