@@ -1,6 +1,7 @@
 import type { Origin, SkillResource } from "./types";
 import { PACKS } from "./packs.generated";
 import { LINKED_SKILLS } from "./linked-skills";
+import { repoInstall } from "./skills-repo";
 
 /* ------------------------------------------------------------------ */
 /* Anthropic's example skills: linked, installed from their repo.      */
@@ -58,7 +59,7 @@ const own = (x: Omit<SkillResource, "kind" | "source" | "author" | "install">): 
   kind: "skills",
   source: "aistack",
   author: "AiStack",
-  install: `mkdir -p .claude/skills/${x.slug} && curl -fsSL {{SITE}}/raw/skills/${x.slug} -o .claude/skills/${x.slug}/SKILL.md`,
+  install: repoInstall(x.slug) ?? `mkdir -p .claude/skills/${x.slug} && curl -fsSL {{SITE}}/raw/skills/${x.slug} -o .claude/skills/${x.slug}/SKILL.md`,
   ...x,
 });
 
@@ -243,7 +244,7 @@ const PACK_SKILLS: SkillResource[] = (PACKS.skills as PackSkill[]).map((x) => {
     origin: x.origin,
     url,
     repoUrl: url,
-    install: `npx skills add ${repo} --skill ${x.origin.name ?? x.slug}`,
+    install: repoInstall(x.slug) ?? `npx skills add ${repo} --skill ${x.origin.name ?? x.slug}`,
   };
 });
 

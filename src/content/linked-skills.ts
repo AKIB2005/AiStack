@@ -1,5 +1,6 @@
 import type { SkillResource } from "./types";
 import { skillMedia } from "./skill-media";
+import { repoInstall } from "./skills-repo";
 
 /**
  * Motion skills we list but don't host: the page links to the skill's GitHub
@@ -539,6 +540,6 @@ export const LINKED_SKILLS: SkillResource[] = LINKED.map((x) => {
     url,
     repoUrl: url,
     ...skillMedia(x.slug),
-    install: x.install ?? (x.plugin ? `# Claude Code\n${x.plugin.join("\n")}\n\n# Any other agent\n${generic}` : generic),
+    install: repoInstall(x.slug) ?? x.install ?? (x.plugin ? `# Claude Code\n${x.plugin.join("\n")}\n\n# Any other agent\n${generic}` : generic),
   };
 });
