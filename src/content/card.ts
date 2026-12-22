@@ -27,7 +27,7 @@ export interface CardData {
 export type CardPreview =
   | { type: "live" }
   | { type: "html"; page?: boolean }
-  | { type: "video"; src: string }
+  | { type: "video"; src: string; poster?: string }
   | { type: "text"; label: string; body: string; mono: boolean };
 
 /** Drop YAML frontmatter and leading blank lines so previews start with real content. */
@@ -44,7 +44,7 @@ function previewFor(r: Resource): CardPreview {
     case "prompts":
       return { type: "text", label: "Prompt", body: clip(r.prompt), mono: false };
     case "skills":
-      if (r.video) return { type: "video", src: r.video };
+      if (r.video) return { type: "video", src: r.video, poster: r.poster };
       return r.skillMd
         ? { type: "text", label: "SKILL.md", body: clip(stripFrontmatter(r.skillMd)), mono: true }
         : { type: "text", label: "Install", body: clip(withSite(r.install)), mono: true };

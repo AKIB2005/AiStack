@@ -106,8 +106,12 @@ export interface SkillResource extends Base {
   /** Other text files in the skill folder. */
   files?: { path: string; bytes?: number }[];
   author: string;
-  /** Sample video showing the skill in use, served from /public (e.g. /skill-videos/<slug>.webm). */
+  /** Demo video made with the skill: a short silent loop for cards. */
   video?: string;
+  /** The full demo video with sound, for the skill page. */
+  videoFull?: string;
+  /** Still frame shown before a video plays. */
+  poster?: string;
   /** Link to the skill's folder on GitHub, shown as its reference. */
   repoUrl?: string;
 }
