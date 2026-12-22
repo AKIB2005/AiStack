@@ -15,6 +15,11 @@ import components_12 from "@/content/data/components/motion.json";
 import components_13 from "@/content/data/components/sections.json";
 import components_14 from "@/content/data/components/smooth.json";
 import components_15 from "@/content/data/components/studio.json";
+import components_16 from "@/content/data/components/web-daisy.json";
+import components_17 from "@/content/data/components/web-flex.json";
+import components_18 from "@/content/data/components/web-mamba.json";
+import components_19 from "@/content/data/components/web-meraki.json";
+import components_20 from "@/content/data/components/web-pines.json";
 import prompts_0 from "@/content/data/prompts/commands.json";
 import prompts_1 from "@/content/data/prompts/library.json";
 import prompts_2 from "@/content/data/prompts/patterns.json";
@@ -37,7 +42,7 @@ import rules_2 from "@/content/data/rules/mdc-rules.json";
 import rules_3 from "@/content/data/rules/playbook.json";
 
 export const PACKS = {
-  components: [...(components_0 as unknown[]), ...(components_1 as unknown[]), ...(components_2 as unknown[]), ...(components_3 as unknown[]), ...(components_4 as unknown[]), ...(components_5 as unknown[]), ...(components_6 as unknown[]), ...(components_7 as unknown[]), ...(components_8 as unknown[]), ...(components_9 as unknown[]), ...(components_10 as unknown[]), ...(components_11 as unknown[]), ...(components_12 as unknown[]), ...(components_13 as unknown[]), ...(components_14 as unknown[]), ...(components_15 as unknown[])],
+  components: [...(components_0 as unknown[]), ...(components_1 as unknown[]), ...(components_2 as unknown[]), ...(components_3 as unknown[]), ...(components_4 as unknown[]), ...(components_5 as unknown[]), ...(components_6 as unknown[]), ...(components_7 as unknown[]), ...(components_8 as unknown[]), ...(components_9 as unknown[]), ...(components_10 as unknown[]), ...(components_11 as unknown[]), ...(components_12 as unknown[]), ...(components_13 as unknown[]), ...(components_14 as unknown[]), ...(components_15 as unknown[]), ...(components_16 as unknown[]), ...(components_17 as unknown[]), ...(components_18 as unknown[]), ...(components_19 as unknown[]), ...(components_20 as unknown[])],
   prompts: [...(prompts_0 as unknown[]), ...(prompts_1 as unknown[]), ...(prompts_2 as unknown[])],
   skills: [...(skills_0 as unknown[]), ...(skills_1 as unknown[]), ...(skills_2 as unknown[]), ...(skills_3 as unknown[]), ...(skills_4 as unknown[]), ...(skills_5 as unknown[])],
   agents: [...(agents_0 as unknown[]), ...(agents_1 as unknown[]), ...(agents_2 as unknown[]), ...(agents_3 as unknown[]), ...(agents_4 as unknown[]), ...(agents_5 as unknown[]), ...(agents_6 as unknown[])],
