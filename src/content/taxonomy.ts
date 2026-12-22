@@ -69,6 +69,9 @@ export const KINDS: KindInfo[] = [
     icon: "GraduationCap",
     categories: [
       { id: "motion", name: "Motion & Video", icon: "Clapperboard", description: "Animation, motion design and video made with code." },
+      { id: "3d-cad", name: "3D, CAD & Architecture", icon: "Box", description: "Blender, CAD, three.js scenes and turning plans into 3D models." },
+      { id: "sound", name: "Sound & Music", icon: "Music", description: "Voiceover, sound effects, music writing and mixing." },
+      { id: "animation", name: "Animation", icon: "WandSparkles", description: "Web animation, motion design principles and pixel effects." },
       { id: "frontend-design", name: "Frontend & Design", icon: "PenTool", description: "Visual design, UI building and component libraries." },
       { id: "development", name: "Development", icon: "Code", description: "Coding workflows, APIs, MCP servers and conventions." },
       { id: "testing-qa", name: "Testing & QA", icon: "ShieldCheck", description: "Browser testing, audits and review checklists." },
