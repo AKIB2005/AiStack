@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Add, fix or suggest a skill
+    url: https://github.com/Sandipxg/aistack-skills/issues/new/choose
+    about: Skills and the skill installer live in the aistack-skills repository
+  - name: Report a security problem
+    url: https://github.com/Sandipxg/aistack/security/advisories/new
+    about: Please report these privately, not in a public issue

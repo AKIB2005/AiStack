@@ -2,6 +2,21 @@
 
 **The UI stack your AI agent can actually use.** A catalog of 7,400+ items: React components, copy-ready prompts, Claude skills, subagents and agent rules, sorted into clear categories. Every item installs with one command, and agents can search and install everything through AiStack's own MCP server.
 
+**[Live site](https://aistack-eight.vercel.app)** · **[Good first issues](https://github.com/Sandipxg/aistack/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)** · **[Contributing guide](CONTRIBUTING.md)**
+
+[![CI](https://github.com/Sandipxg/aistack/actions/workflows/ci.yml/badge.svg)](https://github.com/Sandipxg/aistack/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
+
+## Which repository do I need?
+
+| I want to… | Repository |
+|---|---|
+| Change the website: design, pages, search, components, prompts, subagents, rules | **aistack** (this one) |
+| Add or fix a skill, or change the skill installer | [aistack-skills](https://github.com/Sandipxg/aistack-skills) |
+
+You can run the site without any keys or database: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## What's inside
 
 | Kind | Items | Notes |
@@ -18,7 +33,7 @@ Categories for every kind live in `src/content/taxonomy.ts`.
 
 - **Sign-in:** Better Auth with Google and GitHub only (`src/lib/auth.ts`). The website requires sign-in; `src/proxy.ts` sends signed-out visitors to `/login`. Public: the landing page, `/login`, the auth API, and machine endpoints used by installs and agents (`/api/mcp`, `/r/*`, `/raw/*`, `/preview/*`, `/og/*`, `/llms.txt`). Link-preview crawlers can read item pages so shared links unfurl.
 - **Database:** Neon Postgres. Tables are in `db/schema.sql` (Better Auth tables, `saved_item`, `item_like`). Saves and likes use Orchid ORM (`src/lib/db.ts`) through `/api/saves` and `/api/likes`; `/api/me` returns the user's own, `/api/engagement` the real totals shown on cards (hidden while zero).
-- **Environment:** see `.env.example`. On Vercel: `DATABASE_URL`, `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, `GOOGLE_CLIENT_ID/SECRET`, `GITHUB_CLIENT_ID/SECRET`.
+- **Environment:** see `.env.example`. On Vercel: `DATABASE_URL`, `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, `GOOGLE_CLIENT_ID/SECRET`, `GITHUB_CLIENT_ID/SECRET`, `ADMIN_EMAIL`, `ADMIN_PIN`.
 
 ## Admin panel
 
@@ -53,6 +68,8 @@ There is one admin account; the panel has no way to promote others. After signin
 pnpm install
 pnpm dev        # http://localhost:3000
 ```
+
+Open `/login` and click **Continue without signing in (development only)**. This works only in `pnpm dev` and only without a `DATABASE_URL`; the live site always requires sign-in.
 
 Other scripts: `pnpm build`, `pnpm lint`, `pnpm typecheck`. Set `NEXT_PUBLIC_SITE_URL` to the public URL in production; install commands and the MCP URL are built from it.
 

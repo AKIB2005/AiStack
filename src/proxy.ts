@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { getSessionCookie } from "better-auth/cookies";
 import { auth } from "@/lib/auth";
 import { isAdminUser } from "@/lib/admin-identity";
+import { DEV_PREVIEW } from "@/lib/dev-preview";
 
 /**
  * Access rules for the whole site.
@@ -84,7 +85,7 @@ export async function proxy(request: NextRequest) {
     }
   }
 
-  if (signedIn) return NextResponse.next();
+  if (signedIn || DEV_PREVIEW) return NextResponse.next();
 
   // Signed-out request for an item page: show the public teaser instead.
   const parts = pathname.split("/").filter(Boolean);
