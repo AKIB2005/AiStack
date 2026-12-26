@@ -1,7 +1,7 @@
 import { betterAuth } from "better-auth";
 import { nextCookies } from "better-auth/next-js";
 import { admin } from "better-auth/plugins";
-import { APIError } from "better-auth/api";
+import { APIError, createAuthMiddleware } from "better-auth/api";
 import { pool } from "./db-pool";
 import { adminEmail, isAdminEmail } from "./admin-identity";
 
@@ -62,6 +62,14 @@ export const auth = betterAuth({
         },
       },
     },
+  },
+  // The admin plugin also serves its actions at /api/auth/admin/*, where only the session is checked, not the
+  // admin PIN. Nothing on the site calls those URLs, so they answer 404 to every web request (ctx.request is only
+  // set for those). The panel's server actions call auth.api directly, after assertAdmin() has checked the PIN.
+  hooks: {
+    before: createAuthMiddleware(async (ctx) => {
+      if (ctx.request && ctx.path.startsWith("/admin/")) throw new APIError("NOT_FOUND");
+    }),
   },
   trustedOrigins: process.env.VERCEL_URL ? [`https://${process.env.VERCEL_URL}`] : [],
   // Admin plugin: user roles, bans, session revocation and impersonation for /admin.

@@ -8,14 +8,53 @@
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
-## Which repository do I need?
+## Two repositories, one project
 
-| I want to… | Repository |
+AiStack is split in two. **aistack** is the website: it shows the catalog. **aistack-skills** is the storage: it holds the skill files people install.
+
+```mermaid
+flowchart LR
+  O[(Original skill repositories)] -->|copied weekly| K
+  subgraph K [aistack-skills]
+    F[skills/ and install.sh]
+  end
+  subgraph W [aistack]
+    S[Website, search and MCP server]
+  end
+  S -->|shows the install command| U[You or your agent]
+  U -->|runs it| F
+  F -->|skill files| P[Your project's .claude/skills]
+```
+
+### What lives where
+
+| Thing | Repository |
 |---|---|
-| Change the website: design, pages, search, components, prompts, subagents, rules | **aistack** (this one) |
-| Add or fix a skill, or change the skill installer | [aistack-skills](https://github.com/Sandipxg/aistack-skills) |
+| Skill files (`SKILL.md`, scripts, references) | [aistack-skills](https://github.com/Sandipxg/aistack-skills), in `skills/` |
+| Skill installer (`install.sh`) and the weekly sync | [aistack-skills](https://github.com/Sandipxg/aistack-skills) |
+| Skill sources, licences and credits | [aistack-skills](https://github.com/Sandipxg/aistack-skills), in `manifest.json` and `CREDITS.md` |
+| Website pages, design, search, sign-in, admin panel, MCP server | **aistack** (this one), in `src/` |
+| A skill's listing on the website: title, summary, category, tags | **aistack** (this one), in `src/content/` |
+| Components, prompts, subagents and rules | **aistack** (this one), in `src/content/` and `src/registry/` |
 
-You can run the site without any keys or database: see [CONTRIBUTING.md](CONTRIBUTING.md).
+### How they are connected
+
+- **By skill id.** `conventional-commits` is a folder in aistack-skills and the page `/skills/conventional-commits` on the website.
+- **By the install command.** The website shows a command that runs `install.sh` from aistack-skills. No skill files pass through the website.
+- **By a list of ids.** `src/content/skills-repo.ts` in aistack lists the skills that install from aistack-skills. **It is updated by hand**, so a new skill needs a change in both repositories.
+
+### Common changes
+
+| I want to… | Change |
+|---|---|
+| Add a skill | 1. Add it in [aistack-skills](https://github.com/Sandipxg/aistack-skills) ([guide](https://github.com/Sandipxg/aistack-skills/blob/main/docs/Adding-a-skill.md)). 2. List it in this repository: add its id to `src/content/skills-repo.ts` and its title, summary and category to `src/content/linked-skills.ts` |
+| Fix a copied skill | Its original repository; the weekly sync brings the fix here through aistack-skills |
+| Fix one of AiStack's own four skills | `skills/aistack/` in aistack-skills, and the text shown on its page in `src/content/skills.ts` in aistack |
+| Fix a skill's title, summary or category on the website | aistack only |
+| Change the website, or a component, prompt, subagent or rule | aistack only |
+| Change how skills are installed | aistack-skills only |
+
+**New here?** You can run the site without any keys or database: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## What's inside
 
@@ -23,7 +62,7 @@ You can run the site without any keys or database: see [CONTRIBUTING.md](CONTRIB
 |---|---|---|
 | Components | 3,273 | 936 React components with live previews, docs and our own shadcn registry (including charts, dashboards, app blocks and AI agent UI); 2,337 pure HTML/CSS elements and page sections |
 | Prompts | 1,955 | Coding prompts, slash commands, reusable thinking patterns and a large general library (writing, business, education, ...) |
-| Claude Skills | 1,069 | Hosted in full (SKILL.md + scripts/references), installable with one command. Extra files are served from `skill-files/`, generated at build time |
+| Claude Skills | 1,024 | Listed here; the files of 1,014 of them are in [aistack-skills](https://github.com/Sandipxg/aistack-skills), and the other 10 link to their original project |
 | Subagents | 570 | Claude Code agent files for `.claude/agents/` |
 | Agent Rules | 704 | CLAUDE.md / AGENTS.md style rules, Cursor rules and Copilot instructions by stack |
 
@@ -60,7 +99,7 @@ How it works:
 update "user" set "role" = 'admin' where id = '<user id>';
 ```
 
-There is one admin account; the panel has no way to promote others. After signing in, the panel also asks for a PIN (env `ADMIN_PIN`, set on Vercel as a sensitive variable). A correct PIN unlocks it for 12 hours on that browser; five wrong tries lock it for 15 minutes. The panel stays locked when `ADMIN_PIN` is not set.
+There is one admin account; the panel has no way to promote others. After signing in, the panel also asks for a PIN (env `ADMIN_PIN`, set on Vercel as a sensitive variable). A correct PIN unlocks it for 12 hours on that browser; five wrong tries lock it for 15 minutes. The panel stays locked when `ADMIN_PIN` is not set. The admin plugin's own web API (`/api/auth/admin/*`) is switched off, because it checks only the session and not the PIN.
 
 ## Run it
 
@@ -83,7 +122,7 @@ Stack: Next.js 16 (App Router, Cache Components), React 19, TypeScript (strict),
   ```
 - **shadcn registry** for AiStack components: `npx shadcn@latest add https://<your-domain>/r/<name>.json`
 - **llms.txt**: `/llms.txt` states the usage policy for AI systems (no scraping, no training) and how agents may connect.
-- **Raw skills**: `/raw/skills/<slug>` serves each AiStack SKILL.md.
+- **Raw skills**: `/raw/skills/<slug>` serves the SKILL.md of AiStack's own skills. Every other skill installs from aistack-skills.
 
 ## Project structure
 
