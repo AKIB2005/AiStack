@@ -102,5 +102,5 @@
     "node": ">=22.18"
   },
   "license": "MIT",
-  "description": "AiStack: components, prompts, Claude skills, subagents and agent rules for AI agents."
+  "description": "AiStack: components, prompts, subagents and agent rules for AI agents."
 }

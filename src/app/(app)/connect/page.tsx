@@ -14,17 +14,17 @@ export const metadata: Metadata = {
 };
 
 const TOOLS = [
-  { name: "search", icon: Search, desc: "Find components, prompts, skills, subagents and rules by keyword.", example: 'search("approval card")' },
+  { name: "search", icon: Search, desc: "Find components, prompts, subagents and rules by keyword.", example: 'search("approval card")' },
   { name: "list_categories", icon: ListTree, desc: "Every type and category, with item counts.", example: 'list_categories("components")' },
-  { name: "list_resources", icon: Boxes, desc: "Everything in one type or category.", example: 'list_resources("skills", "workflow")' },
+  { name: "list_resources", icon: Boxes, desc: "Everything in one type or category.", example: 'list_resources("agents", "quality-security")' },
   { name: "get_resource", icon: FileText, desc: "Full details: summary, files, install command or prompt text.", example: 'get_resource("agents", "code-reviewer")' },
-  { name: "get_install_command", icon: Package, desc: "The exact command for a component, skill, subagent or rules file.", example: 'get_install_command("components", "approval-card")' },
+  { name: "get_install_command", icon: Package, desc: "The exact command for a component, subagent or rules file.", example: 'get_install_command("components", "approval-card")' },
   { name: "get_prompt", icon: Terminal, desc: "The full text of a prompt and its placeholders.", example: 'get_prompt("root-cause-first")' },
 ];
 
 const TRY = [
   "Find an approval card on AiStack and add it to my deploy page, wired to our mutation.",
-  "Install the test-driven-development skill from AiStack into this project.",
+  "Install the code-reviewer subagent from AiStack into this project.",
   "Get AiStack's Next.js rules and turn them into a CLAUDE.md for this repo.",
   "Show me AiStack components for an AI chat interface and install the best composer.",
 ];

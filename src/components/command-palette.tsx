@@ -13,7 +13,6 @@ import { cn } from "@/lib/utils";
 const KIND_STYLE: Record<Kind, string> = {
   components: "bg-blue-500/10 text-blue-600 dark:text-blue-400",
   prompts: "bg-amber-500/10 text-amber-600 dark:text-amber-400",
-  skills: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
   agents: "bg-violet-500/10 text-violet-600 dark:text-violet-400",
   rules: "bg-rose-500/10 text-rose-600 dark:text-rose-400",
 };
@@ -142,7 +141,7 @@ export function CommandPalette() {
         className="hidden h-10 w-full items-center gap-2.5 rounded-xl border border-line bg-surface-2/70 px-3.5 text-sm text-subtle shadow-sm transition hover:border-subtle hover:bg-surface md:flex"
       >
         <Search className="size-4" />
-        <span className="flex-1 text-left">Search components, prompts, skills, agents…</span>
+        <span className="flex-1 text-left">Search components, prompts, agents, rules…</span>
         <kbd className="rounded-md border border-line bg-surface px-1.5 py-0.5 font-mono text-[11px]">⌘K</kbd>
       </button>
 
@@ -222,7 +221,7 @@ export function CommandPalette() {
                 {!index && <p className="p-8 text-center text-sm text-dim">Loading the catalog…</p>}
                 {index && !terms.length && (
                   <div className="p-6 text-center">
-                    <p className="text-sm font-medium">Search 7,400+ components, prompts, skills, subagents and rules</p>
+                    <p className="text-sm font-medium">Search 7,400+ components, prompts, subagents and rules</p>
                     <div className="mt-3 flex flex-wrap justify-center gap-1.5">
                       {["approval card", "marquee", "code review", "next.js", "typescript", "loader"].map((s) => (
                         <button

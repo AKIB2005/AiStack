@@ -17,14 +17,13 @@ import { DEV_PREVIEW } from "@/lib/dev-preview";
  *
  * The cookie check here is optimistic; API routes verify the session itself.
  */
-const KINDS = new Set(["components", "prompts", "skills", "agents", "rules"]);
+const KINDS = new Set(["components", "prompts", "agents", "rules"]);
 const ALWAYS_PUBLIC = ["/api/auth/", "/og", "/p/", "/terms", "/robots.txt", "/sitemap.xml", "/llms.txt", "/ai.txt", "/.well-known/"];
 const PUBLIC_PAGES = new Set(["/", "/login"]);
 /** Public machine endpoints, with requests allowed per IP per minute. */
 const RATE_LIMITED: [prefix: string, perMinute: number][] = [
   ["/api/mcp", 60],
   ["/r/", 60],
-  ["/raw/skills/", 60],
   ["/raw/agents/", 30],
   ["/raw/rules/", 30],
 ];

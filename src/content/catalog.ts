@@ -2,7 +2,6 @@ import { cacheLife, cacheTag } from "next/cache";
 import { pool } from "@/lib/db-pool";
 import { COMPONENTS } from "./components";
 import { PROMPTS } from "./prompts";
-import { SKILLS, skillInstall } from "./skills";
 import { AGENTS } from "./agents";
 import { RULES } from "./rules";
 import { KIND_IDS } from "./taxonomy";
@@ -23,7 +22,6 @@ export const CATALOG_TAG = "catalog";
 export const STATIC_BY_KIND: Record<Kind, Resource[]> = {
   components: COMPONENTS,
   prompts: PROMPTS,
-  skills: SKILLS,
   agents: AGENTS,
   rules: RULES,
 };
@@ -110,8 +108,6 @@ export function customToResource(row: CustomRow): Resource | null {
       const variables = [...new Set([...prompt.matchAll(/\{\{\s*([\w-]+)\s*\}\}/g)].map((m) => m[1]))];
       return { ...base, kind: "prompts", prompt, variables, worksWith: strList(d.worksWith) };
     }
-    case "skills":
-      return { ...base, kind: "skills", author: "AiStack", skillMd: str(d.skillMd), install: skillInstall(row.slug) };
     case "agents":
       return { ...base, kind: "agents", content: str(d.content), tools: strList(d.tools), model: str(d.model) || undefined };
     case "rules":

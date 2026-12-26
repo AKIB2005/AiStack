@@ -73,7 +73,7 @@ export default async function HomePage() {
             <ol className="mt-4 space-y-3 text-sm">
               {[
                 ["Connect the AiStack MCP server", "Your agent can search and install everything here."],
-                ["Add one skill your team needs", "Try Test-Driven Development or Systematic Debugging."],
+                ["Add one subagent your team needs", "Try a code reviewer or a security auditor."],
                 ["Drop rules into your project", "A CLAUDE.md or Cursor rules file for your stack."],
               ].map(([t, d], i) => (
                 <li key={t} className="flex gap-3">
@@ -115,7 +115,7 @@ export default async function HomePage() {
             <h2 id="fresh" className="text-lg font-bold">
               Just added
             </h2>
-            <p className="text-sm text-dim">The newest components, prompts, skills, subagents and rules.</p>
+            <p className="text-sm text-dim">The newest components, prompts, subagents and rules.</p>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
             {fresh.map((item) => (

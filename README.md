@@ -1,58 +1,12 @@
 # AiStack
 
-**The UI stack your AI agent can actually use.** A catalog of 7,400+ items: React components, copy-ready prompts, Claude skills, subagents and agent rules, sorted into clear categories. Every item installs with one command, and agents can search and install everything through AiStack's own MCP server.
+**The UI stack your AI agent can actually use.** A catalog of 7,400+ items: React components, copy-ready prompts, subagents and agent rules, sorted into clear categories. Every item installs with one command, and agents can search and install everything through AiStack's own MCP server.
 
 **[Live site](https://aistack-eight.vercel.app)** · **[Good first issues](https://github.com/Sandipxg/aistack/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)** · **[Contributing guide](CONTRIBUTING.md)**
 
 [![CI](https://github.com/Sandipxg/aistack/actions/workflows/ci.yml/badge.svg)](https://github.com/Sandipxg/aistack/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
-
-## Two repositories, one project
-
-AiStack is split in two. **aistack** is the website: it shows the catalog. **aistack-skills** is the storage: it holds the skill files people install.
-
-```mermaid
-flowchart LR
-  O[(Original skill repositories)] -->|copied weekly| K
-  subgraph K [aistack-skills]
-    F[skills/ and install.sh]
-  end
-  subgraph W [aistack]
-    S[Website, search and MCP server]
-  end
-  S -->|shows the install command| U[You or your agent]
-  U -->|runs it| F
-  F -->|skill files| P[Your project's .claude/skills]
-```
-
-### What lives where
-
-| Thing | Repository |
-|---|---|
-| Skill files (`SKILL.md`, scripts, references) | [aistack-skills](https://github.com/Sandipxg/aistack-skills), in `skills/` |
-| Skill installer (`install.sh`) and the weekly sync | [aistack-skills](https://github.com/Sandipxg/aistack-skills) |
-| Skill sources, licences and credits | [aistack-skills](https://github.com/Sandipxg/aistack-skills), in `manifest.json` and `CREDITS.md` |
-| Website pages, design, search, sign-in, admin panel, MCP server | **aistack** (this one), in `src/` |
-| A skill's listing on the website: title, summary, category, tags | **aistack** (this one), in `src/content/` |
-| Components, prompts, subagents and rules | **aistack** (this one), in `src/content/` and `src/registry/` |
-
-### How they are connected
-
-- **By skill id.** `conventional-commits` is a folder in aistack-skills and the page `/skills/conventional-commits` on the website.
-- **By the install command.** The website shows a command that runs `install.sh` from aistack-skills. No skill files pass through the website.
-- **By a list of ids.** `src/content/skills-repo.ts` in aistack lists the skills that install from aistack-skills. **It is updated by hand**, so a new skill needs a change in both repositories.
-
-### Common changes
-
-| I want to… | Change |
-|---|---|
-| Add a skill | 1. Add it in [aistack-skills](https://github.com/Sandipxg/aistack-skills) ([guide](https://github.com/Sandipxg/aistack-skills/blob/main/docs/Adding-a-skill.md)). 2. List it in this repository: add its id to `src/content/skills-repo.ts` and its title, summary and category to `src/content/linked-skills.ts` |
-| Fix a copied skill | Its original repository; the weekly sync brings the fix here through aistack-skills |
-| Fix one of AiStack's own four skills | `skills/aistack/` in aistack-skills, and the text shown on its page in `src/content/skills.ts` in aistack |
-| Fix a skill's title, summary or category on the website | aistack only |
-| Change the website, or a component, prompt, subagent or rule | aistack only |
-| Change how skills are installed | aistack-skills only |
 
 **New here?** You can run the site without any keys or database: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -62,7 +16,6 @@ flowchart LR
 |---|---|---|
 | Components | 3,273 | 936 React components with live previews, docs and our own shadcn registry (including charts, dashboards, app blocks and AI agent UI); 2,337 pure HTML/CSS elements and page sections |
 | Prompts | 1,955 | Coding prompts, slash commands, reusable thinking patterns and a large general library (writing, business, education, ...) |
-| Claude Skills | 1,024 | Listed here; the files of 1,014 of them are in [aistack-skills](https://github.com/Sandipxg/aistack-skills), and the other 10 link to their original project |
 | Subagents | 570 | Claude Code agent files for `.claude/agents/` |
 | Agent Rules | 704 | CLAUDE.md / AGENTS.md style rules, Cursor rules and Copilot instructions by stack |
 
@@ -82,7 +35,7 @@ Categories for every kind live in `src/content/taxonomy.ts`.
 |---|---|
 | Overview | Users, weekly active people, item views and copies, a 30-day trend chart, top items, newest users |
 | Resources | Every item as the same card visitors see, with its live preview. Filter (live, hidden, edited, added, featured), hide, show or delete from the card or in bulk, quick-edit title, summary, category, tags and featured flag, see where an item was imported from |
-| Add resource | Publish a prompt, skill, subagent, rule set or HTML/CSS element (with live preview) without a deploy, or save it as a draft |
+| Add resource | Publish a prompt, subagent, rule set or HTML/CSS element (with live preview) without a deploy, or save it as a draft |
 | Users | Search, filter (active, admins, banned, Google or GitHub) and sort users; ban with reason and length, sign out everywhere, end one session, delete an account, export a person's data as JSON |
 | Activity | Feed of views, copies, likes, saves and sign-ups for 24h, 7d, 30d or 90d, with top items |
 | Data | Table sizes, CSV exports (users, resources, likes, saves, activity, audit log), deleting old activity, cleaning up expired sessions |
@@ -122,7 +75,6 @@ Stack: Next.js 16 (App Router, Cache Components), React 19, TypeScript (strict),
   ```
 - **shadcn registry** for AiStack components: `npx shadcn@latest add https://<your-domain>/r/<name>.json`
 - **llms.txt**: `/llms.txt` states the usage policy for AI systems (no scraping, no training) and how agents may connect.
-- **Raw skills**: `/raw/skills/<slug>` serves the SKILL.md of AiStack's own skills. Every other skill installs from aistack-skills.
 
 ## Project structure
 
@@ -130,7 +82,7 @@ Stack: Next.js 16 (App Router, Cache Components), React 19, TypeScript (strict),
 src/
   content/
     taxonomy.ts          kinds, categories and sources (edit this to add a category)
-    components.ts, prompts.ts, skills.ts, agents.ts, rules.ts, mcp.ts
+    components.ts, prompts.ts, agents.ts, rules.ts
                          hand-written items + loaders for imported packs
     data/<kind>/<pack>.json   imported packs (one file per pack)
     docs/<slug>.md       component docs
@@ -150,7 +102,7 @@ docs/IMPORT_SPEC.md      how to import a new pack
 ## Adding content
 
 - **A whole pack:** follow [docs/IMPORT_SPEC.md](docs/IMPORT_SPEC.md). Drop the JSON in `src/content/data/<kind>/`, sources and demos in `src/registry/`, the license in `third-party/`, then run `pnpm registry` (or `pnpm dev`).
-- **Single prompt or skill by hand:** add an entry in `src/content/prompts.ts` or `src/content/skills.ts`.
+- **Single prompt by hand:** add an entry in `src/content/prompts.ts`.
 - **New category:** add it to `KINDS` in `src/content/taxonomy.ts` first.
 
 ## License and content protection

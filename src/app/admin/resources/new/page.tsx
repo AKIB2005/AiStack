@@ -13,7 +13,7 @@ export default async function NewResourcePage({ searchParams }: PageProps<"/admi
   return (
     <>
       <BackButton fallbackHref="/admin/resources" label="Resources" />
-      <PageHeader title="Add resource" description="Publish a prompt, skill, subagent, rule set or HTML/CSS element without a deploy." />
+      <PageHeader title="Add resource" description="Publish a prompt, subagent, rule set or HTML/CSS element without a deploy." />
       <ResourceForm
         mode="create"
         initial={{ kind, slug: "", title: "", summary: "", category: getKind(kind)!.categories[0].id, tags: [], featured: false, published: true, data: {} }}

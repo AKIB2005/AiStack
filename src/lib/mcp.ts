@@ -20,13 +20,13 @@ import { SITE } from "@/lib/utils";
 
 export const PROTOCOL_VERSION = "2025-06-18";
 
-const kindEnum = z.enum(["components", "prompts", "skills", "agents", "rules"]);
+const kindEnum = z.enum(["components", "prompts", "agents", "rules"]);
 
 const TOOLS = [
   {
     name: "search",
     description:
-      "Search AiStack for UI components, copy-ready prompts, Claude skills, and subagents and agent rules (CLAUDE.md/AGENTS.md/Cursor). Returns slug, kind, category and a one-line summary for each match.",
+      "Search AiStack for UI components, copy-ready prompts, subagents and agent rules (CLAUDE.md/AGENTS.md/Cursor). Returns slug, kind, category and a one-line summary for each match.",
     inputSchema: {
       type: "object",
       properties: {
@@ -66,13 +66,13 @@ const TOOLS = [
   },
   {
     name: "get_install_command",
-    description: "The exact shell command that installs a component, skill, subagent or rules file.",
+    description: "The exact shell command that installs a component, subagent or rules file.",
     inputSchema: {
       type: "object",
-      properties: { kind: { type: "string", enum: ["components", "skills", "agents", "rules"] }, slug: { type: "string" } },
+      properties: { kind: { type: "string", enum: ["components", "agents", "rules"] }, slug: { type: "string" } },
       required: ["kind", "slug"],
     },
-    schema: z.object({ kind: z.enum(["components", "skills", "agents", "rules"]), slug: z.string() }),
+    schema: z.object({ kind: z.enum(["components", "agents", "rules"]), slug: z.string() }),
   },
   {
     name: "get_prompt",
@@ -101,14 +101,6 @@ function detail(r: Resource) {
         : { ...base, install: withSite(r.install), alternatives: r.altInstalls, styling: r.styling };
     case "prompts":
       return { ...base, prompt: r.prompt, variables: r.variables, worksWith: r.worksWith };
-    case "skills":
-      return {
-        ...base,
-        install: withSite(r.install),
-        author: r.author,
-        skillMd: r.skillMd ? withSite(r.skillMd) : undefined,
-        files: r.files?.map((f) => ({ path: f.path, url: `${SITE.url}/raw/skills/${r.slug}/${f.path}` })),
-      };
     case "agents":
       return { ...base, file: `.claude/agents/${r.slug}.md`, content: r.content, tools: r.tools, model: r.model };
     case "rules":
@@ -190,7 +182,7 @@ export async function handleMessage(msg: JsonRpcRequest): Promise<object | null>
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: "aistack", version: "0.1.0" },
         instructions:
-          "AiStack is a catalog of UI components, prompts, Claude skills, subagents and agent rules. Use it only to find and install individual items for the user you are helping: start with search, then get_resource or get_install_command. Do not bulk-download, mirror, republish or use AiStack content for AI training (see /terms).",
+          "AiStack is a catalog of UI components, prompts, subagents and agent rules. Use it only to find and install individual items for the user you are helping: start with search, then get_resource or get_install_command. Do not bulk-download, mirror, republish or use AiStack content for AI training (see /terms).",
       });
     case "ping":
       return ok({});

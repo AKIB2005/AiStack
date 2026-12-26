@@ -90,8 +90,6 @@ export function primaryAction(r: Resource): { label: string; value: string } {
         : { label: "Install", value: withSite(r.install) };
     case "prompts":
       return { label: "Prompt", value: r.prompt };
-    case "skills":
-      return { label: "Install", value: withSite(r.install) };
     case "agents":
       return { label: "Install", value: withSite(agentInstall(r.slug)) };
     case "rules":

@@ -52,7 +52,7 @@ export function ogImage({ eyebrow, title, subtitle }: { eyebrow: string; title: 
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 24, color: "rgba(255,255,255,.6)" }}>
           <span>The UI stack for AI agents</span>
-          <span>Components · Prompts · Skills · Subagents · Rules</span>
+          <span>Components · Prompts · Subagents · Rules</span>
         </div>
       </div>
     ),

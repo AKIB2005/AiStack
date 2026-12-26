@@ -2,14 +2,7 @@
 
 Thanks for helping out! First-time contributors are welcome. This guide covers picking an issue, running the site and opening a pull request.
 
-## 1. Are you in the right repository?
-
-| I want to… | Repository |
-|---|---|
-| Change the website: design, pages, search, components, prompts, subagents, rules | **aistack** (this one) |
-| Add or fix a skill, or change the skill installer | [aistack-skills](https://github.com/Sandipxg/aistack-skills) |
-
-## 2. Pick an issue
+## 1. Pick an issue
 
 1. Browse the open issues:
    - [`good first issue`](https://github.com/Sandipxg/aistack/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22): small and well-scoped, with the files to look at
@@ -19,7 +12,7 @@ Thanks for helping out! First-time contributors are welcome. This guide covers p
 3. Open a pull request within **7 days** (a draft is fine), or say in the issue that you need longer.
 4. Have an idea that isn't an issue yet? Open one first, so we can agree on it before you write code.
 
-## 3. Run the site
+## 2. Run the site
 
 You need Node 22.18 or newer and [pnpm](https://pnpm.io/installation). Fork the repository, then:
 
@@ -39,7 +32,7 @@ Likes, saves and the admin panel don't work in this mode. To work on those:
 2. Set `DATABASE_URL` to a Postgres database of your own, and load `db/schema.sql` into it.
 3. Set `BETTER_AUTH_SECRET` to a long random string, and add Google or GitHub OAuth keys.
 
-## 4. Where things live
+## 3. Where things live
 
 ```text
 aistack/
@@ -71,13 +64,13 @@ aistack/
 
 To add content, follow [docs/IMPORT_SPEC.md](docs/IMPORT_SPEC.md). Only import work whose licence allows copying and modification, and keep its licence.
 
-## 5. Conventions
+## 4. Conventions
 
 - **TypeScript** in strict mode; server components by default.
 - **Styling:** Tailwind CSS with the theme colours (`bg-surface`, `text-dim`, `border-line`…), so light and dark mode both work.
 - **Accessibility:** real buttons and links, keyboard support, labels on icon-only buttons, and respect for reduced motion.
 
-## 6. Before you open a pull request
+## 5. Before you open a pull request
 
 ```bash
 pnpm lint && pnpm typecheck && pnpm build
@@ -92,7 +85,7 @@ Then:
 
 A maintainer reviews every pull request. Being asked for changes is normal: push more commits to the same branch.
 
-## 7. Getting help
+## 6. Getting help
 
 Stuck? Ask in the issue you're working on. For security problems, follow [SECURITY.md](SECURITY.md) instead of opening an issue.
 

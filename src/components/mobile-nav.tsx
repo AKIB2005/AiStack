@@ -9,7 +9,6 @@ const LINKS = [
   ["/home", "Home"],
   ["/components", "Components"],
   ["/prompts", "Prompts"],
-  ["/skills", "Claude Skills"],
   ["/agents", "Subagents"],
   ["/rules", "Agent Rules"],
   ["/saved", "Saved"],

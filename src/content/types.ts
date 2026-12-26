@@ -1,10 +1,8 @@
-export type Kind = "components" | "prompts" | "skills" | "agents" | "rules";
+export type Kind = "components" | "prompts" | "agents" | "rules";
 
 export type SourceId =
   | "aistack"
-  | "anthropic"
-  | "shadcn"
-  | "community";
+  | "shadcn";
 
 
 export interface Source {
@@ -97,25 +95,6 @@ export interface PromptResource extends Base {
   worksWith: string[];
 }
 
-export interface SkillResource extends Base {
-  kind: "skills";
-  /** How to add the skill (plugin command or folder copy). */
-  install: string;
-  /** Full SKILL.md for skills we publish; omitted for upstream ones we only link to. */
-  skillMd?: string;
-  /** Other text files in the skill folder. */
-  files?: { path: string; bytes?: number }[];
-  author: string;
-  /** Demo video made with the skill: a short silent loop for cards. */
-  video?: string;
-  /** The full demo video with sound, for the skill page. */
-  videoFull?: string;
-  /** Still frame shown before a video plays. */
-  poster?: string;
-  /** Link to the skill's folder on GitHub, shown as its reference. */
-  repoUrl?: string;
-}
-
 export interface AgentResource extends Base {
   kind: "agents";
   /** The full agent file: YAML frontmatter + system prompt. */
@@ -131,4 +110,4 @@ export interface RuleResource extends Base {
   filename: string;
 }
 
-export type Resource = ComponentResource | PromptResource | SkillResource | AgentResource | RuleResource;
+export type Resource = ComponentResource | PromptResource | AgentResource | RuleResource;

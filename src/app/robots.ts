@@ -49,7 +49,7 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: AI_CRAWLERS, disallow: "/" },
       {
         userAgent: "*",
-        allow: ["/", "/components/", "/prompts/", "/skills/", "/agents/", "/rules/", "/og/"],
+        allow: ["/", "/components/", "/prompts/", "/agents/", "/rules/", "/og/"],
         disallow: ["/api/", "/r/", "/raw/", "/preview/", "/p/", "/search", "/saved", "/home", "/login", "/search-index.json"],
       },
     ],

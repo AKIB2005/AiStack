@@ -14,7 +14,6 @@ import {
   type Kind,
   type PromptResource,
   type Resource,
-  type SkillResource,
   type AgentResource,
   type RuleResource,
 } from "@/content";
@@ -105,7 +104,6 @@ export default async function ResourcePage({ params }: PageProps<"/[kind]/[slug]
 
           {r.kind === "components" && <ComponentBody r={r} categoryIcon={cat?.icon ?? "Square"} />}
           {r.kind === "prompts" && <PromptBody r={r} />}
-          {r.kind === "skills" && <SkillBody r={r} />}
           {r.kind === "agents" && <AgentBody r={r} />}
           {r.kind === "rules" && <RuleBody r={r} />}
         </article>
@@ -149,8 +147,6 @@ function agentPrompt(r: Resource): string {
       return `Use the AiStack MCP to install the "${r.title}" component, then add it to <screen> wired to real state.`;
     case "prompts":
       return `Use the AiStack MCP to get the "${r.title}" prompt and follow it for <target>.`;
-    case "skills":
-      return `Use the AiStack MCP to find the "${r.title}" skill and install it into .claude/skills.`;
     case "agents":
       return `Use the AiStack MCP to install the "${r.title}" subagent into .claude/agents, then use it for <task>.`;
     case "rules":
@@ -282,77 +278,6 @@ function PromptBody({ r }: { r: PromptResource }) {
     </>
   );
 }
-
-function SkillBody({ r }: { r: SkillResource }) {
-  const reference = r.repoUrl ?? r.url;
-  return (
-    <>
-      {(r.videoFull ?? r.video) && (
-        <Section title="Demo video">
-          <video
-            src={r.videoFull ?? r.video}
-            poster={r.poster}
-            className="aspect-video w-full rounded-lg border border-line bg-black"
-            controls
-            playsInline
-            preload="metadata"
-            aria-label={`${r.title} demo video`}
-          />
-          <p className="mt-2 text-xs text-dim">A 25-second AiStack intro made with this skill.</p>
-        </Section>
-      )}
-      {reference && (
-        <Section title="Reference">
-          <a href={reference} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 break-all text-sm font-medium text-brand hover:underline">
-            <ExternalLink className="size-4 shrink-0" /> {reference.replace(/^https:\/\//, "")}
-          </a>
-          <p className="mt-1.5 text-xs text-dim">The original skill on GitHub.</p>
-        </Section>
-      )}
-      <Section title="Install">
-        <CodeBlock code={withSite(r.install)} title={r.source === "anthropic" ? "Claude Code" : "terminal"} />
-        <p className="mt-3 text-sm text-dim">
-          Skills live in <code className="font-mono">.claude/skills/&lt;name&gt;/SKILL.md</code> (per project) or{" "}
-          <code className="font-mono">~/.claude/skills</code> (for you everywhere). Claude reads the description and loads the skill when a task
-          matches.
-        </p>
-      </Section>
-      {r.skillMd ? (
-        <Section title="SKILL.md" action={<a href={`/raw/skills/${r.slug}`} className="text-xs font-medium text-brand hover:underline">Raw file</a>}>
-          <CodeBlock code={withSite(r.skillMd)} title={`.claude/skills/${r.slug}/SKILL.md`} wrap maxHeight={640} />
-          {r.files && r.files.length > 0 && (
-            <div className="mt-4 space-y-2">
-              <h3 className="text-sm font-semibold">Other files ({r.files.length})</h3>
-              <ul className="divide-y divide-line rounded-lg border border-line">
-                {r.files.map((f) => (
-                  <li key={f.path}>
-                    <a
-                      href={`/raw/skills/${r.slug}/${f.path}`}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="flex items-center justify-between gap-3 px-3 py-2 font-mono text-xs text-dim hover:text-fg"
-                    >
-                      <span className="truncate">{f.path}</span>
-                      {f.bytes !== undefined && <span className="shrink-0 text-subtle">{(f.bytes / 1024).toFixed(1)} KB</span>}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </Section>
-      ) : (
-        <Section title="Contents">
-          <p className="text-sm text-dim">
-            This skill is published by {SOURCES[r.source].name}. Read its SKILL.md and any scripts on{" "}
-            <a href={r.url} target="_blank" rel="noreferrer" className="text-brand hover:underline">GitHub</a> before you install it.
-          </p>
-        </Section>
-      )}
-    </>
-  );
-}
-
 
 function AgentBody({ r }: { r: AgentResource }) {
   return (
