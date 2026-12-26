@@ -17,6 +17,8 @@ jobs:
     name: Lint · Typecheck · Build
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      NODE_OPTIONS: --max-old-space-size=4096 # the type check needs more than Node's default on small runners
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
