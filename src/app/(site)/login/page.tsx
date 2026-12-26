@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { Check } from "lucide-react";
 import { Logo, LogoMark } from "@/components/logo";
 import { SignInButtons } from "@/components/sign-in-buttons";
+import { DEV_PREVIEW } from "@/lib/dev-preview";
 
 export const metadata: Metadata = { title: "Sign in", robots: { index: false } };
 
@@ -44,6 +45,11 @@ export default function LoginPage() {
             <Suspense fallback={<div className="h-[108px]" />}>
               <SignInButtons />
             </Suspense>
+            {DEV_PREVIEW && (
+              <Link href="/home" className="mt-3 flex h-12 w-full items-center justify-center rounded-xl border border-dashed border-line text-sm font-semibold text-dim hover:text-fg">
+                Continue without signing in (development only)
+              </Link>
+            )}
           </div>
           <p className="mt-8 text-xs leading-relaxed text-subtle">
             By continuing you agree to the{" "}
