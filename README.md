@@ -60,7 +60,7 @@ How it works:
 update "user" set "role" = 'admin' where id = '<user id>';
 ```
 
-There is one admin account; the panel has no way to promote others. After signing in, the panel also asks for a PIN (env `ADMIN_PIN`, set on Vercel as a sensitive variable). A correct PIN unlocks it for 12 hours on that browser; five wrong tries lock it for 15 minutes. The panel stays locked when `ADMIN_PIN` is not set.
+There is one admin account; the panel has no way to promote others. After signing in, the panel also asks for a PIN (env `ADMIN_PIN`, set on Vercel as a sensitive variable). A correct PIN unlocks it for 12 hours on that browser; five wrong tries lock it for 15 minutes. The panel stays locked when `ADMIN_PIN` is not set. The admin plugin's own web API (`/api/auth/admin/*`) is switched off, because it checks only the session and not the PIN.
 
 ## Run it
 
