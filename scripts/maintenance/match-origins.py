@@ -37,10 +37,6 @@ PACKS = {
  'subagents':('VoltAgent_awesome-claude-code-subagents',['categories/**/*.md']),
  'crew':('wshobson_agents',['plugins/*/agents/*.md']),
  'copilot-agents':('github_awesome-copilot',['agents/*.md','chatmodes/*.md']),
- 'crew-skills':('wshobson_agents',['plugins/*/skills/*/SKILL.md']),
- 'process':('obra_superpowers',['skills/*/SKILL.md']),
- 'examples':('../as',['skills/*/SKILL.md']),
- 'toolbox':('github_awesome-copilot',['skills/*/SKILL.md']),
 }
 REPO_URL = {p: open(f'{A}/third-party/{p}.LICENSE.txt').readline().split('Source:')[1].strip() for p in list(PACKS)+['library','mcp']}
 
@@ -49,11 +45,10 @@ def item_text(kind, pack, it):
         if it.get('html') is not None: return it['html']+'\n'+it.get('cssCode','')
         p=f'{A}/src/registry/aistack/{pack}/{it["slug"]}.tsx'
         return open(p).read() if os.path.exists(p) else it.get('title','')
-    return it.get('prompt') or it.get('content') or it.get('skillMd') or ''
+    return it.get('prompt') or it.get('content') or ''
 
 def cand_name(path):
     b=os.path.basename(path)
-    if b in ('SKILL.md',): return os.path.basename(os.path.dirname(path))
     return re.sub(r'(\.(agent|chatmode|instructions|prompt))?\.(tsx|md|mdc|html|cursorrules)$','',b) or os.path.basename(os.path.dirname(path))
 
 stats={}

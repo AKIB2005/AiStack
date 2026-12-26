@@ -10,7 +10,7 @@
  *
  * Fails loudly on duplicate component file names, which would collide in the registry.
  */
-import { existsSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { basename, join, relative } from "node:path";
 
 const root = join(import.meta.dirname, "..");
@@ -57,13 +57,9 @@ for (const path of walk(join(src, "content/docs"), ".md")) docs[basename(path, "
 
 /* ---------- pack data ---------- */
 
-const KINDS = ["components", "prompts", "skills", "agents", "rules"];
+const KINDS = ["components", "prompts", "agents", "rules"];
 const packImports: string[] = [];
 const packExports: string[] = [];
-// Skills are listed by link to their GitHub source; nothing of theirs is hosted.
-// Clean up output from older versions that copied skill files here.
-rmSync(join(root, "skill-files"), { recursive: true, force: true });
-rmSync(join(src, "content/generated/skills"), { recursive: true, force: true });
 const componentItems: { slug: string; cssVars?: Record<string, Record<string, string>>; css?: Record<string, unknown> }[] = [];
 for (const kind of KINDS) {
   const files = walk(join(src, "content/data", kind), ".json");

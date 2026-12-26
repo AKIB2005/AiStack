@@ -14,9 +14,7 @@ export function Tag({ tag, className }: { tag: string; className?: string }) {
 
 const SOURCE_COLORS: Record<SourceId, string> = {
   aistack: "bg-[#2f6bff] text-white",
-  anthropic: "bg-[#d97757] text-white",
   shadcn: "bg-neutral-800 text-white",
-  community: "bg-emerald-600 text-white",
 };
 
 export function SourceAvatar({ source, size = "md" }: { source: SourceId; size?: "sm" | "md" }) {

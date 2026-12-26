@@ -1,5 +1,5 @@
 import { getKind, SOURCES } from "./taxonomy";
-import { primaryAction, withSite } from "./index";
+import { primaryAction } from "./index";
 import type { Kind, Resource, SourceId } from "./types";
 
 /** Everything a card needs, small enough to send to the client. */
@@ -27,7 +27,6 @@ export interface CardData {
 export type CardPreview =
   | { type: "live" }
   | { type: "html"; page?: boolean }
-  | { type: "video"; src: string; poster?: string }
   | { type: "text"; label: string; body: string; mono: boolean };
 
 /** Drop YAML frontmatter and leading blank lines so previews start with real content. */
@@ -43,11 +42,6 @@ function previewFor(r: Resource): CardPreview {
       return r.html != null ? { type: "html", page: r.category === "blocks" } : { type: "live" };
     case "prompts":
       return { type: "text", label: "Prompt", body: clip(r.prompt), mono: false };
-    case "skills":
-      if (r.video) return { type: "video", src: r.video, poster: r.poster };
-      return r.skillMd
-        ? { type: "text", label: "SKILL.md", body: clip(stripFrontmatter(r.skillMd)), mono: true }
-        : { type: "text", label: "Install", body: clip(withSite(r.install)), mono: true };
     case "agents":
       return { type: "text", label: `${r.slug}.md`, body: clip(stripFrontmatter(r.content)), mono: true };
     case "rules":

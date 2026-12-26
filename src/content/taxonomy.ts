@@ -61,32 +61,6 @@ export const KINDS: KindInfo[] = [
     ],
   },
   {
-    id: "skills",
-    name: "Claude Skills",
-    singular: "Skill",
-    description:
-      "Folders of instructions, scripts and references that Claude loads when a task needs them.",
-    icon: "GraduationCap",
-    categories: [
-      { id: "motion", name: "Motion & Video", icon: "Clapperboard", description: "Animation, motion design and video made with code." },
-      { id: "3d-cad", name: "3D, CAD & Architecture", icon: "Box", description: "Blender, CAD, three.js scenes and turning plans into 3D models." },
-      { id: "sound", name: "Sound & Music", icon: "Music", description: "Voiceover, sound effects, music writing and mixing." },
-      { id: "animation", name: "Animation", icon: "WandSparkles", description: "Web animation, motion design principles and pixel effects." },
-      { id: "frontend-design", name: "Frontend & Design", icon: "PenTool", description: "Visual design, UI building and component libraries." },
-      { id: "development", name: "Development", icon: "Code", description: "Coding workflows, APIs, MCP servers and conventions." },
-      { id: "testing-qa", name: "Testing & QA", icon: "ShieldCheck", description: "Browser testing, audits and review checklists." },
-      { id: "documents", name: "Documents & Files", icon: "FileText", description: "Word, PDF, PowerPoint and Excel files." },
-      { id: "creative", name: "Creative & Media", icon: "Brush", description: "Generative art, posters, GIFs and themes." },
-      { id: "writing", name: "Writing & Comms", icon: "PenLine", description: "Docs, internal updates and structured writing." },
-      { id: "workflow", name: "Workflow & Process", icon: "Workflow", description: "Planning, debugging, TDD, reviews and how work gets done." },
-      { id: "devops", name: "DevOps & Cloud", icon: "Cloud", description: "Infrastructure, CI/CD, containers and cloud platforms." },
-      { id: "security", name: "Security", icon: "Shield", description: "Threat modelling, audits and secure coding." },
-      { id: "data", name: "Data & AI", icon: "BrainCircuit", description: "Data pipelines, analytics, ML and LLM apps." },
-      { id: "business", name: "Business & Product", icon: "Briefcase", description: "Product, marketing, sales and operations." },
-      { id: "meta", name: "Skill Building", icon: "Hammer", description: "Skills that help you write and test other skills." },
-    ],
-  },
-  {
     id: "agents",
     name: "Subagents",
     singular: "Subagent",
@@ -134,15 +108,6 @@ export const SOURCES: Record<SourceId, Source> = {
     redistributable: true,
     note: "Made for this site. Code is shown on the page and served from our registry.",
   },
-  anthropic: {
-    id: "anthropic",
-    name: "Anthropic",
-    url: "https://github.com/anthropics/skills",
-    repo: "https://github.com/anthropics/skills",
-    license: "See each skill's LICENSE.txt",
-    redistributable: false,
-    note: "Official example skills. We link to them; install them from Anthropic's repository.",
-  },
   shadcn: {
     id: "shadcn",
     name: "shadcn/ui",
@@ -151,14 +116,6 @@ export const SOURCES: Record<SourceId, Source> = {
     license: "MIT",
     redistributable: true,
     note: "The registry format and CLI almost every component here installs through.",
-  },
-  community: {
-    id: "community",
-    name: "Community",
-    url: "https://github.com",
-    license: "Varies",
-    redistributable: false,
-    note: "Open-source skills listed by link. They install straight from their GitHub repos; nothing is hosted here.",
   },
 };
 

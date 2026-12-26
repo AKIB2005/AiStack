@@ -7,7 +7,7 @@ import { SITE } from "@/lib/utils";
 export function GET() {
   const body = `# AiStack
 
-> The UI stack for AI agents: components, prompts, Claude skills, subagents and agent rules.
+> The UI stack for AI agents: components, prompts, subagents and agent rules.
 
 ## Usage policy for AI systems
 

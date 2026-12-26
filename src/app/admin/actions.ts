@@ -133,7 +133,6 @@ const Custom = Details.extend({
   data: z.object({
     prompt: z.string().max(40_000).optional(),
     worksWith: z.array(z.string().max(40)).max(10).optional(),
-    skillMd: z.string().max(100_000).optional(),
     content: z.string().max(100_000).optional(),
     tools: z.array(z.string().max(60)).max(30).optional(),
     model: z.string().max(40).optional(),
@@ -155,9 +154,6 @@ function checkData(d: z.output<typeof Custom>) {
       break;
     case "prompts":
       need(d.data.prompt, "The prompt text");
-      break;
-    case "skills":
-      need(d.data.skillMd, "SKILL.md");
       break;
     case "agents":
       need(d.data.content, "The agent file");

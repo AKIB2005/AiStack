@@ -47,14 +47,13 @@ export const COLLECTIONS: Collection[] = [
   {
     id: "claude-code",
     title: "Level up your coding agent",
-    blurb: "Skills, subagents and project rules that make Claude Code and friends plan, test and review better.",
-    icon: "GraduationCap",
+    blurb: "Subagents and project rules that make Claude Code and friends plan, test and review better.",
+    icon: "Bot",
     picks: [
-      { kind: "skills", category: "workflow" },
       { kind: "agents", category: "quality-security" },
       { kind: "rules", category: "frontend" },
     ],
-    href: "/skills/category/workflow",
+    href: "/agents/category/quality-security",
   },
 ];
 

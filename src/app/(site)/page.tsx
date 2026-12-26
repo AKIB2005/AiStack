@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Blocks, Bot, Check, GraduationCap, MousePointerClick, ScrollText, Search, Sparkles, Terminal, Zap } from "lucide-react";
+import { ArrowRight, Blocks, Bot, Check, MousePointerClick, ScrollText, Search, Sparkles, Terminal, Zap } from "lucide-react";
 import { KINDS, kindCounts } from "@/content";
 import { Logo, LogoMark } from "@/components/logo";
 import { NavAuth } from "@/components/landing/nav-auth";
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   title: { absolute: "AiStack: the UI stack your AI agent can actually use" },
   description:
-    "7,400+ items: React components with live previews, copy-ready prompts, Claude skills, subagents and agent rules. Install with one command, or let your agent do it through MCP.",
+    "7,400+ items: React components with live previews, copy-ready prompts, subagents and agent rules. Install with one command, or let your agent do it through MCP.",
 };
 
 const fmt = (n: number) => n.toLocaleString("en-US");
@@ -24,7 +24,7 @@ const FAQ = [
   ["Why do I need to sign in?", "Sign-in (Google or GitHub, one click) gives you a Saved list that follows you across devices. We never post anything for you."],
   ["Can I use the components in commercial projects?", "Yes. Everything installs as source code you own and is MIT or similarly licensed. Edit it however you like."],
   ["How does my agent install things?", "Add the AiStack MCP server to Claude Code, Cursor, Codex or VS Code. Your agent can then search the catalog and run the exact install command for you."],
-  ["What are skills, subagents and rules?", "Skills are folders of instructions Claude loads when a task needs them. Subagents are specialist agents you delegate work to. Rules are project instructions like CLAUDE.md or Cursor rules."],
+  ["What are subagents and rules?", "Subagents are specialist agents you delegate work to. Rules are project instructions like CLAUDE.md or Cursor rules."],
 ];
 
 export default async function LandingPage() {
@@ -33,7 +33,6 @@ export default async function LandingPage() {
   const stats = [
     { n: count("components"), label: "Components", sub: "with live previews" },
     { n: count("prompts"), label: "Prompts", sub: "ready to copy" },
-    { n: count("skills"), label: "Claude skills", sub: "full SKILL.md" },
     { n: count("agents"), label: "Subagents", sub: "for .claude/agents" },
     { n: count("rules"), label: "Agent rules", sub: "CLAUDE.md, Cursor, Copilot" },
   ];
@@ -103,7 +102,7 @@ export default async function LandingPage() {
               <span className="bg-gradient-to-r from-[#3b82f6] via-[#6366f1] to-[#a855f7] bg-clip-text text-transparent">AI agent</span> can actually use.
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg text-dim sm:text-xl">
-              {fmt(stats.reduce((a, s) => a + s.n, 0))} components, prompts, Claude skills, subagents and rules. See every one live, install it with one command,
+              {fmt(stats.reduce((a, s) => a + s.n, 0))} components, prompts, subagents and rules. See every one live, install it with one command,
               or let your agent do it for you.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -146,7 +145,7 @@ export default async function LandingPage() {
 
         {/* ---------- stats ---------- */}
         <section className="border-y border-line bg-surface">
-          <div className="mx-auto grid max-w-6xl grid-cols-2 gap-px bg-line sm:grid-cols-5">
+          <div className="mx-auto grid max-w-6xl grid-cols-2 gap-px bg-line sm:grid-cols-4">
             {stats.map((s) => (
               <div key={s.label} className="bg-surface px-4 py-7 text-center">
                 <div className="text-3xl font-black tracking-tight sm:text-4xl">{fmt(s.n)}</div>
@@ -183,17 +182,7 @@ export default async function LandingPage() {
               </Snippet>
             </BentoCard>
             <BentoCard
-              className="md:col-span-2"
-              icon={<GraduationCap className="size-5" />}
-              title={`${fmt(count("skills"))} Claude skills`}
-              body="Complete skill folders with scripts and references. One command drops them into .claude/skills."
-            >
-              <Snippet label=".claude/skills/">
-                {"├─ test-driven-development/\n│  └─ SKILL.md\n├─ systematic-debugging/\n│  ├─ SKILL.md\n│  └─ references/\n└─ frontend-design/"}
-              </Snippet>
-            </BentoCard>
-            <BentoCard
-              className="md:col-span-2"
+              className="md:col-span-3"
               icon={<Bot className="size-5" />}
               title={`${fmt(count("agents"))} subagents`}
               body="Specialists for code review, security, data, DevOps and every major language. Delegate, don't prompt."
@@ -201,7 +190,7 @@ export default async function LandingPage() {
               <Snippet label="code-reviewer.md">{"---\nname: code-reviewer\ndescription: Reviews diffs for bugs,\n  security and clarity…\n---"}</Snippet>
             </BentoCard>
             <BentoCard
-              className="md:col-span-2"
+              className="md:col-span-3"
               icon={<ScrollText className="size-5" />}
               title={`${fmt(count("rules"))} agent rules`}
               body="CLAUDE.md, Cursor rules and Copilot instructions for Next.js, Python, Go, mobile and more."
@@ -243,7 +232,7 @@ export default async function LandingPage() {
           <div className="mt-12 grid gap-4 md:grid-cols-3">
             {[
               { icon: <Search className="size-5" />, title: "Find", body: "Search 7,400+ items or start from a curated collection like “Build an AI chat interface”." },
-              { icon: <MousePointerClick className="size-5" />, title: "Preview", body: "Every component runs live on its card. Prompts, skills and rules show what is inside before you open them." },
+              { icon: <MousePointerClick className="size-5" />, title: "Preview", body: "Every component runs live on its card. Prompts, subagents and rules show what is inside before you open them." },
               { icon: <Zap className="size-5" />, title: "Install", body: "Copy one command, or ask your agent. Save favourites and share them with a link that unfurls beautifully." },
             ].map((s, i) => (
               <div key={s.title} className="relative rounded-2xl border border-line bg-surface p-6">

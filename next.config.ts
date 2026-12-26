@@ -16,7 +16,6 @@ const nextConfig: NextConfig = {
   // Serve images as-is. The few images on the site are small placeholders, and
   // the optimizer has a monthly quota on the free plan that previews would use up.
   images: { unoptimized: true },
-  // Skill extra files are read from disk at request time; ship them with that one route only.
   async headers() {
     return [{ source: "/:path*", headers: SITE_HEADERS }];
   },

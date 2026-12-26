@@ -36,7 +36,6 @@ const slugify = (s: string) =>
 const KIND_HELP: Record<Kind, string> = {
   components: "HTML + CSS element, shown in a live preview and copied as markup. React components ship through the repo's registry.",
   prompts: "A prompt people copy. Use {{name}} for blanks they fill in.",
-  skills: "A Claude skill installed as .claude/skills/<slug>/SKILL.md.",
   agents: "A Claude Code subagent installed as .claude/agents/<slug>.md.",
   rules: "Project rules like AGENTS.md, CLAUDE.md or .cursorrules.",
 };
@@ -44,8 +43,6 @@ const KIND_HELP: Record<Kind, string> = {
 function templates(kind: Kind, slug: string, title: string, summary: string): Record<string, string> {
   const name = slug || "my-item";
   switch (kind) {
-    case "skills":
-      return { skillMd: `---\nname: ${name}\ndescription: ${summary || "What this skill does and when Claude should use it."}\n---\n\n# ${title || "Skill title"}\n\n## When to use\n\n- ...\n\n## Steps\n\n1. ...\n` };
     case "agents":
       return { content: `---\nname: ${name}\ndescription: ${summary || "When to delegate to this agent."}\ntools: Read, Grep, Glob\n---\n\nYou are ${title || "a specialist"}. ...\n` };
     case "rules":
@@ -202,11 +199,6 @@ export function ResourceForm({ mode, initial }: { mode: "create" | "update"; ini
                   <TextInput value={listText(v.data.worksWith)} onChange={(e) => setData("worksWith", parseTagsKeepCase(e.target.value))} />
                 </Field>
               </>
-            )}
-            {v.kind === "skills" && (
-              <Field label="SKILL.md" hint="Frontmatter needs name and description.">
-                <TextArea value={text(v.data.skillMd)} onChange={(e) => setData("skillMd", e.target.value)} className="min-h-96" spellCheck={false} />
-              </Field>
             )}
             {v.kind === "agents" && (
               <>

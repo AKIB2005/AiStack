@@ -14,7 +14,7 @@ those ids. Pick the single best category per item.
 
 | What | Where |
 |---|---|
-| Item data | `src/content/data/<kind>/<pack>.json` (kind = components, prompts, rules, agents, skills, mcp) |
+| Item data | `src/content/data/<kind>/<pack>.json` (kind = components, prompts, rules, agents) |
 | Component source | `src/registry/aistack/<pack>/<slug>.tsx` (plus helper files the component needs, same folder) |
 | Component demo | `src/registry/demos/<pack>/<slug>.tsx`, `"use client"`, **default export** a component that renders the demo |
 | Component docs (optional) | `src/content/docs/<slug>.md`, starting with `### When to use` style sections, no H1 |
@@ -53,7 +53,6 @@ All kinds: `slug`, `title`, `summary` (one or two plain sentences), `category`, 
 - Existing data is in `src/content/data/<kind>/*.json`; read them to avoid duplicating items that are already on the site (same name or same purpose).
 - **rules**: `+ content` (full markdown), `filename` (`CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.github/copilot-instructions.md`, or `.cursor/rules/<x>.mdc`).
 - **agents**: `+ content` (the full agent file, YAML frontmatter with `name` and `description` + body), `tools?` (string[]), `model?`.
-- **skills**: `+ skillMd` (full SKILL.md with frontmatter), `files?` (`[{ "path": "scripts/x.py", "content": "..." }]`, text files only, keep under ~10 files and ~200 KB total).
 - **mcp**: `+ url` (official homepage or repo), `transport` (`http` | `stdio`), and either `httpUrl` (remote) or `command` + `args` (local), optional `env` (names only, no values), `tools?`.
 
 Keep JSON valid (`node -e "JSON.parse(require('fs').readFileSync(f))"`).

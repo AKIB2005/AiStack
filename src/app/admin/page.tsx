@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getKind, kindCounts, type Kind } from "@/content";
+import { getKind, KIND_IDS, kindCounts, type Kind } from "@/content";
 import { STATIC_BY_KIND } from "@/content/catalog";
 import { requireAdmin, rows, one } from "@/lib/admin";
 import { ago, Avatar, Empty, PageHeader, Panel, StatCard } from "./_components/ui";
@@ -55,13 +55,14 @@ export default async function AdminOverview() {
         (select count(*) from item_event e where e.type = 'view' and e.created_at::date = d.day)::int as views
       from days d order by d.day`),
     rows<{ kind: Kind; slug: string; n: number }>(
-      `select kind, slug, count(*)::int as n from item_event where type = 'view' and created_at > now() - interval '30 days' group by kind, slug order by n desc limit 8`,
+      `select kind, slug, count(*)::int as n from item_event where type = 'view' and kind = any($1) and created_at > now() - interval '30 days' group by kind, slug order by n desc limit 8`,
+      [KIND_IDS],
     ),
     rows<{ kind: Kind; slug: string; likes: number; saves: number }>(`
       select kind, slug, sum(likes)::int as likes, sum(saves)::int as saves from (
         select kind, slug, 1 as likes, 0 as saves from item_like
         union all select kind, slug, 0, 1 from saved_item
-      ) t group by kind, slug order by sum(likes) + sum(saves) desc limit 8`),
+      ) t where kind = any($1) group by kind, slug order by sum(likes) + sum(saves) desc limit 8`, [KIND_IDS]),
     rows<{ id: string; name: string; email: string; image: string | null; createdAt: string }>(
       `select id, name, email, image, "createdAt" from "user" order by "createdAt" desc limit 6`,
     ),

@@ -11,7 +11,6 @@ import { LivePreview } from "./live-preview";
  */
 export function CardPreview({ slug, preview, htmlBase = "/preview/elements" }: { slug: string; preview: Preview; htmlBase?: string }) {
   if (preview.type === "text") return <TextPreview {...preview} />;
-  if (preview.type === "video") return <VideoPreview src={preview.src} poster={preview.poster} />;
   return <VisualPreview slug={slug} kind={preview.type} page={preview.type === "html" && preview.page} htmlBase={htmlBase} />;
 }
 
@@ -39,27 +38,6 @@ function useDarkMode() {
     return () => obs.disconnect();
   }, []);
   return dark;
-}
-
-/** A skill's demo video: plays muted on a loop while the card is on screen; the poster shows until then. */
-function VideoPreview({ src, poster }: { src: string; poster?: string }) {
-  const [ref, near] = useNearViewport<HTMLDivElement>();
-  return (
-    <div ref={ref} className="relative z-10 aspect-[16/10] overflow-hidden border-b border-line bg-black">
-      {near &&
-        (/\.gif$/i.test(src) ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={src} alt="Sample animation" className="size-full object-cover" loading="lazy" />
-        ) : (
-          <video src={src} poster={poster} className="size-full object-cover" autoPlay muted loop playsInline preload="metadata" aria-label="Demo video" />
-        ))}
-      {!near && poster && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={poster} alt="" className="absolute inset-0 size-full object-cover" loading="lazy" />
-      )}
-      <span className="absolute bottom-2 left-2 rounded-md bg-black/60 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">Demo video</span>
-    </div>
-  );
 }
 
 /** Demos are designed for roughly 640×400; the card shows them scaled down. */

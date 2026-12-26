@@ -19,7 +19,7 @@ export default function LoginPage() {
         <div className="relative">
           <h2 className="max-w-md text-4xl font-black leading-tight tracking-tight">The UI stack your AI agent can actually use.</h2>
           <ul className="mt-8 space-y-3 text-white/85">
-            {["7,400+ components, prompts, skills, subagents and rules", "Live previews on every card", "Save favourites and share them with your team", "Install with one command, or let your agent do it"].map(
+            {["7,400+ components, prompts, subagents and rules", "Live previews on every card", "Save favourites and share them with your team", "Install with one command, or let your agent do it"].map(
               (t) => (
                 <li key={t} className="flex items-center gap-3">
                   <span className="flex size-6 items-center justify-center rounded-full bg-white/15">
