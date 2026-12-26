@@ -8,7 +8,8 @@
     "build": "node scripts/build-registry.mts && next build",
     "start": "next start",
     "lint": "eslint",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "test:bot": "node --test .github/bot/test/*.test.cjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",

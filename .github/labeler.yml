@@ -1,0 +1,19 @@
+# Labels for pull requests from the files they change, applied by .github/workflows/bot-pr.yml (actions/labeler v5).
+"area: ui":
+  - changed-files:
+      - any-glob-to-any-file: ["src/components/**", "src/hooks/**", "src/stores/**", "src/app/(site)/**", "src/app/(app)/**", "src/app/admin/**", "src/app/globals.css", "src/app/layout.tsx", "src/app/not-found.tsx"]
+"area: catalog":
+  - changed-files:
+      - any-glob-to-any-file: ["src/content/**", "src/registry/**", "third-party/**", "docs/IMPORT_SPEC.md", "scripts/maintenance/**"]
+"area: api":
+  - changed-files:
+      - any-glob-to-any-file: ["src/app/api/**", "src/app/r/**", "src/app/raw/**", "src/app/search-index.json/**", "src/lib/{auth,admin,admin-identity,db,db-pool,session,mcp}.ts", "src/proxy.ts", "db/**"]
+"area: infra":
+  - changed-files:
+      - any-glob-to-any-file: [".github/**", "package.json", "pnpm-lock.yaml", "pnpm-workspace.yaml", "next.config.ts", "tsconfig.json", "eslint.config.mjs", "scripts/build-registry.mts"]
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: ["docs/*.md", "*.md"]
+testing:
+  - changed-files:
+      - any-glob-to-any-file: ["src/**/*.test.ts", "src/**/*.test.tsx", ".github/bot/test/**"]

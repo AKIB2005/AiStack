@@ -8,8 +8,8 @@ Thanks for helping out! First-time contributors are welcome. This guide covers p
    - [`good first issue`](https://github.com/Sandipxg/aistack/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22): small and well-scoped, with the files to look at
    - [`difficulty: medium`](https://github.com/Sandipxg/aistack/issues?q=is%3Aissue+is%3Aopen+label%3A%22difficulty%3A+medium%22) once you've done one
    - [`help wanted`](https://github.com/Sandipxg/aistack/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) for bigger challenges
-2. **Comment `/assign` on the issue.** You're assigned automatically if it's free. `/unassign` gives it back.
-3. Open a pull request within **7 days** (a draft is fine), or say in the issue that you need longer.
+2. **Comment `/assign` on the issue.** You're assigned automatically if it's free. `/unassign` gives it back. You can hold 2 open issues at a time.
+3. Open a pull request within **7 days** (a draft is fine), or say in the issue that you need longer. You get a reminder after 7 days, and after 10 days without news the issue is free again.
 4. Have an idea that isn't an issue yet? Open one first, so we can agree on it before you write code.
 
 ## 2. Run the site
@@ -50,7 +50,7 @@ aistack/
 ├── db/schema.sql       database tables
 ├── scripts/            build step
 ├── third-party/        licences of imported content
-└── docs/               import guide
+└── docs/               import guide, and how the maintainer bot works
 ```
 
 | I want to change… | Look in |
@@ -83,7 +83,7 @@ Then:
 3. Keep the pull request to one issue, and write `Closes #123` in the description.
 4. Add before and after screenshots for visual changes.
 
-A maintainer reviews every pull request. Being asked for changes is normal: push more commits to the same branch.
+Every pull request gets an automatic first review, usually within an hour. Small, clean changes are merged once the checks pass; anything that touches sign-in, the API, the database, dependencies or licences waits for a maintainer. Being asked for changes is normal: push more commits to the same branch. [docs/BOT.md](docs/BOT.md) explains how this works.
 
 ## 6. Getting help
 
