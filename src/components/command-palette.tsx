@@ -9,6 +9,7 @@ import { KINDS } from "@/content/taxonomy";
 import type { Kind } from "@/content/types";
 import { Icon } from "@/lib/icons";
 import { cn } from "@/lib/utils";
+import { SearchShortcut } from "./search-shortcut";
 
 const KIND_STYLE: Record<Kind, string> = {
   components: "bg-blue-500/10 text-blue-600 dark:text-blue-400",
@@ -147,7 +148,7 @@ export function CommandPalette() {
       >
         <Search className="size-4" />
         <span className="flex-1 text-left">Search components, prompts, agents, rules…</span>
-        <kbd className="rounded-md border border-line bg-surface px-1.5 py-0.5 font-mono text-[11px]">⌘K</kbd>
+        <SearchShortcut kbd />
       </button>
 
       {open &&

@@ -5,6 +5,7 @@ import { KINDS, search, type Kind } from "@/content";
 import { toCard } from "@/content/card";
 import { PageShell } from "@/components/page-shell";
 import { ResourceBrowser } from "@/components/resource-browser";
+import { SearchShortcut } from "@/components/search-shortcut";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "Search" };
@@ -43,7 +44,9 @@ async function Results({ searchParams }: Pick<PageProps<"/search">, "searchParam
       {q ? (
         <ResourceBrowser key={`${q}/${kind ?? "all"}`} items={shown.map((r) => toCard(r))} sources={[]} keepOrder />
       ) : (
-        <p className="rounded-xl border border-dashed border-line p-10 text-center text-sm text-dim">Press ⌘K or / and type what you are building.</p>
+        <p className="rounded-xl border border-dashed border-line p-10 text-center text-sm text-dim">
+          Press <SearchShortcut /> or / and type what you are building.
+        </p>
       )}
     </>
   );
