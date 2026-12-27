@@ -1,7 +1,7 @@
 "use client";
 
 import { ExternalLink } from "lucide-react";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { CodeBlock } from "./code-block";
 import { cn } from "@/lib/utils";
 
@@ -126,19 +126,38 @@ function clients(url: string): Client[] {
 export function ConnectTabs({ url }: { url: string }) {
   const list = clients(url);
   const [active, setActive] = useState(list[0].id);
-  const client = list.find((c) => c.id === active)!;
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
+
+  function handleKeyDown(e: React.KeyboardEvent<HTMLButtonElement>, index: number) {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    let next: number | null = null;
+    if (e.key === "ArrowRight") next = (index + 1) % list.length;
+    else if (e.key === "ArrowLeft") next = (index - 1 + list.length) % list.length;
+    else if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = list.length - 1;
+    if (next === null) return;
+    e.preventDefault();
+    setActive(list[next].id);
+    tabRefs.current[next]?.focus();
+  }
 
   return (
     <div className="overflow-hidden rounded-2xl border border-line bg-surface">
       <div role="tablist" aria-label="Choose your client" className="flex flex-wrap gap-1 border-b border-line bg-surface-2/60 p-2">
-        {list.map((c) => (
+        {list.map((c, i) => (
           <button
             key={c.id}
+            ref={(el) => {
+              tabRefs.current[i] = el;
+            }}
+            type="button"
             role="tab"
             id={`tab-${c.id}`}
+            tabIndex={active === c.id ? 0 : -1}
             aria-selected={active === c.id}
             aria-controls={`panel-${c.id}`}
             onClick={() => setActive(c.id)}
+            onKeyDown={(e) => handleKeyDown(e, i)}
             className={cn(
               "h-9 rounded-lg px-3.5 text-sm font-medium transition",
               active === c.id ? "bg-surface text-fg shadow-sm ring-1 ring-line" : "text-dim hover:text-fg",
@@ -148,33 +167,35 @@ export function ConnectTabs({ url }: { url: string }) {
           </button>
         ))}
       </div>
-      <div role="tabpanel" id={`panel-${client.id}`} aria-labelledby={`tab-${client.id}`} className="p-5 sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <h3 className="text-lg font-bold">{client.name}</h3>
-            <p className="text-sm text-dim">{client.blurb}</p>
+      {list.map((c) => (
+        <div key={c.id} role="tabpanel" id={`panel-${c.id}`} aria-labelledby={`tab-${c.id}`} hidden={active !== c.id} className="p-5 sm:p-6">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h3 className="text-lg font-bold">{c.name}</h3>
+              <p className="text-sm text-dim">{c.blurb}</p>
+            </div>
+            {c.oneClick && (
+              <a
+                href={c.oneClick.href}
+                className="inline-flex h-10 items-center gap-2 rounded-xl bg-fg px-4 text-sm font-semibold text-bg transition hover:opacity-90"
+              >
+                {c.oneClick.label} <ExternalLink className="size-4" />
+              </a>
+            )}
           </div>
-          {client.oneClick && (
-            <a
-              href={client.oneClick.href}
-              className="inline-flex h-10 items-center gap-2 rounded-xl bg-fg px-4 text-sm font-semibold text-bg transition hover:opacity-90"
-            >
-              {client.oneClick.label} <ExternalLink className="size-4" />
-            </a>
-          )}
+          <ol className="mt-5 space-y-5">
+            {c.steps.map((s, i) => (
+              <li key={i} className="flex gap-3">
+                <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-brand-soft text-xs font-bold text-brand">{i + 1}</span>
+                <div className="min-w-0 flex-1 space-y-2.5 text-sm">
+                  <p className="leading-6">{s.text}</p>
+                  {s.code && <CodeBlock code={s.code} title={s.title} />}
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
-        <ol className="mt-5 space-y-5">
-          {client.steps.map((s, i) => (
-            <li key={i} className="flex gap-3">
-              <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-brand-soft text-xs font-bold text-brand">{i + 1}</span>
-              <div className="min-w-0 flex-1 space-y-2.5 text-sm">
-                <p className="leading-6">{s.text}</p>
-                {s.code && <CodeBlock code={s.code} title={s.title} />}
-              </div>
-            </li>
-          ))}
-        </ol>
-      </div>
+      ))}
     </div>
   );
 }
