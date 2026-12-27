@@ -1,7 +1,7 @@
 "use client";
 
 import { Menu, X } from "lucide-react";
-import Link from "next/link";
+import { NavLink } from "./nav-link";
 import { useState } from "react";
 import { createPortal } from "react-dom";
 
@@ -39,9 +39,9 @@ export function MobileNav() {
             <ul className="space-y-1">
               {LINKS.map(([href, label]) => (
                 <li key={href}>
-                  <Link href={href} onClick={() => setOpen(false)} className="block rounded-lg px-3 py-2 hover:bg-brand-soft hover:text-brand">
+                  <NavLink href={href} onClick={() => setOpen(false)} className="block rounded-lg px-3 py-2 text-fg hover:bg-brand-soft hover:text-brand">
                     {label}
-                  </Link>
+                  </NavLink>
                 </li>
               ))}
             </ul>

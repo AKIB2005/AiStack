@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { NavLink } from "./nav-link";
 import { KINDS, countByCategory, kindCounts } from "@/content";
 import { Icon } from "@/lib/icons";
 import { cn } from "@/lib/utils";
@@ -19,11 +19,15 @@ export async function LeftSidebar({ className }: { className?: string }) {
       <ul className="space-y-0.5">
         {MAIN.map((l) => (
           <li key={l.href}>
-            <Link href={l.href} className="flex items-center gap-3 rounded-lg px-3 py-2 text-fg hover:bg-brand-soft hover:text-brand">
-              <Icon name={l.icon} className="size-[18px] text-dim" />
+            <NavLink
+              href={l.href}
+              excludePrefix={l.href === "/components" ? "/components/category/" : undefined}
+              className="group flex items-center gap-3 rounded-lg px-3 py-2 text-fg hover:bg-brand-soft hover:text-brand"
+            >
+              <Icon name={l.icon} className="size-[18px] text-dim group-aria-[current=page]:text-brand" />
               <span className="flex-1">{l.label}</span>
-              {"count" in l && <span className="text-xs tabular-nums text-subtle">{l.count}</span>}
-            </Link>
+              {"count" in l && <span className="text-xs tabular-nums text-subtle group-aria-[current=page]:text-brand/70">{l.count}</span>}
+            </NavLink>
           </li>
         ))}
       </ul>
@@ -32,14 +36,14 @@ export async function LeftSidebar({ className }: { className?: string }) {
         <ul className="space-y-0.5">
           {components.categories.filter((c) => counts[c.id]).map((c) => (
             <li key={c.id}>
-              <Link
+              <NavLink
                 href={`/components/category/${c.id}`}
-                className="flex items-center gap-3 rounded-lg px-3 py-1.5 text-sm text-dim hover:bg-brand-soft hover:text-brand"
+                className="group flex items-center gap-3 rounded-lg px-3 py-1.5 text-sm text-dim hover:bg-brand-soft hover:text-brand"
               >
                 <Icon name={c.icon} className="size-4" />
                 <span className="flex-1">{c.name}</span>
-                <span className="text-xs tabular-nums text-subtle">{counts[c.id] ?? 0}</span>
-              </Link>
+                <span className="text-xs tabular-nums text-subtle group-aria-[current=page]:text-brand/70">{counts[c.id] ?? 0}</span>
+              </NavLink>
             </li>
           ))}
         </ul>
