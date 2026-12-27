@@ -33,6 +33,8 @@ import { ShareButton } from "@/components/share-button";
 import { HighlightedCodeBlock } from "@/components/highlighted-code-block";
 import { CopyButton } from "@/components/copy-button";
 import { OpenInClaude } from "@/components/open-in-claude";
+import { PromptFiller } from "@/components/prompt-filler";
+import { highlightCode } from "@/lib/highlight";
 import { ResourceCard } from "@/components/resource-card";
 import { Tag } from "@/components/badges";
 import { Thumb } from "@/components/thumb";
@@ -245,7 +247,18 @@ function ComponentBody({ r, categoryIcon }: { r: ComponentResource; categoryIcon
   );
 }
 
-function PromptBody({ r }: { r: PromptResource }) {
+async function PromptBody({ r }: { r: PromptResource }) {
+  if (r.variables.length > 0) {
+    const highlightedHtml = await highlightCode(r.prompt, "md");
+    return (
+      <PromptFiller
+        prompt={r.prompt}
+        variables={r.variables}
+        worksWith={r.worksWith}
+        highlightedHtml={highlightedHtml}
+      />
+    );
+  }
   return (
     <>
       <Section
@@ -257,16 +270,6 @@ function PromptBody({ r }: { r: PromptResource }) {
         <HighlightedCodeBlock code={r.prompt} lang="md" title="prompt.md" wrap />
       </Section>
       <Section title="How to use it">
-        {r.variables.length > 0 && (
-          <>
-            <p className="text-sm text-dim">Replace these placeholders before you send it:</p>
-            <ul className="mt-2 flex flex-wrap gap-1.5">
-              {r.variables.map((v) => (
-                <li key={v} className="rounded-md bg-surface-2 px-2 py-1 font-mono text-xs">{`{{${v}}}`}</li>
-              ))}
-            </ul>
-          </>
-        )}
         <p className="mt-3 text-sm text-dim">Works with: {r.worksWith.join(", ")}.</p>
       </Section>
     </>
