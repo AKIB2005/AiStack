@@ -25,8 +25,34 @@ function bump(counts: Counts, key: string, index: 0 | 1, delta: number): Counts 
   return { ...counts, [key]: next };
 }
 
-/** Likes and saves for the signed-in user plus site-wide counts; loaded once per visit, updated optimistically. */
+const RETRY_DELAY_MS = 30_000;
+const MAX_RETRY_DELAY_MS = 5 * 60_000;
+
+/** Likes and saves for the signed-in user plus site-wide counts; loaded once per visit (retried after errors), updated optimistically. */
 export const useEngagement = create<EngagementState>((set, get) => {
+  let retryAt = 0;
+  let failures = 0;
+
+  function onOnline() {
+    if (get().status !== "error") return;
+    retryAt = 0;
+    void get().load();
+  }
+
+  function resetRetry() {
+    failures = 0;
+    retryAt = 0;
+    if (typeof window !== "undefined") window.removeEventListener("online", onOnline);
+  }
+
+  function recordError() {
+    const delay = Math.min(RETRY_DELAY_MS * 2 ** failures, MAX_RETRY_DELAY_MS);
+    failures += 1;
+    retryAt = Date.now() + delay;
+    if (typeof window !== "undefined") window.addEventListener("online", onOnline);
+    set({ status: "error" });
+  }
+
   async function toggle(kind: Kind, slug: string, which: "liked" | "saved") {
     const k = itemKey(kind, slug);
     const index = which === "liked" ? 0 : 1;
@@ -52,19 +78,26 @@ export const useEngagement = create<EngagementState>((set, get) => {
     counts: {},
     status: "idle",
     load: async () => {
-      if (get().status !== "idle") return;
+      const { status } = get();
+      if (status === "loading" || status === "ready" || status === "signed-out") return;
+      if (status === "error" && Date.now() < retryAt) return;
       set({ status: "loading" });
       const [me, stats] = await Promise.all([
         fetch("/api/me", { cache: "no-store" }).catch(() => null),
         fetch("/api/engagement").catch(() => null),
       ]);
-      if (!me || me.status === 401) return set({ status: "signed-out" });
-      if (!me.ok) return set({ status: "error" });
+      if (me?.status === 401) {
+        resetRetry();
+        return set({ status: "signed-out" });
+      }
+      if (!me?.ok) return recordError();
       const mine = (await me.json().catch(() => null)) as { liked?: string[]; saved?: string[] } | null;
+      if (!mine) return recordError();
       const totals = stats?.ok ? ((await stats.json().catch(() => null)) as { counts?: Counts } | null) : null;
+      resetRetry();
       set({
-        liked: new Set(mine?.liked ?? []),
-        saved: new Set(mine?.saved ?? []),
+        liked: new Set(mine.liked ?? []),
+        saved: new Set(mine.saved ?? []),
         counts: totals?.counts ?? {},
         status: "ready",
       });
