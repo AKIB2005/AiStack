@@ -23,7 +23,6 @@ function getHighlighter() {
 export function langFromTitle(title?: string): HighlightLang | undefined {
   if (!title) return "bash";
   const lower = title.toLowerCase();
-  if (lower === "terminal" || lower === "shell" || lower.includes("cli")) return "bash";
   if (/\.(tsx|jsx)$/.test(lower)) return "tsx";
   if (/\.(ts|mts|cts|js|mjs|cjs)$/.test(lower)) return "ts";
   if (/\.html?$/.test(lower)) return "html";
@@ -31,6 +30,7 @@ export function langFromTitle(title?: string): HighlightLang | undefined {
   if (/\.json$/.test(lower)) return "json";
   if (/\.(md|mdx|mdc)$/.test(lower)) return "md";
   if (/\.(sh|bash|zsh)$/.test(lower)) return "bash";
+  if (lower === "terminal" || lower === "shell" || lower === "shadcn cli") return "bash";
   return undefined;
 }
 
