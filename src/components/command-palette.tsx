@@ -9,6 +9,7 @@ import { KINDS } from "@/content/taxonomy";
 import type { Kind } from "@/content/types";
 import { Icon } from "@/lib/icons";
 import { restoreFocusToOpener } from "@/lib/restore-focus.mjs";
+import { prepareQuery, scoreSearchItem } from "@/lib/search-rank";
 import { cn } from "@/lib/utils";
 import { Dialog, DialogContent, DialogTitle } from "./ui/dialog";
 import { SearchShortcut } from "./search-shortcut";
@@ -62,17 +63,6 @@ function Highlight({ text, terms }: { text: string; terms: string[] }) {
       )}
     </>
   );
-}
-
-function score(e: SearchEntry, terms: string[]) {
-  const t = e.t.toLowerCase();
-  const hay = `${t} ${e.d} ${e.c}`.toLowerCase();
-  let s = 0;
-  for (const term of terms) {
-    if (!hay.includes(term)) return -1;
-    s += t === term ? 10 : t.startsWith(term) ? 6 : t.includes(term) ? 3 : 1;
-  }
-  return s;
 }
 
 /** Whether a key press belongs to a field the person is typing or choosing in. */
@@ -143,24 +133,28 @@ export function CommandPalette() {
   }, [open, indexState.status]);
 
   const terms = useMemo(() => q.toLowerCase().split(/\s+/).filter(Boolean), [q]);
+  const prepared = useMemo(() => prepareQuery(q), [q]);
 
   /** Results grouped by kind, best matches first; flat list for keyboard navigation. */
   const { groups, flat, totals } = useMemo(() => {
     const empty = { groups: [] as { kind: Kind; items: SearchEntry[] }[], flat: [] as SearchEntry[], totals: {} as Record<string, number> };
-    if (!index || !terms.length) return empty;
-    const ranked = index
-      .filter((e) => kind === "all" || e.k === kind)
-      .map((e) => ({ e, s: score(e, terms) }))
-      .filter((x) => x.s > 0)
-      .sort((a, b) => b.s - a.s)
-      .map((x) => x.e);
+    if (!index || !prepared.terms.length) return empty;
+    const hits: { e: SearchEntry; s: number }[] = [];
+    for (let i = 0; i < index.length; i++) {
+      const e = index[i];
+      if (kind !== "all" && e.k !== kind) continue;
+      const s = scoreSearchItem({ title: e.t, body: `${e.d} ${e.c}` }, prepared);
+      if (s > 0) hits.push({ e, s });
+    }
+    hits.sort((a, b) => b.s - a.s);
+    const ranked = hits.map((x) => x.e);
     const totals: Record<string, number> = {};
     for (const e of ranked) totals[e.k] = (totals[e.k] ?? 0) + 1;
     const groups = KINDS.map((k) => ({ kind: k.id, items: ranked.filter((e) => e.k === k.id).slice(0, kind === "all" ? PER_GROUP : 30) })).filter(
       (g) => g.items.length,
     );
     return { groups, flat: groups.flatMap((g) => g.items), totals };
-  }, [index, terms, kind]);
+  }, [index, prepared, kind]);
 
   useEffect(() => {
     list.current?.querySelector(`[data-index="${active}"]`)?.scrollIntoView({ block: "nearest" });
