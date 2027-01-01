@@ -1,24 +1,64 @@
 "use client";
 
 import { LayoutGrid, List, Search, X } from "lucide-react";
-import { useMemo, useRef, useState } from "react";
+import { Suspense, useDeferredValue, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { toast, Toaster } from "sonner";
 import { itemKey, useEngagement } from "@/stores/engagement";
+import { useSearchParams } from "next/navigation";
+import { readBrowserFilters, writeBrowserFilters, type BrowserFilters, type BrowserSort } from "@/lib/resource-browser-params";
 import type { CardData } from "@/content/card";
 import type { SourceId } from "@/content/types";
 import { cn } from "@/lib/utils";
 import { ResourceCard } from "./resource-card";
 
-type Sort = "featured" | "newest" | "az";
-
 const PAGE = 48;
 
-/** Client-side search, source filter and sort over a list of cards. */
-export function ResourceBrowser({ items, sources, keepOrder, savedMode }: { items: CardData[]; sources: { id: SourceId; name: string }[]; keepOrder?: boolean; savedMode?: boolean }) {
-  const [q, setQ] = useState("");
-  const [source, setSource] = useState<SourceId | "all">("all");
-  const [sort, setSort] = useState<Sort | "relevance">(keepOrder ? "relevance" : "featured");
+type BrowserProps = { items: CardData[]; sources: { id: SourceId; name: string }[]; keepOrder?: boolean; savedMode?: boolean };
+
+const URL_CHANGED = "resource-browser-url-changed";
+function subscribeToUrl(callback: () => void) {
+  window.addEventListener("popstate", callback);
+  window.addEventListener(URL_CHANGED, callback);
+  return () => {
+    window.removeEventListener("popstate", callback);
+    window.removeEventListener(URL_CHANGED, callback);
+  };
+}
+function getUrlQuery() {
+  return window.location.search.slice(1);
+}
+
+/** Keep the default list in the prerendered HTML while query parameters load. */
+export function ResourceBrowser(props: BrowserProps) {
+  return (
+    <Suspense fallback={<BrowserContent {...props} query="" />}>
+      <BrowserWithParams {...props} />
+    </Suspense>
+  );
+}
+
+function BrowserWithParams(props: BrowserProps) {
+  const routeParams = useSearchParams();
+  // Next.js also notifies us when a Link or router navigation changes the URL.
+  const query = useSyncExternalStore(subscribeToUrl, getUrlQuery, () => routeParams.toString());
+  return <BrowserContent {...props} query={query} />;
+}
+
+function BrowserContent({ items, sources, keepOrder = false, savedMode, query }: BrowserProps & { query: string }) {
+  const sourceIds = sources.length > 1 ? sources.map((s) => s.id) : [];
+  const { filter: q, source, sort } = readBrowserFilters(new URLSearchParams(query), sourceIds, keepOrder);
+  const deferredQ = useDeferredValue(q);
+
+  function updateFilters(changes: Partial<BrowserFilters>, mode: "push" | "replace") {
+    const url = new URL(window.location.href);
+    const current = readBrowserFilters(url.searchParams, sourceIds, keepOrder);
+    const href = writeBrowserFilters(url, { ...current, ...changes }, keepOrder);
+    if (href === window.location.pathname + window.location.search + window.location.hash) return;
+    if (mode === "push") window.history.pushState(null, "", href);
+    else window.history.replaceState(null, "", href);
+    window.dispatchEvent(new Event(URL_CHANGED));
+  }
   const [view, setView] = useState<"grid" | "list">("grid");
   const [limit, setLimit] = useState(PAGE);
   const [removed, setRemoved] = useState<Set<string>>(() => new Set());
@@ -63,7 +103,7 @@ export function ResourceBrowser({ items, sources, keepOrder, savedMode }: { item
   }
 
   const shown = useMemo(() => {
-    const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    const terms = deferredQ.toLowerCase().split(/\s+/).filter(Boolean);
     const out = available.filter(
       (i) =>
         (source === "all" || i.source === source) &&
@@ -73,7 +113,11 @@ export function ResourceBrowser({ items, sources, keepOrder, savedMode }: { item
     else if (sort === "az") out.sort((a, b) => a.title.localeCompare(b.title));
     else if (sort === "featured") out.sort((a, b) => Number(b.featured) - Number(a.featured));
     return out;
-  }, [available, q, source, sort]);
+  }, [available, deferredQ, source, sort]);
+
+  const cards = useMemo(() => shown.slice(0, limit).map((item) => (
+    <ResourceCard key={`${item.kind}/${item.slug}`} item={item} />
+  )), [shown, limit]);
 
   return (
     <div>
@@ -86,14 +130,14 @@ export function ResourceBrowser({ items, sources, keepOrder, savedMode }: { item
             ref={filterRef}
             value={q}
             onChange={(e) => {
-              setQ(e.target.value);
+              updateFilters({ filter: e.target.value }, "replace");
               setLimit(PAGE);
             }}
             placeholder={`Filter ${items.length} items…`}
             className="h-9 w-full rounded-lg border border-line bg-surface pl-9 pr-8 text-sm outline-none placeholder:text-subtle focus:border-brand"
           />
           {q && (
-            <button onClick={() => { setQ(""); setLimit(PAGE); }} aria-label="Clear filter" className="absolute right-2 top-1/2 -translate-y-1/2 text-subtle hover:text-fg">
+            <button onClick={() => { updateFilters({ filter: "" }, "replace"); setLimit(PAGE); }} aria-label="Clear filter" className="absolute right-2 top-1/2 -translate-y-1/2 text-subtle hover:text-fg">
               <X className="size-4" />
             </button>
           )}
@@ -106,7 +150,7 @@ export function ResourceBrowser({ items, sources, keepOrder, savedMode }: { item
                 role="radio"
                 aria-checked={source === s.id}
                 onClick={() => {
-                  setSource(s.id);
+                  updateFilters({ source: s.id }, "push");
                   setLimit(PAGE);
                 }}
                 className={cn(
@@ -122,7 +166,7 @@ export function ResourceBrowser({ items, sources, keepOrder, savedMode }: { item
         <select
           value={sort}
           onChange={(e) => {
-            setSort(e.target.value as Sort | "relevance");
+            updateFilters({ sort: e.target.value as BrowserSort }, "push");
             setLimit(PAGE);
           }}
           aria-label="Sort"
@@ -170,9 +214,9 @@ export function ResourceBrowser({ items, sources, keepOrder, savedMode }: { item
         </div>
       ) : (
         <div className={cn("grid gap-3", view === "grid" && "sm:grid-cols-2 xl:grid-cols-3")}>
-          {shown.slice(0, limit).map((item) => (
-            <ResourceCard key={`${item.kind}/${item.slug}`} item={item} onRemove={savedMode ? () => void removeSaved(item) : undefined} />
-          ))}
+          {savedMode ? shown.slice(0, limit).map((item) => (
+            <ResourceCard key={`${item.kind}/${item.slug}`} item={item} onRemove={() => void removeSaved(item)} />
+          )) : cards}
         </div>
       )}
       {shown.length > limit && (
