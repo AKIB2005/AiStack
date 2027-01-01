@@ -368,12 +368,14 @@ function BrowserContent({ items, total, sources, keepOrder = false, savedMode, q
         </div>
       </div>
 
-      <p className="mb-3 text-sm text-dim" role="status">
-        {loading ? "Loading…" : `${shownCount} ${shownCount === 1 ? "result" : "results"}`}
-      </p>
+      {(!error || visibleCards.length > 0) && (
+        <p className="mb-3 text-sm text-dim" role="status">
+          {loading ? "Loading…" : `${shownCount} ${shownCount === 1 ? "result" : "results"}`}
+        </p>
+      )}
 
       {error && (
-        <div className="mb-4 flex items-center justify-between gap-3 rounded-xl border border-line bg-surface p-4 text-sm text-rose-600 dark:text-rose-400" role="alert">
+        <div className="mb-4 flex items-center justify-between gap-3 rounded-xl border border-line bg-surface p-4 text-sm text-destructive" role="alert">
           <span>{error.message}</span>
           <button
             type="button"
@@ -397,7 +399,7 @@ function BrowserContent({ items, total, sources, keepOrder = false, savedMode, q
         <div className="rounded-xl border border-dashed border-line p-10 text-center text-sm text-dim">
           Nothing here yet. New items for this category are on the way.
         </div>
-      ) : !loading && shownCount === 0 ? (
+      ) : !loading && !error && shownCount === 0 ? (
         <div className="rounded-xl border border-dashed border-line p-10 text-center text-sm text-dim">
           Nothing matches “{q}”. Try a shorter word, or clear the source filter.
         </div>
